@@ -1,36 +1,36 @@
 [
   {
-    "base": "Feuerwehr Iserlohn|glück im unglück - ersthelfer löscht brennenden pkw (2 verkehrsunfälle an einem abend)",
-    "status": "active",
-    "title": "Glück im Unglück - Ersthelfer löscht brennenden PKW (2 Verkehrsunfälle an einem Abend)",
-    "link": "https://www.presseportal.de/blaulicht/pm/116234/6399696",
-    "first": "2026-11-28T11:46:39Z",
-    "last": "2026-11-28T11:46:39Z",
+    "base": "Feuerwehr Erkelenz|aufmerksame passanten melden wohnungsbrand",
+    "status": "out",
+    "title": "Aufmerksame Passanten melden Wohnungsbrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/182714/6399736",
+    "first": "2026-11-28T17:46:32Z",
+    "last": "2026-11-28T17:46:32Z",
     "places": [
       {
-        "name": "Iserlohn",
-        "lat": 51.3746778,
-        "lon": 7.6999713,
-        "approx": true
+        "name": "Erkelenz",
+        "lat": 51.080992,
+        "lon": 6.3160684,
+        "approx": false
       }
     ],
     "veg": false,
-    "source": "Feuerwehr Iserlohn",
+    "source": "Feuerwehr Erkelenz",
     "region": "NRW",
     "updates": 0
   },
   {
-    "base": "Polizeipräsidium Mannheim|mannheim-friedrichsfeld: kellerbrand in mehrparteienhaus",
-    "status": "contained",
-    "title": "Mannheim-Friedrichsfeld: Kellerbrand in Mehrparteienhaus",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6399638",
-    "first": "2026-11-28T08:21:30Z",
-    "last": "2026-11-28T08:21:30Z",
+    "base": "Polizeipräsidium Mannheim|heidelberg: rauchentwicklung im bereich des parkhauses am friedrich-ebert-platz, pm 2",
+    "status": "out",
+    "title": "Heidelberg: Rauchentwicklung im Bereich des Parkhauses am Friedrich-Ebert-Platz, PM 2",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6399729",
+    "first": "2026-11-28T16:49:54Z",
+    "last": "2026-11-28T16:49:54Z",
     "places": [
       {
-        "name": "Mannheim-Friedrichsfeld",
-        "lat": 49.4405969,
-        "lon": 8.5760427,
+        "name": "Heidelberg",
+        "lat": 49.4093582,
+        "lon": 8.694724,
         "approx": false
       }
     ],
@@ -40,12 +40,96 @@
     "updates": 0
   },
   {
+    "base": "Feuerwehr Gelsenkirchen|linienbus brennt komplett aus - busfahrer mit rauchgasvergiftung im krankenhaus",
+    "status": "contained",
+    "title": "Linienbus brennt komplett aus - Busfahrer mit Rauchgasvergiftung im Krankenhaus",
+    "link": "https://www.presseportal.de/blaulicht/pm/116260/6399728",
+    "first": "2026-11-28T16:35:41Z",
+    "last": "2026-11-28T16:35:41Z",
+    "places": [
+      {
+        "name": "Gelsenkirchen",
+        "lat": 51.5110321,
+        "lon": 7.0960124,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Gelsenkirchen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|heidelberg: rauchentwicklung im bereich des parkhauses am friedrich-ebert-platz, pm 1",
+    "status": "active",
+    "title": "Heidelberg: Rauchentwicklung im Bereich des Parkhauses am Friedrich-Ebert-Platz, PM 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6399723",
+    "first": "2026-11-28T15:47:08Z",
+    "last": "2026-11-28T15:47:08Z",
+    "places": [
+      {
+        "name": "Heidelberg",
+        "lat": 49.4093582,
+        "lon": 8.694724,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Iserlohn|glück im unglück - ersthelfer löscht brennenden pkw (2 verkehrsunfälle an einem abend)",
+    "status": "active",
+    "title": "Glück im Unglück - Ersthelfer löscht brennenden PKW (2 Verkehrsunfälle an einem Abend)",
+    "link": "https://www.presseportal.de/blaulicht/pm/116234/6399696",
+    "first": "2026-11-28T11:46:39Z",
+    "last": "2026-11-28T11:46:39Z",
+    "veg": false,
+    "source": "Feuerwehr Iserlohn",
+    "updates": 0,
+    "region": "NRW",
+    "places": [
+      {
+        "name": "Iserlohn",
+        "lat": 51.3746778,
+        "lon": 7.6999713,
+        "approx": true
+      }
+    ]
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|mannheim-friedrichsfeld: kellerbrand in mehrparteienhaus",
+    "status": "contained",
+    "title": "Mannheim-Friedrichsfeld: Kellerbrand in Mehrparteienhaus",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6399638",
+    "first": "2026-11-28T08:21:30Z",
+    "last": "2026-11-28T08:21:30Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
+    "places": [
+      {
+        "name": "Mannheim-Friedrichsfeld",
+        "lat": 49.4405969,
+        "lon": 8.5760427,
+        "approx": false
+      }
+    ]
+  },
+  {
     "base": "Feuerwehr Dortmund|wohnungsbrand mit todesfolge",
     "status": "contained",
     "title": "Wohnungsbrand mit Todesfolge",
     "link": "https://www.presseportal.de/blaulicht/pm/115869/6399635",
     "first": "2026-11-28T08:17:15Z",
     "last": "2026-11-28T08:17:15Z",
+    "veg": false,
+    "source": "Feuerwehr Dortmund",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Dortmund",
@@ -53,11 +137,7 @@
         "lon": 7.4652789,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Dortmund",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Stadt Kempen|brand eines gartenhauses - feuerwehr verhindert weitere brandausbreitung",
@@ -66,6 +146,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/175781/6399634",
     "first": "2026-11-28T08:13:46Z",
     "last": "2026-11-28T08:13:46Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Stadt Kempen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Kempen",
@@ -73,11 +157,7 @@
         "lon": 6.4195011,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Stadt Kempen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Dortmund|ausgedehnter dachstuhlbrand in fachwerkhaus am asselner hellweg",
@@ -4020,146 +4100,6 @@
         "lat": 50.7352621,
         "lon": 7.1024635,
         "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|heidelberg- kirchheim: gebäudebrand pm 2",
-    "status": "contained",
-    "title": "Heidelberg- Kirchheim: Gebäudebrand PM 2",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6380605",
-    "first": "2026-10-29T18:47:54Z",
-    "last": "2026-10-29T18:47:54Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Heidelberg- Kirchheim",
-        "lat": 49.3793639,
-        "lon": 8.6753555,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|heidelberg- kirchheim: gebäudebrand",
-    "status": "active",
-    "title": "Heidelberg- Kirchheim: Gebäudebrand",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6380595",
-    "first": "2026-10-29T17:23:31Z",
-    "last": "2026-10-29T17:23:31Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Heidelberg- Kirchheim",
-        "lat": 49.3793639,
-        "lon": 8.6753555,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Krefeld|passantin verhindert schlimmeres bei wohnungsbrand in mehrfamilienhaus",
-    "status": "contained",
-    "title": "Passantin verhindert Schlimmeres bei Wohnungsbrand in Mehrfamilienhaus",
-    "link": "https://www.presseportal.de/blaulicht/pm/115878/6380561",
-    "first": "2026-10-29T15:58:53Z",
-    "last": "2026-10-29T15:58:53Z",
-    "veg": false,
-    "source": "Feuerwehr Krefeld",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Krefeld",
-        "lat": 51.3331205,
-        "lon": 6.5623343,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Stuttgart|staatsanwaltschaft und polizei stuttgart geben bekannt: 29-jähriger bei wohnungsbrand verstorben",
-    "status": "active",
-    "title": "Staatsanwaltschaft und Polizei Stuttgart geben bekannt: 29-Jähriger bei Wohnungsbrand verstorben",
-    "link": "https://www.presseportal.de/blaulicht/pm/110977/6380559",
-    "first": "2026-10-29T15:57:52Z",
-    "last": "2026-10-29T15:57:52Z",
-    "veg": false,
-    "source": "Polizeipräsidium Stuttgart",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Staatsanwaltschaft",
-        "lat": 47.6618262,
-        "lon": 9.1719411,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|umkirch: erneuter brand am gutshof - zeugenaufruf",
-    "status": "active",
-    "title": "Umkirch: Erneuter Brand am Gutshof - Zeugenaufruf",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6380508",
-    "first": "2026-10-29T15:13:37Z",
-    "last": "2026-10-29T15:13:37Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Umkirch",
-        "lat": 48.0335555,
-        "lon": 7.7649061,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizei Duisburg|alt-homberg: nach brand in lagerhalle - kriminalpolizei ermittelt",
-    "status": "active",
-    "title": "Alt-Homberg: Nach Brand in Lagerhalle - Kriminalpolizei ermittelt",
-    "link": "https://www.presseportal.de/blaulicht/pm/50510/6380494",
-    "first": "2026-10-29T15:06:26Z",
-    "last": "2026-10-29T15:06:26Z",
-    "veg": false,
-    "source": "Polizei Duisburg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Alt-Homberg",
-        "lat": 51.4520581,
-        "lon": 6.7114766,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wetter (Ruhr)|wetter - brand in förderanlage in industriebetrieb",
-    "status": "out",
-    "title": "Wetter - Brand in Förderanlage in Industriebetrieb",
-    "link": "https://www.presseportal.de/blaulicht/pm/69783/6380460",
-    "first": "2026-10-29T14:42:19Z",
-    "last": "2026-10-29T14:42:19Z",
-    "veg": false,
-    "source": "Feuerwehr Wetter (Ruhr)",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wetter",
-        "lat": 51.3879463,
-        "lon": 7.3951553,
-        "approx": false
       }
     ]
   }
