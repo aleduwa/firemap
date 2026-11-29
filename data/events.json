@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115881/6399760",
     "first": "2026-11-28T23:04:27Z",
     "last": "2026-11-28T23:04:27Z",
+    "veg": false,
+    "source": "Feuerwehr Oberhausen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Oberhausen",
@@ -13,11 +17,7 @@
         "lon": 6.8514435,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Oberhausen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Erkelenz|aufmerksame passanten melden wohnungsbrand",
