@@ -1,11 +1,35 @@
 [
   {
+    "base": "Feuerwehr Bochum|wohnungsbrand in bochum-werne: eine person durch die feuerwehr gerettet",
+    "status": "active",
+    "title": "Wohnungsbrand in Bochum-Werne: Eine Person durch die Feuerwehr gerettet",
+    "link": "https://www.presseportal.de/blaulicht/pm/115868/6400063",
+    "first": "2026-11-29T23:37:43Z",
+    "last": "2026-11-29T23:37:43Z",
+    "places": [
+      {
+        "name": "Bochum",
+        "lat": 51.4818111,
+        "lon": 7.2196635,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Bochum",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Wuppertal|rauchentwicklung aus wohnung",
     "status": "active",
     "title": "Rauchentwicklung aus Wohnung",
     "link": "https://www.presseportal.de/blaulicht/pm/115885/6400030",
     "first": "2026-11-29T16:36:37Z",
     "last": "2026-11-29T16:36:37Z",
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wuppertal",
@@ -13,11 +37,7 @@
         "lon": 7.1780374,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Werne|feuerwehr werne löscht brand in fitnessstudio am südring",
@@ -26,6 +46,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116730/6400021",
     "first": "2026-11-29T15:55:39Z",
     "last": "2026-11-29T15:55:39Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Werne",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Werne",
@@ -33,11 +57,7 @@
         "lon": 7.6355052,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Werne",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Ulm|(gp) salach - wohnungsbrand in mehrfamilienhaus / am sonntagvormittag wurden zwei bewohnerinnen eines mehrfamilienhauses in salach durch rauchgase verletzt.",
@@ -46,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110979/6400004",
     "first": "2026-11-29T13:46:17Z",
     "last": "2026-11-29T13:46:17Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ulm",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Salach",
@@ -53,11 +77,7 @@
         "lon": 9.7395144,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Offenburg|hügelsheim - mehrfamilienhaus nach küchenbrand unbewohnbar",
@@ -66,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110975/6399975",
     "first": "2026-11-29T12:01:54Z",
     "last": "2026-11-29T12:01:54Z",
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Hügelsheim",
@@ -73,11 +97,7 @@
         "lon": 8.1118983,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Oberhausen|zwei garagen in oberhausen-styrum in brand geraten",
@@ -4059,66 +4079,6 @@
         "name": "Mannheim-Wallstadt",
         "lat": 49.4996762,
         "lon": 8.5417395,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mönchengladbach|brand auf balkon, bewohnerin kommt mit schrecken davon",
-    "status": "active",
-    "title": "Brand auf Balkon, Bewohnerin kommt mit Schrecken davon",
-    "link": "https://www.presseportal.de/blaulicht/pm/115879/6381329",
-    "first": "2026-10-30T21:50:38Z",
-    "last": "2026-10-30T21:50:38Z",
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mönchengladbach",
-        "lat": 51.1947131,
-        "lon": 6.4353792,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|mannheim-wallstadt: gebäudebrand am frisch renovierten haus",
-    "status": "active",
-    "title": "Mannheim-Wallstadt: Gebäudebrand am frisch renovierten Haus",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6381320",
-    "first": "2026-10-30T19:58:30Z",
-    "last": "2026-10-30T19:58:30Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Mannheim-Wallstadt",
-        "lat": 49.4996762,
-        "lon": 8.5417395,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|pkw-brand in tiefgarage",
-    "status": "contained",
-    "title": "PKW-Brand in Tiefgarage",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6381314",
-    "first": "2026-10-30T19:23:33Z",
-    "last": "2026-10-30T19:23:33Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
         "approx": false
       }
     ]
