@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115868/6400063",
     "first": "2026-11-29T23:37:43Z",
     "last": "2026-11-29T23:37:43Z",
+    "veg": false,
+    "source": "Feuerwehr Bochum",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bochum",
@@ -13,11 +17,7 @@
         "lon": 7.2196635,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Bochum",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wuppertal|rauchentwicklung aus wohnung",
@@ -4059,26 +4059,6 @@
         "name": "Pleidelsheim",
         "lat": 48.9596036,
         "lon": 9.2045813,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|mannheim-wallstadt: gebäudebrand am frisch renovierten haus, pm 2",
-    "status": "contained",
-    "title": "Mannheim-Wallstadt: Gebäudebrand am frisch renovierten Haus, PM 2",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6381339",
-    "first": "2026-10-31T00:19:00Z",
-    "last": "2026-10-31T00:19:00Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Mannheim-Wallstadt",
-        "lat": 49.4996762,
-        "lon": 8.5417395,
         "approx": false
       }
     ]
