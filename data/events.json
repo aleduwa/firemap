@@ -1,11 +1,135 @@
 [
   {
+    "base": "Feuerwehr Stuttgart|gebäudebrand direkt neben feuerwehrhaus",
+    "status": "active",
+    "title": "Gebäudebrand direkt neben Feuerwehrhaus",
+    "link": "https://www.presseportal.de/blaulicht/pm/161590/6400996",
+    "first": "2026-12-01T01:12:26Z",
+    "last": "2026-12-01T01:12:26Z",
+    "places": [
+      {
+        "name": "Stuttgart",
+        "lat": 48.7784485,
+        "lon": 9.1800132,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Stuttgart",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Düren|brand auf hochhausdach erfordert einsatz der feuerwehr",
+    "status": "active",
+    "title": "Brand auf Hochhausdach erfordert Einsatz der Feuerwehr",
+    "link": "https://www.presseportal.de/blaulicht/pm/134173/6400984",
+    "first": "2026-11-30T22:07:48Z",
+    "last": "2026-11-30T22:07:48Z",
+    "places": [
+      {
+        "name": "Düren",
+        "lat": 50.8031684,
+        "lon": 6.4820806,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Düren",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Essen|erneuter brand auf ehemaligem molkereigelände - löschangriff über zwei drehleitern",
+    "status": "contained",
+    "title": "Erneuter Brand auf ehemaligem Molkereigelände - Löschangriff über zwei Drehleitern",
+    "link": "https://www.presseportal.de/blaulicht/pm/56893/6400978",
+    "first": "2026-11-30T20:42:02Z",
+    "last": "2026-11-30T20:42:02Z",
+    "places": [
+      {
+        "name": "Essen",
+        "lat": 51.4582235,
+        "lon": 7.0158171,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Dinslaken|feuer in mehrgeschossiges wohnhaus.",
+    "status": "active",
+    "title": "Feuer in mehrgeschossiges Wohnhaus.",
+    "link": "https://www.presseportal.de/blaulicht/pm/116534/6400965",
+    "first": "2026-11-30T18:40:26Z",
+    "last": "2026-11-30T18:40:26Z",
+    "places": [
+      {
+        "name": "Dinslaken",
+        "lat": 51.5623618,
+        "lon": 6.7345106,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Dinslaken",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Witten|folgemeldung - brand auf garagenhof",
+    "status": "active",
+    "title": "Folgemeldung - Brand auf Garagenhof",
+    "link": "https://www.presseportal.de/blaulicht/pm/120429/6400962",
+    "first": "2026-11-30T18:22:04Z",
+    "last": "2026-11-30T18:22:04Z",
+    "places": [
+      {
+        "name": "Witten",
+        "lat": 51.4370171,
+        "lon": 7.335124,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Witten",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Witten|brand auf garagenhof",
+    "status": "out",
+    "title": "Brand auf Garagenhof",
+    "link": "https://www.presseportal.de/blaulicht/pm/120429/6400952",
+    "first": "2026-11-30T17:35:46Z",
+    "last": "2026-11-30T17:35:46Z",
+    "places": [
+      {
+        "name": "Witten",
+        "lat": 51.4370171,
+        "lon": 7.335124,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Witten",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Mannheim|mannheim: brennender sperrmüll beschädigt hausfassade - zeugenaufruf",
     "status": "out",
     "title": "Mannheim: Brennender Sperrmüll beschädigt Hausfassade - Zeugenaufruf",
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6400920",
     "first": "2026-11-30T16:04:22Z",
     "last": "2026-11-30T16:04:22Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Mannheim",
@@ -13,11 +137,7 @@
         "lon": 8.4673098,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|lauchringen: polizei bekämpft feuer",
@@ -26,6 +146,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6400850",
     "first": "2026-11-30T15:30:13Z",
     "last": "2026-11-30T15:30:13Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Lauchringen",
@@ -33,11 +157,7 @@
         "lon": 8.313767,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|hinterzarten: pkw gerät in brand",
@@ -46,6 +166,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6400818",
     "first": "2026-11-30T15:10:47Z",
     "last": "2026-11-30T15:10:47Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Hinterzarten",
@@ -53,11 +177,7 @@
         "lon": 8.103622,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Heilbronn|hohenlohekreis: verkehrsunfälle, brand, einbrüche, diebstahl",
@@ -66,6 +186,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110971/6400750",
     "first": "2026-11-30T14:29:18Z",
     "last": "2026-11-30T14:29:18Z",
+    "veg": false,
+    "source": "Polizeipräsidium Heilbronn",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Hohenlohekreis",
@@ -79,11 +203,7 @@
         "lon": 9.62486,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Heilbronn|stadt- und landkreis heilbronn: einbrüche, widerstand, brand, berauschte autofahrer, unfälle, betrug und raser",
@@ -92,6 +212,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110971/6400612",
     "first": "2026-11-30T12:57:15Z",
     "last": "2026-11-30T12:57:15Z",
+    "veg": false,
+    "source": "Polizeipräsidium Heilbronn",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Stadt-",
@@ -99,11 +223,7 @@
         "lon": 8.694724,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Heilbronn|main-tauber-kreis: betrug, einbruch, verkehrsunfallflucht, rauchentwicklung",
@@ -112,6 +232,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110971/6400596",
     "first": "2026-11-30T12:50:17Z",
     "last": "2026-11-30T12:50:17Z",
+    "veg": false,
+    "source": "Polizeipräsidium Heilbronn",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Main-Tauber-Kreis",
@@ -119,11 +243,7 @@
         "lon": 9.6999301,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|schriesheim/rhein-neckar-kreis: abfallcontainer gerät in brand",
@@ -132,6 +252,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6400455",
     "first": "2026-11-30T11:27:38Z",
     "last": "2026-11-30T11:27:38Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Schriesheim",
@@ -145,11 +269,7 @@
         "lon": 8.7352403,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Offenburg|offenburg - ermittlungen nach brandstiftung, zeugen gesucht",
@@ -158,6 +278,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110975/6400186",
     "first": "2026-11-30T09:18:07Z",
     "last": "2026-11-30T09:18:07Z",
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Offenburg",
@@ -165,11 +289,7 @@
         "lon": 7.9429235,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Aalen|ostalbkreis: brandstiftung - diebstahl - einbruch - körperverletzung - flucht vor kontrolle - sonstiges",
@@ -178,6 +298,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110969/6400159",
     "first": "2026-11-30T07:53:32Z",
     "last": "2026-11-30T07:53:32Z",
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Ostalbkreis",
@@ -185,11 +309,7 @@
         "lon": 10.0337317,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bochum|wohnungsbrand in bochum-werne: eine person durch die feuerwehr gerettet",
@@ -298,6 +418,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110969/6399869",
     "first": "2026-11-29T08:30:12Z",
     "last": "2026-11-29T08:30:12Z",
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Rems-Murr-Kreis",
@@ -305,11 +429,7 @@
         "lon": 9.5037124,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Oberhausen|zwei garagen in oberhausen-styrum in brand geraten",
@@ -714,6 +834,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110974/6399420",
     "first": "2026-11-27T13:44:15Z",
     "last": "2026-11-27T13:44:15Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Herrenberg",
@@ -721,11 +845,7 @@
         "lon": 8.8702368,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Heilbronn|neckar-odenwald-kreis: feuerwehreinsatz wegen rauchentwicklung",
@@ -754,6 +874,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110971/6398928",
     "first": "2026-11-27T08:53:55Z",
     "last": "2026-11-27T08:53:55Z",
+    "veg": false,
+    "source": "Polizeipräsidium Heilbronn",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Main-Tauber-Kreis",
@@ -761,11 +885,7 @@
         "lon": 9.6999301,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Remscheid|kellerbrand in stadtteil kremenholl",
@@ -940,6 +1060,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110971/6398574",
     "first": "2026-11-26T12:42:01Z",
     "last": "2026-11-26T12:42:01Z",
+    "veg": false,
+    "source": "Polizeipräsidium Heilbronn",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Neckar-Odenwald-Kreis",
@@ -947,11 +1071,7 @@
         "lon": 9.2709386,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Essen|umgestürzte kerze verursacht wohnungsbrand - keine verletzten",
@@ -1126,6 +1246,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6397621",
     "first": "2026-11-25T10:33:34Z",
     "last": "2026-11-25T10:33:34Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Klettgau",
@@ -1139,11 +1263,7 @@
         "lon": 8.4456732,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Ulm|(ul) dornstadt - brand in wohnhaus / am dienstag rettete ein zeuge eine bewohnerin in temmenhausen aus dem haus.",
@@ -1298,6 +1418,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6397115",
     "first": "2026-11-24T13:59:03Z",
     "last": "2026-11-24T13:59:03Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Mannheim",
@@ -1305,11 +1429,7 @@
         "lon": 8.4673098,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Remscheid|wohnungsbrand in wohn- und geschäftsgebäude bewohner verhindern größere brandausbreitung",
@@ -1418,6 +1538,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110974/6396159",
     "first": "2026-11-23T13:19:26Z",
     "last": "2026-11-23T13:19:26Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Ditzingen-Hirschlanden",
@@ -1425,11 +1549,7 @@
         "lon": 9.038353,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|weinheim/rhein-neckar-kreis: auto in brand geraten",
@@ -1438,6 +1558,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6396137",
     "first": "2026-11-23T13:11:26Z",
     "last": "2026-11-23T13:11:26Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -1451,11 +1575,7 @@
         "lon": 8.7352403,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|mannheim: rauchentwicklung im wohnhaus",
@@ -1464,6 +1584,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6395936",
     "first": "2026-11-23T11:32:47Z",
     "last": "2026-11-23T11:32:47Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Mannheim",
@@ -1471,11 +1595,7 @@
         "lon": 8.4673098,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Aalen|rems-murr-kreis: unfälle, brand und feuerwehreinsatz, farbschmiererei",
@@ -1950,6 +2070,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/179375/6393784",
     "first": "2026-11-19T09:30:09Z",
     "last": "2026-11-19T09:30:09Z",
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -1957,11 +2081,7 @@
         "lon": 8.6717458,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Viersen|nettetal-breyell: wohnungsbrand durch technischen defekt - bewohnerin verletzt",
@@ -2010,6 +2130,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/134581/6393131",
     "first": "2026-11-18T12:42:47Z",
     "last": "2026-11-18T12:42:47Z",
+    "veg": false,
+    "source": "FF Stockach",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Stockach",
@@ -2017,11 +2141,7 @@
         "lon": 9.0134524,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "FF Stockach",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Borken|bocholt - mülltonne in brand gesetzt - polizei sucht zeugen",
@@ -2924,6 +3044,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/182024/6388126",
     "first": "2026-11-11T08:22:04Z",
     "last": "2026-11-11T08:22:04Z",
+    "veg": false,
+    "source": "Feuerwehr Weil am Rhein",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weil am Rhein",
@@ -2931,11 +3055,7 @@
         "lon": 7.6120793,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Weil am Rhein",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Heilbronn|--- update ---main-tauber-kreis/creglingen: nach vollbrand 400 schweine verendet",
@@ -3556,6 +3676,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/139089/6385688",
     "first": "2026-11-06T13:00:13Z",
     "last": "2026-11-06T13:00:13Z",
+    "veg": false,
+    "source": "Feuerwehr Konstanz",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Konstanz",
@@ -3563,11 +3687,7 @@
         "lon": 9.1750718,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Konstanz",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mönchengladbach|verkehrsunfall vor der feuer- und rettungswache ii",
@@ -4308,6 +4428,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/179375/6381865",
     "first": "2026-11-01T14:37:59Z",
     "last": "2026-11-01T14:37:59Z",
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -4315,11 +4439,7 @@
         "lon": 8.6717458,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Xanten|küchenbrand zügig unter kontrolle",
@@ -4368,6 +4488,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/139089/6381751",
     "first": "2026-11-01T10:44:12Z",
     "last": "2026-11-01T10:44:12Z",
+    "veg": false,
+    "source": "Feuerwehr Konstanz",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Konstanz",
@@ -4375,11 +4499,7 @@
         "lon": 9.1750718,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Konstanz",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Ludwigsburg|ludwigsburg - wohnhaus nach brand unbewohnbar, mehrere verletzte",
@@ -4397,106 +4517,6 @@
         "name": "Ludwigsburg",
         "lat": 48.8953937,
         "lon": 9.1895147,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Remscheid|garagenbrand in remscheid güldenwerth",
-    "status": "out",
-    "title": "Garagenbrand in Remscheid Güldenwerth",
-    "link": "https://www.presseportal.de/blaulicht/pm/115882/6381563",
-    "first": "2026-11-01T04:26:36Z",
-    "last": "2026-11-01T04:26:36Z",
-    "veg": false,
-    "source": "Feuerwehr Remscheid",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Remscheid",
-        "lat": 51.1798706,
-        "lon": 7.1943544,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|mannheim-käfertal: fahrzeugbrand, brand gelöscht, pressemitteilung nr. 2",
-    "status": "out",
-    "title": "Mannheim-Käfertal: Fahrzeugbrand, Brand gelöscht, Pressemitteilung Nr. 2",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6381548",
-    "first": "2026-11-01T00:36:55Z",
-    "last": "2026-11-01T00:36:55Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Mannheim-Käfertal",
-        "lat": 49.5014671,
-        "lon": 8.5038114,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|mannheim-käfertal: fahrzeugbrand, pressemitteilung nr. 1",
-    "status": "active",
-    "title": "Mannheim-Käfertal: Fahrzeugbrand, Pressemitteilung Nr. 1",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6381541",
-    "first": "2026-10-31T23:49:35Z",
-    "last": "2026-10-31T23:49:35Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Mannheim-Käfertal",
-        "lat": 49.5014671,
-        "lon": 8.5038114,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Freiwillige Feuerwehr Lage|brennender mülleimer am sportplatz in lage-müssen",
-    "status": "active",
-    "title": "Brennender Mülleimer am Sportplatz in Lage-Müssen",
-    "link": "https://www.presseportal.de/blaulicht/pm/117388/6381532",
-    "first": "2026-10-31T22:31:01Z",
-    "last": "2026-10-31T22:31:01Z",
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Lage",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Lage",
-        "lat": 51.9914084,
-        "lon": 8.7919583,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Bad Säckingen|zimmerbrand in wohnhaus in wallbach - gesamtalarm für die feuerwehr bad säckingen",
-    "status": "active",
-    "title": "Zimmerbrand in Wohnhaus in Wallbach - Gesamtalarm für die Feuerwehr Bad Säckingen",
-    "link": "https://www.presseportal.de/blaulicht/pm/140463/6381529",
-    "first": "2026-10-31T21:46:02Z",
-    "last": "2026-10-31T21:46:02Z",
-    "veg": false,
-    "source": "Feuerwehr Bad Säckingen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Bad Säckingen",
-        "lat": 47.5527459,
-        "lon": 7.9410556,
         "approx": false
       }
     ]
