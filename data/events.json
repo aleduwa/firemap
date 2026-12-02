@@ -1,11 +1,95 @@
 [
   {
+    "base": "Feuerwehr Sprockhövel|brand in gewerbeobjekt",
+    "status": "active",
+    "title": "Brand in Gewerbeobjekt",
+    "link": "https://www.presseportal.de/blaulicht/pm/69788/6401781",
+    "first": "2026-12-01T21:49:04Z",
+    "last": "2026-12-01T21:49:04Z",
+    "places": [
+      {
+        "name": "Sprockhövel",
+        "lat": 51.3666572,
+        "lon": 7.2485905,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Sprockhövel",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Schermbeck|wasserschaden, kellerbrand und verkehrsunfall",
+    "status": "active",
+    "title": "Wasserschaden, Kellerbrand und Verkehrsunfall",
+    "link": "https://www.presseportal.de/blaulicht/pm/118232/6401759",
+    "first": "2026-12-01T17:59:59Z",
+    "last": "2026-12-01T17:59:59Z",
+    "places": [
+      {
+        "name": "Schermbeck",
+        "lat": 51.6898739,
+        "lon": 6.8391929,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Schermbeck",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Wetter (Ruhr)|wetter - brand in absauganlage",
+    "status": "active",
+    "title": "Wetter - Brand in Absauganlage",
+    "link": "https://www.presseportal.de/blaulicht/pm/69783/6401740",
+    "first": "2026-12-01T16:26:14Z",
+    "last": "2026-12-01T16:26:14Z",
+    "places": [
+      {
+        "name": "Wetter",
+        "lat": 51.3879463,
+        "lon": 7.3951553,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wetter (Ruhr)",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Hagen|brandeinsatz zentrum für seelische gesundheit hohenlimburg - elsey, zwei verletzte personen",
+    "status": "active",
+    "title": "Brandeinsatz Zentrum für seelische Gesundheit Hohenlimburg - Elsey, zwei Verletzte Personen",
+    "link": "https://www.presseportal.de/blaulicht/pm/129251/6401726",
+    "first": "2026-12-01T15:56:51Z",
+    "last": "2026-12-01T15:56:51Z",
+    "places": [
+      {
+        "name": "Hagen",
+        "lat": 51.3582945,
+        "lon": 7.473296,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Hagen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Stuttgart|gebäudebrand direkt neben feuerwehrhaus",
     "status": "active",
     "title": "Gebäudebrand direkt neben Feuerwehrhaus",
     "link": "https://www.presseportal.de/blaulicht/pm/161590/6400996",
     "first": "2026-12-01T01:12:26Z",
     "last": "2026-12-01T01:12:26Z",
+    "veg": false,
+    "source": "Feuerwehr Stuttgart",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Stuttgart",
@@ -13,11 +97,7 @@
         "lon": 9.1800132,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Stuttgart",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Düren|brand auf hochhausdach erfordert einsatz der feuerwehr",
@@ -26,6 +106,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/134173/6400984",
     "first": "2026-11-30T22:07:48Z",
     "last": "2026-11-30T22:07:48Z",
+    "veg": false,
+    "source": "Feuerwehr Düren",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Düren",
@@ -33,11 +117,7 @@
         "lon": 6.4820806,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Düren",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Essen|erneuter brand auf ehemaligem molkereigelände - löschangriff über zwei drehleitern",
@@ -46,6 +126,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/56893/6400978",
     "first": "2026-11-30T20:42:02Z",
     "last": "2026-11-30T20:42:02Z",
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Essen",
@@ -53,11 +137,7 @@
         "lon": 7.0158171,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Dinslaken|feuer in mehrgeschossiges wohnhaus.",
@@ -66,6 +146,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116534/6400965",
     "first": "2026-11-30T18:40:26Z",
     "last": "2026-11-30T18:40:26Z",
+    "veg": false,
+    "source": "Feuerwehr Dinslaken",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Dinslaken",
@@ -73,11 +157,7 @@
         "lon": 6.7345106,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Dinslaken",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Witten|folgemeldung - brand auf garagenhof",
@@ -86,6 +166,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/120429/6400962",
     "first": "2026-11-30T18:22:04Z",
     "last": "2026-11-30T18:22:04Z",
+    "veg": false,
+    "source": "Feuerwehr Witten",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Witten",
@@ -93,11 +177,7 @@
         "lon": 7.335124,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Witten",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Witten|brand auf garagenhof",
@@ -106,6 +186,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/120429/6400952",
     "first": "2026-11-30T17:35:46Z",
     "last": "2026-11-30T17:35:46Z",
+    "veg": false,
+    "source": "Feuerwehr Witten",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Witten",
@@ -113,11 +197,7 @@
         "lon": 7.335124,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Witten",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|mannheim: brennender sperrmüll beschädigt hausfassade - zeugenaufruf",
@@ -4377,146 +4457,6 @@
         "name": "Ostalbkreis",
         "lat": 48.8777738,
         "lon": 10.0337317,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Kirchhundem |industriebrand feuer bei forst und landmaschinen betrieb",
-    "status": "active",
-    "title": "Industriebrand Feuer bei Forst und Landmaschinen Betrieb",
-    "link": "https://www.presseportal.de/blaulicht/pm/116945/6381900",
-    "first": "2026-11-01T20:17:02Z",
-    "last": "2026-11-01T20:17:02Z",
-    "veg": false,
-    "source": "Feuerwehr Kirchhundem ",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Kirchhundem ",
-        "lat": 51.0865424,
-        "lon": 8.0894126,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Grevenbroich|schreck an halloween: balkone an wohnhaus über vier etagen in flammen / feuerwehr grevenbroich verhinder ausbreitung - wohnungen unbewohnbar",
-    "status": "active",
-    "title": "Schreck an Halloween: Balkone an Wohnhaus über vier Etagen in Flammen / Feuerwehr Grevenbroich verhinder Ausbreitung - Wohnungen unbewohnbar",
-    "link": "https://www.presseportal.de/blaulicht/pm/134498/6381891",
-    "first": "2026-11-01T18:10:55Z",
-    "last": "2026-11-01T18:10:55Z",
-    "veg": false,
-    "source": "Feuerwehr Grevenbroich",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Grevenbroich",
-        "lat": 51.0862467,
-        "lon": 6.5848937,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Weinheim|rauch am sicherungskasten, verschmorte zuleitung in einer wohnung im hochhaus entdeckt",
-    "status": "out",
-    "title": "Rauch am Sicherungskasten, verschmorte Zuleitung in einer Wohnung im Hochhaus entdeckt",
-    "link": "https://www.presseportal.de/blaulicht/pm/179375/6381865",
-    "first": "2026-11-01T14:37:59Z",
-    "last": "2026-11-01T14:37:59Z",
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Weinheim",
-        "lat": 49.5462349,
-        "lon": 8.6717458,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Xanten|küchenbrand zügig unter kontrolle",
-    "status": "contained",
-    "title": "Küchenbrand zügig unter Kontrolle",
-    "link": "https://www.presseportal.de/blaulicht/pm/122220/6381817",
-    "first": "2026-11-01T12:52:32Z",
-    "last": "2026-11-01T12:52:32Z",
-    "veg": false,
-    "source": "Feuerwehr Xanten",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Xanten",
-        "lat": 51.661519,
-        "lon": 6.4543203,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Herdecke|brandmeldung in arztpraxis",
-    "status": "active",
-    "title": "Brandmeldung in Arztpraxis",
-    "link": "https://www.presseportal.de/blaulicht/pm/69790/6381761",
-    "first": "2026-11-01T11:07:25Z",
-    "last": "2026-11-01T11:07:25Z",
-    "veg": false,
-    "source": "Feuerwehr Herdecke",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Herdecke",
-        "lat": 51.4001119,
-        "lon": 7.4330062,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Konstanz|gebäudebrand in der schultheißstraße",
-    "status": "out",
-    "title": "Gebäudebrand in der Schultheißstraße",
-    "link": "https://www.presseportal.de/blaulicht/pm/139089/6381751",
-    "first": "2026-11-01T10:44:12Z",
-    "last": "2026-11-01T10:44:12Z",
-    "veg": false,
-    "source": "Feuerwehr Konstanz",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Konstanz",
-        "lat": 47.659216,
-        "lon": 9.1750718,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ludwigsburg|ludwigsburg - wohnhaus nach brand unbewohnbar, mehrere verletzte",
-    "status": "out",
-    "title": "Ludwigsburg - Wohnhaus nach Brand unbewohnbar, mehrere Verletzte",
-    "link": "https://www.presseportal.de/blaulicht/pm/110974/6381596",
-    "first": "2026-11-01T07:34:41Z",
-    "last": "2026-11-01T07:34:41Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ludwigsburg",
-        "lat": 48.8953937,
-        "lon": 9.1895147,
         "approx": false
       }
     ]
