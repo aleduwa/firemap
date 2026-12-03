@@ -1,11 +1,51 @@
 [
   {
-    "base": "Feuerwehr Sprockhövel|brand in gewerbeobjekt",
+    "base": "Feuerwehr Oberhausen|großbrand im keller eines mehrfamilienhauses - 23 personen betroffen, vier schwerverletzte",
     "status": "active",
-    "title": "Brand in Gewerbeobjekt",
-    "link": "https://www.presseportal.de/blaulicht/pm/69788/6401781",
-    "first": "2026-12-01T21:49:04Z",
-    "last": "2026-12-01T21:49:04Z",
+    "title": "Großbrand im Keller eines Mehrfamilienhauses - 23 Personen betroffen, vier Schwerverletzte",
+    "link": "https://www.presseportal.de/blaulicht/pm/115881/6402615",
+    "first": "2026-12-02T23:27:38Z",
+    "last": "2026-12-02T23:27:38Z",
+    "places": [
+      {
+        "name": "Oberhausen",
+        "lat": 51.4696137,
+        "lon": 6.8514435,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Oberhausen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Plettenberg|ortsteil ohle - angebranntes essen sorgt für feuerwehreinsatz",
+    "status": "out",
+    "title": "Ortsteil Ohle - Angebranntes Essen sorgt für Feuerwehreinsatz",
+    "link": "https://www.presseportal.de/blaulicht/pm/116600/6402603",
+    "first": "2026-12-02T20:08:36Z",
+    "last": "2026-12-02T20:08:36Z",
+    "places": [
+      {
+        "name": "Plettenberg",
+        "lat": 51.2136798,
+        "lon": 7.8745627,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Plettenberg",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Sprockhövel|brand in gartenhütte",
+    "status": "active",
+    "title": "Brand in Gartenhütte",
+    "link": "https://www.presseportal.de/blaulicht/pm/69788/6402600",
+    "first": "2026-12-02T19:44:28Z",
+    "last": "2026-12-02T19:44:28Z",
     "places": [
       {
         "name": "Sprockhövel",
@@ -20,12 +60,96 @@
     "updates": 0
   },
   {
+    "base": "Feuerwehr der Stadt Arnsberg|25 absolventen beim sprechfunkerlehrgang verstärken ehrenamtliche feuer-wehr-einheiten",
+    "status": "active",
+    "title": "25 Absolventen beim Sprechfunkerlehrgang verstärken ehrenamtliche Feuer-wehr-Einheiten",
+    "link": "https://www.presseportal.de/blaulicht/pm/116297/6402526",
+    "first": "2026-12-02T16:01:05Z",
+    "last": "2026-12-02T16:01:05Z",
+    "places": [
+      {
+        "name": "Arnsberg",
+        "lat": 51.423047,
+        "lon": 8.0448507,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr der Stadt Arnsberg",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Minden|eine person bei wohnungsbrand in minden rodenbeck verstorben",
+    "status": "contained",
+    "title": "Eine Person bei Wohnungsbrand in Minden Rodenbeck verstorben",
+    "link": "https://www.presseportal.de/blaulicht/pm/152228/6402521",
+    "first": "2026-12-02T15:56:44Z",
+    "last": "2026-12-02T15:56:44Z",
+    "places": [
+      {
+        "name": "Minden",
+        "lat": 52.2881045,
+        "lon": 8.9168852,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Minden",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|heidelberg: brand auf mehrstöckigem gebäude",
+    "status": "contained",
+    "title": "Heidelberg: Brand auf mehrstöckigem Gebäude",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6402515",
+    "first": "2026-12-02T15:46:48Z",
+    "last": "2026-12-02T15:46:48Z",
+    "places": [
+      {
+        "name": "Heidelberg",
+        "lat": 49.4093582,
+        "lon": 8.694724,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Sprockhövel|brand in gewerbeobjekt",
+    "status": "active",
+    "title": "Brand in Gewerbeobjekt",
+    "link": "https://www.presseportal.de/blaulicht/pm/69788/6401781",
+    "first": "2026-12-01T21:49:04Z",
+    "last": "2026-12-01T21:49:04Z",
+    "veg": false,
+    "source": "Feuerwehr Sprockhövel",
+    "updates": 0,
+    "region": "NRW",
+    "places": [
+      {
+        "name": "Sprockhövel",
+        "lat": 51.3666572,
+        "lon": 7.2485905,
+        "approx": false
+      }
+    ]
+  },
+  {
     "base": "Feuerwehr Schermbeck|wasserschaden, kellerbrand und verkehrsunfall",
     "status": "active",
     "title": "Wasserschaden, Kellerbrand und Verkehrsunfall",
     "link": "https://www.presseportal.de/blaulicht/pm/118232/6401759",
     "first": "2026-12-01T17:59:59Z",
     "last": "2026-12-01T17:59:59Z",
+    "veg": false,
+    "source": "Feuerwehr Schermbeck",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Schermbeck",
@@ -33,11 +157,7 @@
         "lon": 6.8391929,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Schermbeck",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wetter (Ruhr)|wetter - brand in absauganlage",
@@ -46,6 +166,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/69783/6401740",
     "first": "2026-12-01T16:26:14Z",
     "last": "2026-12-01T16:26:14Z",
+    "veg": false,
+    "source": "Feuerwehr Wetter (Ruhr)",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wetter",
@@ -53,11 +177,7 @@
         "lon": 7.3951553,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wetter (Ruhr)",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Hagen|brandeinsatz zentrum für seelische gesundheit hohenlimburg - elsey, zwei verletzte personen",
@@ -66,6 +186,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/129251/6401726",
     "first": "2026-12-01T15:56:51Z",
     "last": "2026-12-01T15:56:51Z",
+    "veg": false,
+    "source": "Feuerwehr Hagen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Hagen",
@@ -73,11 +197,7 @@
         "lon": 7.473296,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Hagen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Stuttgart|gebäudebrand direkt neben feuerwehrhaus",
@@ -4271,192 +4391,6 @@
         "name": "Baden- Baden",
         "lat": 48.757452,
         "lon": 8.2437384,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Altena|brand im gebäude einer kfz-werkstatt - rund 120 kräfte im einsatz",
-    "status": "out",
-    "title": "Brand im Gebäude einer Kfz-Werkstatt - Rund 120 Kräfte im Einsatz",
-    "link": "https://www.presseportal.de/blaulicht/pm/183084/6382879",
-    "first": "2026-11-03T01:21:21Z",
-    "last": "2026-11-03T01:21:21Z",
-    "veg": false,
-    "source": "Feuerwehr Altena",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Altena",
-        "lat": 51.2990263,
-        "lon": 7.6734841,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|brennende gartenhütte in ronsdorf",
-    "status": "out",
-    "title": "Brennende Gartenhütte in Ronsdorf",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6382863",
-    "first": "2026-11-02T20:03:54Z",
-    "last": "2026-11-02T20:03:54Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Remscheid|brand in einer diskothek auf der nordstraße",
-    "status": "active",
-    "title": "Brand in einer Diskothek auf der Nordstraße",
-    "link": "https://www.presseportal.de/blaulicht/pm/115882/6382851",
-    "first": "2026-11-02T18:15:00Z",
-    "last": "2026-11-02T18:15:00Z",
-    "veg": false,
-    "source": "Feuerwehr Remscheid",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Remscheid",
-        "lat": 51.1798706,
-        "lon": 7.1943544,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Aalen|ostalbkreis: wohnungsbrand - garage beschmiert - unfälle",
-    "status": "out",
-    "title": "Ostalbkreis: Wohnungsbrand - Garage beschmiert - Unfälle",
-    "link": "https://www.presseportal.de/blaulicht/pm/110969/6382788",
-    "first": "2026-11-02T15:49:57Z",
-    "last": "2026-11-02T15:49:57Z",
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ostalbkreis",
-        "lat": 48.8777738,
-        "lon": 10.0337317,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(gp) göppingen - zwei autos, ein raub der flammen / die polizei ermittelt seit sonntag nach einem brand zweier fahrzeuge in göppingen.",
-    "status": "active",
-    "title": "(GP) Göppingen - Zwei Autos, ein Raub der Flammen / Die Polizei ermittelt seit Sonntag nach einem Brand zweier Fahrzeuge in Göppingen.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6382783",
-    "first": "2026-11-02T15:45:00Z",
-    "last": "2026-11-02T15:45:00Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Göppingen",
-        "lat": 48.7031377,
-        "lon": 9.6541116,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Kreispolizeibehörde Viersen|viersen-süchteln: brand in einer scheune - polizei sucht zeuginnen und zeugen",
-    "status": "active",
-    "title": "Viersen-Süchteln: Brand in einer Scheune - Polizei sucht Zeuginnen und Zeugen",
-    "link": "https://www.presseportal.de/blaulicht/pm/65857/6382779",
-    "first": "2026-11-02T15:43:35Z",
-    "last": "2026-11-02T15:43:35Z",
-    "veg": false,
-    "source": "Kreispolizeibehörde Viersen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Viersen-Süchteln",
-        "lat": 51.2710108,
-        "lon": 6.3527784,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizei Coesfeld|senden, schliekhege/garage in brand gesetzt - polizei ermittelt",
-    "status": "active",
-    "title": "Senden, Schliekhege/Garage in Brand gesetzt - Polizei ermittelt",
-    "link": "https://www.presseportal.de/blaulicht/pm/6006/6382775",
-    "first": "2026-11-02T15:40:38Z",
-    "last": "2026-11-02T15:40:38Z",
-    "veg": false,
-    "source": "Polizei Coesfeld",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Senden",
-        "lat": 51.8549598,
-        "lon": 7.4883046,
-        "approx": false
-      },
-      {
-        "name": "Schliekhege",
-        "lat": 51.8582294,
-        "lon": 7.4705286,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Hamm|mülltonne und altkleidercontainer in brand gesetzt - zeugen gesucht",
-    "status": "active",
-    "title": "Mülltonne und Altkleidercontainer in Brand gesetzt - Zeugen gesucht",
-    "link": "https://www.presseportal.de/blaulicht/pm/65844/6382104",
-    "first": "2026-11-02T09:51:41Z",
-    "last": "2026-11-02T09:51:41Z",
-    "veg": false,
-    "source": "Polizeipräsidium Hamm",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mülltonne",
-        "lat": 51.3976522,
-        "lon": 8.1466209,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Aalen|ostalbkreis: sachbeschädigung - körperverletzungen - diebstahl - brand - unfallflucht - vandalismus - sonstiges",
-    "status": "out",
-    "title": "Ostalbkreis: Sachbeschädigung - Körperverletzungen - Diebstahl - Brand - Unfallflucht - Vandalismus - Sonstiges",
-    "link": "https://www.presseportal.de/blaulicht/pm/110969/6382059",
-    "first": "2026-11-02T09:13:45Z",
-    "last": "2026-11-02T09:13:45Z",
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ostalbkreis",
-        "lat": 48.8777738,
-        "lon": 10.0337317,
         "approx": false
       }
     ]
