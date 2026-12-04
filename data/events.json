@@ -1,11 +1,147 @@
 [
   {
+    "base": "Freiwillige Feuerwehr Alpen|ausgelöste brandmeldeanlage",
+    "status": "active",
+    "title": "Ausgelöste Brandmeldeanlage",
+    "link": "https://www.presseportal.de/blaulicht/pm/131475/6403486",
+    "first": "2026-12-03T21:32:44Z",
+    "last": "2026-12-03T21:32:44Z",
+    "places": [
+      {
+        "name": "Alpen",
+        "lat": 51.5767474,
+        "lon": 6.5128805,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Alpen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|heidelberg / rohrbach: küchenbrand in mehrfamilienhaus gelöscht - pm nr. 2",
+    "status": "out",
+    "title": "Heidelberg / Rohrbach: Küchenbrand in Mehrfamilienhaus gelöscht - PM Nr. 2",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6403480",
+    "first": "2026-12-03T20:30:50Z",
+    "last": "2026-12-03T20:30:50Z",
+    "places": [
+      {
+        "name": "Heidelberg",
+        "lat": 49.4093582,
+        "lon": 8.694724,
+        "approx": false
+      },
+      {
+        "name": "Rohrbach",
+        "lat": 49.380208,
+        "lon": 8.6873739,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|heidelberg / rohrbach - küchenbrand in mehrfamilienhaus - pm nr. 1",
+    "status": "active",
+    "title": "Heidelberg / Rohrbach - Küchenbrand in Mehrfamilienhaus - PM Nr. 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6403471",
+    "first": "2026-12-03T19:07:43Z",
+    "last": "2026-12-03T19:07:43Z",
+    "places": [
+      {
+        "name": "Heidelberg",
+        "lat": 49.4093582,
+        "lon": 8.694724,
+        "approx": false
+      },
+      {
+        "name": "Rohrbach",
+        "lat": 49.380208,
+        "lon": 8.6873739,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehren im Landkreis Esslingen|wohnungsbrand in weilheim an der teck - feuerwehr rettet eine person",
+    "status": "out",
+    "title": "Wohnungsbrand in Weilheim an der Teck - Feuerwehr rettet eine Person",
+    "link": "https://www.presseportal.de/blaulicht/pm/177478/6403470",
+    "first": "2026-12-03T18:51:30Z",
+    "last": "2026-12-03T18:51:30Z",
+    "places": [
+      {
+        "name": "Landkreis Esslingen",
+        "lat": 48.6503656,
+        "lon": 9.3560708,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehren im Landkreis Esslingen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Ludwigsburg|erdmannhausen: hausbrand fordert ein todesopfer - 2. meldung",
+    "status": "active",
+    "title": "Erdmannhausen: Hausbrand fordert ein Todesopfer - 2. Meldung",
+    "link": "https://www.presseportal.de/blaulicht/pm/110974/6403447",
+    "first": "2026-12-03T16:47:30Z",
+    "last": "2026-12-03T16:47:30Z",
+    "places": [
+      {
+        "name": "Erdmannhausen",
+        "lat": 48.9404684,
+        "lon": 9.2961577,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Ludwigsburg|ludwigsburg-eglosheim: 53-jähriger wirft feuerwerkskörper in richtung von polizeibeamten",
+    "status": "active",
+    "title": "Ludwigsburg-Eglosheim: 53-Jähriger wirft Feuerwerkskörper in Richtung von Polizeibeamten",
+    "link": "https://www.presseportal.de/blaulicht/pm/110974/6403375",
+    "first": "2026-12-03T15:05:25Z",
+    "last": "2026-12-03T15:05:25Z",
+    "places": [
+      {
+        "name": "Ludwigsburg-Eglosheim",
+        "lat": 48.909746,
+        "lon": 9.1711704,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Oberhausen|großbrand im keller eines mehrfamilienhauses - 23 personen betroffen, vier schwerverletzte",
     "status": "active",
     "title": "Großbrand im Keller eines Mehrfamilienhauses - 23 Personen betroffen, vier Schwerverletzte",
     "link": "https://www.presseportal.de/blaulicht/pm/115881/6402615",
     "first": "2026-12-02T23:27:38Z",
     "last": "2026-12-02T23:27:38Z",
+    "veg": false,
+    "source": "Feuerwehr Oberhausen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Oberhausen",
@@ -13,11 +149,7 @@
         "lon": 6.8514435,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Oberhausen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Plettenberg|ortsteil ohle - angebranntes essen sorgt für feuerwehreinsatz",
@@ -26,6 +158,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116600/6402603",
     "first": "2026-12-02T20:08:36Z",
     "last": "2026-12-02T20:08:36Z",
+    "veg": false,
+    "source": "Feuerwehr Plettenberg",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Plettenberg",
@@ -33,11 +169,7 @@
         "lon": 7.8745627,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Plettenberg",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Sprockhövel|brand in gartenhütte",
@@ -46,6 +178,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/69788/6402600",
     "first": "2026-12-02T19:44:28Z",
     "last": "2026-12-02T19:44:28Z",
+    "veg": false,
+    "source": "Feuerwehr Sprockhövel",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Sprockhövel",
@@ -53,11 +189,7 @@
         "lon": 7.2485905,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Sprockhövel",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr der Stadt Arnsberg|25 absolventen beim sprechfunkerlehrgang verstärken ehrenamtliche feuer-wehr-einheiten",
@@ -66,6 +198,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116297/6402526",
     "first": "2026-12-02T16:01:05Z",
     "last": "2026-12-02T16:01:05Z",
+    "veg": false,
+    "source": "Feuerwehr der Stadt Arnsberg",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Arnsberg",
@@ -73,11 +209,7 @@
         "lon": 8.0448507,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr der Stadt Arnsberg",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Minden|eine person bei wohnungsbrand in minden rodenbeck verstorben",
@@ -86,6 +218,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/152228/6402521",
     "first": "2026-12-02T15:56:44Z",
     "last": "2026-12-02T15:56:44Z",
+    "veg": false,
+    "source": "Feuerwehr Minden",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Minden",
@@ -93,11 +229,7 @@
         "lon": 8.9168852,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Minden",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|heidelberg: brand auf mehrstöckigem gebäude",
@@ -106,6 +238,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6402515",
     "first": "2026-12-02T15:46:48Z",
     "last": "2026-12-02T15:46:48Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Heidelberg",
@@ -113,11 +249,7 @@
         "lon": 8.694724,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Sprockhövel|brand in gewerbeobjekt",
@@ -4285,112 +4417,6 @@
         "name": "Biberach",
         "lat": 48.3388818,
         "lon": 8.0281354,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Stuttgart|brand eines müllfahrzeugs auf der bab8",
-    "status": "out",
-    "title": "Brand eines Müllfahrzeugs auf der BAB8",
-    "link": "https://www.presseportal.de/blaulicht/pm/161590/6383672",
-    "first": "2026-11-03T23:43:44Z",
-    "last": "2026-11-03T23:43:44Z",
-    "veg": false,
-    "source": "Feuerwehr Stuttgart",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Stuttgart",
-        "lat": 48.7784485,
-        "lon": 9.1800132,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Kreispolizeibehörde Heinsberg|übach-palenberg - brand eines wohnhauses",
-    "status": "out",
-    "title": "Übach-Palenberg - Brand eines Wohnhauses",
-    "link": "https://www.presseportal.de/blaulicht/pm/65845/6383641",
-    "first": "2026-11-03T17:26:37Z",
-    "last": "2026-11-03T17:26:37Z",
-    "veg": false,
-    "source": "Kreispolizeibehörde Heinsberg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Übach-Palenberg",
-        "lat": 50.9213799,
-        "lon": 6.1128698,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Aalen|schwäbisch hall/sulzdorf: gebäudebrand",
-    "status": "active",
-    "title": "Schwäbisch Hall/Sulzdorf: Gebäudebrand",
-    "link": "https://www.presseportal.de/blaulicht/pm/110969/6383637",
-    "first": "2026-11-03T17:00:50Z",
-    "last": "2026-11-03T17:00:50Z",
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Schwäbisch Hall",
-        "lat": 49.1124305,
-        "lon": 9.7371246,
-        "approx": false
-      },
-      {
-        "name": "Sulzdorf",
-        "lat": 49.1029786,
-        "lon": 9.8390007,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Landeskriminalamt Baden-Württemberg|lka-bw: weitere festnahme im zusammenhang mit brandanschlag auf terminal eines satelliteninternetdienstes in polen - gemeinsame medieninformation der generalstaatsanwaltschaft stuttgart und des lka bw",
-    "status": "active",
-    "title": "LKA-BW: Weitere Festnahme im Zusammenhang mit Brandanschlag auf Terminal eines Satelliteninternetdienstes in Polen - Gemeinsame Medieninformation der Generalstaatsanwaltschaft Stuttgart und des LKA BW",
-    "link": "https://www.presseportal.de/blaulicht/pm/110980/6383631",
-    "first": "2026-11-03T16:52:07Z",
-    "last": "2026-11-03T16:52:07Z",
-    "veg": false,
-    "source": "Landeskriminalamt Baden-Württemberg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "LKA-BW",
-        "lat": 48.7672836,
-        "lon": 9.2517713,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Offenburg|baden- baden - brand einer gaslaterne",
-    "status": "contained",
-    "title": "Baden- Baden - Brand einer Gaslaterne",
-    "link": "https://www.presseportal.de/blaulicht/pm/110975/6383051",
-    "first": "2026-11-03T09:18:55Z",
-    "last": "2026-11-03T09:18:55Z",
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Baden- Baden",
-        "lat": 48.757452,
-        "lon": 8.2437384,
         "approx": false
       }
     ]
