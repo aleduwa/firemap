@@ -1,11 +1,75 @@
 [
   {
+    "base": "Feuerwehr Essen|feuer auf einem balkon greift auf wohnung über - wohnung nicht mehr nutzbar",
+    "status": "out",
+    "title": "Feuer auf einem Balkon greift auf Wohnung über - Wohnung nicht mehr nutzbar",
+    "link": "https://www.presseportal.de/blaulicht/pm/56893/6404240",
+    "first": "2026-12-04T22:21:55Z",
+    "last": "2026-12-04T22:21:55Z",
+    "places": [
+      {
+        "name": "Essen",
+        "lat": 51.4582235,
+        "lon": 7.0158171,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Heilbronn|main-tauber-kreis: brand",
+    "status": "active",
+    "title": "Main-Tauber-Kreis: Brand",
+    "link": "https://www.presseportal.de/blaulicht/pm/110971/6404170",
+    "first": "2026-12-04T15:13:31Z",
+    "last": "2026-12-04T15:13:31Z",
+    "places": [
+      {
+        "name": "Main-Tauber-Kreis",
+        "lat": 49.5713631,
+        "lon": 9.6999301,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Heilbronn",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Heilbronn|stadt- und landkreis heilbronn: brand",
+    "status": "active",
+    "title": "Stadt- und Landkreis Heilbronn: Brand",
+    "link": "https://www.presseportal.de/blaulicht/pm/110971/6404165",
+    "first": "2026-12-04T15:06:21Z",
+    "last": "2026-12-04T15:06:21Z",
+    "places": [
+      {
+        "name": "Stadt-",
+        "lat": 49.4093582,
+        "lon": 8.694724,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Heilbronn",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Polizei Duisburg|beeck: polizei stellt drogen, waffen und erlaubnispflichtige feuerwerkskörper sicher",
     "status": "active",
     "title": "Beeck: Polizei stellt Drogen, Waffen und erlaubnispflichtige Feuerwerkskörper sicher",
     "link": "https://www.presseportal.de/blaulicht/pm/50510/6404090",
     "first": "2026-12-04T13:52:39Z",
     "last": "2026-12-04T13:52:39Z",
+    "veg": false,
+    "source": "Polizei Duisburg",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Beeck",
@@ -13,11 +77,7 @@
         "lon": 6.7342224,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizei Duisburg",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|ühlingen- birkendorf/ obermettingen: brand beim bauwagen",
@@ -26,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6404036",
     "first": "2026-12-04T13:20:31Z",
     "last": "2026-12-04T13:20:31Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Ühlingen- Birkendorf",
@@ -39,11 +103,7 @@
         "lon": 8.3598909,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Alpen|ausgelöste brandmeldeanlage",
@@ -4343,86 +4403,6 @@
         "name": "Attendorn",
         "lat": 51.1250541,
         "lon": 7.9010992,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Krefeld|großbrand in gewerbebetrieb in krefeld-inrath - umfangreiche löscharbeiten bis in die abendstunden",
-    "status": "out",
-    "title": "Großbrand in Gewerbebetrieb in Krefeld-Inrath - Umfangreiche Löscharbeiten bis in die Abendstunden",
-    "link": "https://www.presseportal.de/blaulicht/pm/115878/6384387",
-    "first": "2026-11-04T21:22:29Z",
-    "last": "2026-11-04T21:22:29Z",
-    "veg": false,
-    "source": "Feuerwehr Krefeld",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Krefeld",
-        "lat": 51.3331205,
-        "lon": 6.5623343,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Dortmund|wohnungsbrand in dortmund-bodelschwingh",
-    "status": "active",
-    "title": "Wohnungsbrand in Dortmund-Bodelschwingh",
-    "link": "https://www.presseportal.de/blaulicht/pm/115869/6384383",
-    "first": "2026-11-04T20:26:38Z",
-    "last": "2026-11-04T20:26:38Z",
-    "veg": true,
-    "source": "Feuerwehr Dortmund",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Dortmund",
-        "lat": 51.5142273,
-        "lon": 7.4652789,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Heilbronn|hohenlohekreis: traktor in brand geraten",
-    "status": "active",
-    "title": "Hohenlohekreis: Traktor in Brand geraten",
-    "link": "https://www.presseportal.de/blaulicht/pm/110971/6384351",
-    "first": "2026-11-04T17:05:29Z",
-    "last": "2026-11-04T17:05:29Z",
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Hohenlohekreis",
-        "lat": 49.2725125,
-        "lon": 9.6057331,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Düsseldorf|kellerbrand in mehrfamilienhaus in pempelfort - umfangreiche lüftungsmaßnahmen",
-    "status": "out",
-    "title": "Kellerbrand in Mehrfamilienhaus in Pempelfort - Umfangreiche Lüftungsmaßnahmen",
-    "link": "https://www.presseportal.de/blaulicht/pm/115876/6384253",
-    "first": "2026-11-04T14:48:18Z",
-    "last": "2026-11-04T14:48:18Z",
-    "veg": false,
-    "source": "Feuerwehr Düsseldorf",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Düsseldorf",
-        "lat": 51.2254018,
-        "lon": 6.7763137,
         "approx": false
       }
     ]
