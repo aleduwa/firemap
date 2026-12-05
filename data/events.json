@@ -1,11 +1,75 @@
 [
   {
+    "base": "Feuerwehr Essen|feuer auf garagenhof - feuerwehr verhindert weitere brandausbreitung",
+    "status": "out",
+    "title": "Feuer auf Garagenhof - Feuerwehr verhindert weitere Brandausbreitung",
+    "link": "https://www.presseportal.de/blaulicht/pm/56893/6404405",
+    "first": "2026-12-05T21:05:35Z",
+    "last": "2026-12-05T21:05:35Z",
+    "places": [
+      {
+        "name": "Essen",
+        "lat": 51.4582235,
+        "lon": 7.0158171,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Pforzheim|zwei parallele einsätze - verkehrsunfall und wohnungsbrand",
+    "status": "out",
+    "title": "Zwei parallele Einsätze - Verkehrsunfall und Wohnungsbrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/151867/6404400",
+    "first": "2026-12-05T20:05:11Z",
+    "last": "2026-12-05T20:05:11Z",
+    "places": [
+      {
+        "name": "Pforzheim",
+        "lat": 48.890934,
+        "lon": 8.7025509,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Pforzheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Düren|zimmerbrand in düren-gürzenich - feuerwehr rettet katze",
+    "status": "contained",
+    "title": "Zimmerbrand in Düren-Gürzenich - Feuerwehr rettet Katze",
+    "link": "https://www.presseportal.de/blaulicht/pm/134173/6404381",
+    "first": "2026-12-05T15:15:59Z",
+    "last": "2026-12-05T15:15:59Z",
+    "places": [
+      {
+        "name": "Düren",
+        "lat": 50.8031684,
+        "lon": 6.4820806,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Düren",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Plettenberg|ortsteil eschen - wohnungsbrand in mehrfamilienhaus und containerbrand",
     "status": "active",
     "title": "Ortsteil Eschen - Wohnungsbrand in Mehrfamilienhaus und Containerbrand",
     "link": "https://www.presseportal.de/blaulicht/pm/116600/6404333",
     "first": "2026-12-05T10:47:46Z",
     "last": "2026-12-05T10:47:46Z",
+    "veg": false,
+    "source": "Feuerwehr Plettenberg",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Plettenberg",
@@ -13,11 +77,7 @@
         "lon": 7.8745627,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Plettenberg",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mönchengladbach|brand im keller eines mehrfamilienhauses",
@@ -26,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115879/6404271",
     "first": "2026-12-05T06:52:05Z",
     "last": "2026-12-05T06:52:05Z",
+    "veg": false,
+    "source": "Feuerwehr Mönchengladbach",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mönchengladbach",
@@ -33,11 +97,7 @@
         "lon": 6.4353792,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Pforzheim|(enzkreis) neuhausen - kellerbrand",
@@ -4203,86 +4263,6 @@
         "name": "Mönchengladbach",
         "lat": 51.1947131,
         "lon": 6.4353792,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mönchengladbach|brand im dachbereich eines supermarktes",
-    "status": "active",
-    "title": "Brand im Dachbereich eines Supermarktes",
-    "link": "https://www.presseportal.de/blaulicht/pm/115879/6385078",
-    "first": "2026-11-05T15:17:10Z",
-    "last": "2026-11-05T15:17:10Z",
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mönchengladbach",
-        "lat": 51.1947131,
-        "lon": 6.4353792,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|schopfheim: verdacht der brandstiftung bei autohaus - polizei sucht zeugen",
-    "status": "out",
-    "title": "Schopfheim: Verdacht der Brandstiftung bei Autohaus - Polizei sucht Zeugen",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6385059",
-    "first": "2026-11-05T15:00:48Z",
-    "last": "2026-11-05T15:00:48Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Schopfheim",
-        "lat": 47.6500525,
-        "lon": 7.8216997,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|rheinfelden: brand an einer heizungsanlage in adelhausen",
-    "status": "out",
-    "title": "Rheinfelden: Brand an einer Heizungsanlage in Adelhausen",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6385055",
-    "first": "2026-11-05T14:57:24Z",
-    "last": "2026-11-05T14:57:24Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Rheinfelden",
-        "lat": 47.5605924,
-        "lon": 7.7861959,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|lörrach: brand in küche in brombach",
-    "status": "out",
-    "title": "Lörrach: Brand in Küche in Brombach",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6385049",
-    "first": "2026-11-05T14:52:55Z",
-    "last": "2026-11-05T14:52:55Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Lörrach",
-        "lat": 47.6120896,
-        "lon": 7.6607218,
         "approx": false
       }
     ]
