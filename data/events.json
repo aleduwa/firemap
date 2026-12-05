@@ -1,11 +1,55 @@
 [
   {
+    "base": "Feuerwehr Plettenberg|ortsteil eschen - wohnungsbrand in mehrfamilienhaus und containerbrand",
+    "status": "active",
+    "title": "Ortsteil Eschen - Wohnungsbrand in Mehrfamilienhaus und Containerbrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/116600/6404333",
+    "first": "2026-12-05T10:47:46Z",
+    "last": "2026-12-05T10:47:46Z",
+    "places": [
+      {
+        "name": "Plettenberg",
+        "lat": 51.2136798,
+        "lon": 7.8745627,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Plettenberg",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Mönchengladbach|brand im keller eines mehrfamilienhauses",
+    "status": "active",
+    "title": "Brand im Keller eines Mehrfamilienhauses",
+    "link": "https://www.presseportal.de/blaulicht/pm/115879/6404271",
+    "first": "2026-12-05T06:52:05Z",
+    "last": "2026-12-05T06:52:05Z",
+    "places": [
+      {
+        "name": "Mönchengladbach",
+        "lat": 51.1947131,
+        "lon": 6.4353792,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Mönchengladbach",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Pforzheim|(enzkreis) neuhausen - kellerbrand",
     "status": "active",
     "title": "(Enzkreis) Neuhausen - Kellerbrand",
     "link": "https://www.presseportal.de/blaulicht/pm/137462/6404242",
     "first": "2026-12-04T22:33:21Z",
     "last": "2026-12-04T22:33:21Z",
+    "veg": false,
+    "source": "Polizeipräsidium Pforzheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Neuhausen",
@@ -13,11 +57,7 @@
         "lon": 8.9283473,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Pforzheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Essen|feuer auf einem balkon greift auf wohnung über - wohnung nicht mehr nutzbar",
@@ -4243,106 +4283,6 @@
         "name": "Lörrach",
         "lat": 47.6120896,
         "lon": 7.6607218,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wetter (Ruhr)|verkehrsunfall am mittwochabend und brandmeldealarm am folgenden vormittag",
-    "status": "active",
-    "title": "Verkehrsunfall am Mittwochabend und Brandmeldealarm am folgenden Vormittag",
-    "link": "https://www.presseportal.de/blaulicht/pm/69783/6384799",
-    "first": "2026-11-05T11:38:01Z",
-    "last": "2026-11-05T11:38:01Z",
-    "veg": false,
-    "source": "Feuerwehr Wetter (Ruhr)",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wetter (Ruhr)",
-        "lat": 51.3879463,
-        "lon": 7.3951553,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Kreispolizeibehörde Unna|selm - brand in einem mehrfamilienhaus mit zwei leicht verletzten",
-    "status": "out",
-    "title": "Selm - Brand in einem Mehrfamilienhaus mit zwei leicht Verletzten",
-    "link": "https://www.presseportal.de/blaulicht/pm/65856/6384786",
-    "first": "2026-11-05T11:27:03Z",
-    "last": "2026-11-05T11:27:03Z",
-    "veg": false,
-    "source": "Kreispolizeibehörde Unna",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Selm",
-        "lat": 51.7005549,
-        "lon": 7.468614,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|mannheim: kellerbrand in mehrfamilienhaus",
-    "status": "active",
-    "title": "Mannheim: Kellerbrand in Mehrfamilienhaus",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6384771",
-    "first": "2026-11-05T11:16:39Z",
-    "last": "2026-11-05T11:16:39Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Mannheim",
-        "lat": 49.4892913,
-        "lon": 8.4673098,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Karlsruhe|(ka) stutensee - zeugen nach brand von drei pferdeanhängern gesucht",
-    "status": "active",
-    "title": "(KA) Stutensee - Zeugen nach Brand von drei Pferdeanhängern gesucht",
-    "link": "https://www.presseportal.de/blaulicht/pm/110972/6384736",
-    "first": "2026-11-05T11:02:04Z",
-    "last": "2026-11-05T11:02:04Z",
-    "veg": false,
-    "source": "Polizeipräsidium Karlsruhe",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Stutensee",
-        "lat": 49.0895249,
-        "lon": 8.4856806,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(hdh) heidenheim - dachstuhl brennt / am donnerstag entstand bei einem brand in einem wohnhaus in heidenheim a.d. brenz sachschaden. zwei personen kamen mit rauchgasvergiftung ins krankenhaus.",
-    "status": "active",
-    "title": "(HDH) Heidenheim - Dachstuhl brennt / Am Donnerstag entstand bei einem Brand in einem Wohnhaus in Heidenheim a.d. Brenz Sachschaden. Zwei Personen kamen mit Rauchgasvergiftung ins Krankenhaus.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6384711",
-    "first": "2026-11-05T10:48:15Z",
-    "last": "2026-11-05T10:48:15Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Heidenheim",
-        "lat": 48.6767637,
-        "lon": 10.152923,
         "approx": false
       }
     ]
