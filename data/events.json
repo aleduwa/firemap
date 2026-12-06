@@ -1,11 +1,35 @@
 [
   {
+    "base": "Feuerwehr Bochum|brand in lagerhalle an der hanielstraße - feuerwehr verhindert brandausbreitung",
+    "status": "contained",
+    "title": "Brand in Lagerhalle an der Hanielstraße - Feuerwehr verhindert Brandausbreitung",
+    "link": "https://www.presseportal.de/blaulicht/pm/115868/6404416",
+    "first": "2026-12-05T23:31:45Z",
+    "last": "2026-12-05T23:31:45Z",
+    "places": [
+      {
+        "name": "Bochum",
+        "lat": 51.4818111,
+        "lon": 7.2196635,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Bochum",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Essen|feuer auf garagenhof - feuerwehr verhindert weitere brandausbreitung",
     "status": "out",
     "title": "Feuer auf Garagenhof - Feuerwehr verhindert weitere Brandausbreitung",
     "link": "https://www.presseportal.de/blaulicht/pm/56893/6404405",
     "first": "2026-12-05T21:05:35Z",
     "last": "2026-12-05T21:05:35Z",
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Essen",
@@ -13,11 +37,7 @@
         "lon": 7.0158171,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Pforzheim|zwei parallele einsätze - verkehrsunfall und wohnungsbrand",
@@ -26,6 +46,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/151867/6404400",
     "first": "2026-12-05T20:05:11Z",
     "last": "2026-12-05T20:05:11Z",
+    "veg": false,
+    "source": "Feuerwehr Pforzheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Pforzheim",
@@ -33,11 +57,7 @@
         "lon": 8.7025509,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Pforzheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Düren|zimmerbrand in düren-gürzenich - feuerwehr rettet katze",
@@ -46,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/134173/6404381",
     "first": "2026-12-05T15:15:59Z",
     "last": "2026-12-05T15:15:59Z",
+    "veg": false,
+    "source": "Feuerwehr Düren",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Düren",
@@ -53,11 +77,7 @@
         "lon": 6.4820806,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Düren",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Plettenberg|ortsteil eschen - wohnungsbrand in mehrfamilienhaus und containerbrand",
@@ -4243,26 +4263,6 @@
         "name": "Konstanz",
         "lat": 47.659216,
         "lon": 9.1750718,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mönchengladbach|verkehrsunfall vor der feuer- und rettungswache ii",
-    "status": "active",
-    "title": "Verkehrsunfall vor der Feuer- und Rettungswache II",
-    "link": "https://www.presseportal.de/blaulicht/pm/115879/6385189",
-    "first": "2026-11-05T22:12:09Z",
-    "last": "2026-11-05T22:12:09Z",
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mönchengladbach",
-        "lat": 51.1947131,
-        "lon": 6.4353792,
         "approx": false
       }
     ]
