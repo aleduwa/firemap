@@ -1,5 +1,145 @@
 [
   {
+    "base": "Polizeipräsidium Mannheim|hockenheim: brennender lkw auf rastanlage",
+    "status": "active",
+    "title": "Hockenheim: brennender LKW auf Rastanlage",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6404677",
+    "first": "2026-12-06T17:38:26Z",
+    "last": "2026-12-06T17:38:26Z",
+    "places": [
+      {
+        "name": "Hockenheim",
+        "lat": 49.3188892,
+        "lon": 8.5475467,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Wuppertal|kleinbrand im hinterhof eines mehrfamilienhauses in wuppertal",
+    "status": "active",
+    "title": "Kleinbrand im Hinterhof eines Mehrfamilienhauses in Wuppertal",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6404676",
+    "first": "2026-12-06T17:18:27Z",
+    "last": "2026-12-06T17:18:27Z",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Solingen|kellerbrand in mehrfamilienhaus auf der hauptstraße - sieben personen und eine katze über drehleitern gerettet",
+    "status": "active",
+    "title": "Kellerbrand in Mehrfamilienhaus auf der Hauptstraße - sieben Personen und eine Katze über Drehleitern gerettet",
+    "link": "https://www.presseportal.de/blaulicht/pm/115884/6404668",
+    "first": "2026-12-06T16:46:38Z",
+    "last": "2026-12-06T16:46:38Z",
+    "places": [
+      {
+        "name": "Solingen",
+        "lat": 51.1721629,
+        "lon": 7.0845893,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Solingen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Wetter (Ruhr)|ausgelöste brandmeldeanlage am samstag",
+    "status": "active",
+    "title": "Ausgelöste Brandmeldeanlage am Samstag",
+    "link": "https://www.presseportal.de/blaulicht/pm/69783/6404621",
+    "first": "2026-12-06T12:35:00Z",
+    "last": "2026-12-06T12:35:00Z",
+    "places": [
+      {
+        "name": "Wetter (Ruhr)",
+        "lat": 51.3879463,
+        "lon": 7.3951553,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wetter (Ruhr)",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Weinheim|kaminbrand in der rosenbrunnenstraße. freiwillige feuerwehr und drk ortsverein gemeinsam im einsatz",
+    "status": "out",
+    "title": "Kaminbrand in der Rosenbrunnenstraße. Freiwillige Feuerwehr und DRK Ortsverein gemeinsam im Einsatz",
+    "link": "https://www.presseportal.de/blaulicht/pm/179375/6404619",
+    "first": "2026-12-06T12:30:17Z",
+    "last": "2026-12-06T12:30:17Z",
+    "places": [
+      {
+        "name": "Weinheim",
+        "lat": 49.5462349,
+        "lon": 8.6717458,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Dortmund|kellerbrand in dortmund-kirchderne",
+    "status": "out",
+    "title": "Kellerbrand in Dortmund-Kirchderne",
+    "link": "https://www.presseportal.de/blaulicht/pm/115869/6404599",
+    "first": "2026-12-06T11:44:05Z",
+    "last": "2026-12-06T11:44:05Z",
+    "places": [
+      {
+        "name": "Dortmund",
+        "lat": 51.5142273,
+        "lon": 7.4652789,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Dortmund",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Breckerfeld|brandgeruch im gebäude - feuerwehr verhindert ausbreitung",
+    "status": "active",
+    "title": "Brandgeruch im Gebäude - Feuerwehr verhindert Ausbreitung",
+    "link": "https://www.presseportal.de/blaulicht/pm/69791/6404584",
+    "first": "2026-12-06T11:10:29Z",
+    "last": "2026-12-06T11:10:29Z",
+    "places": [
+      {
+        "name": "Breckerfeld",
+        "lat": 51.2603083,
+        "lon": 7.4667789,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Breckerfeld",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Bochum|brand in lagerhalle an der hanielstraße - feuerwehr verhindert brandausbreitung",
     "status": "contained",
     "title": "Brand in Lagerhalle an der Hanielstraße - Feuerwehr verhindert Brandausbreitung",
@@ -4177,92 +4317,6 @@
         "name": "Wuppertal",
         "lat": 51.264018,
         "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|wohnungsbrand in wuppertal ronsdorf",
-    "status": "contained",
-    "title": "Wohnungsbrand in Wuppertal Ronsdorf",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6385862",
-    "first": "2026-11-06T18:39:36Z",
-    "last": "2026-11-06T18:39:36Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|rheinfelden/ herten: kaminbrand löst feuerwehreinsatz aus",
-    "status": "out",
-    "title": "Rheinfelden/ Herten: Kaminbrand löst Feuerwehreinsatz aus",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6385737",
-    "first": "2026-11-06T13:46:54Z",
-    "last": "2026-11-06T13:46:54Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Rheinfelden",
-        "lat": 47.5605924,
-        "lon": 7.7861959,
-        "approx": false
-      },
-      {
-        "name": "Herten",
-        "lat": 47.556031,
-        "lon": 7.7347234,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|wohnung nach brand nicht mehr bewohnbar",
-    "status": "out",
-    "title": "Wohnung nach Brand nicht mehr bewohnbar",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6385714",
-    "first": "2026-11-06T13:29:13Z",
-    "last": "2026-11-06T13:29:13Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Konstanz|scheunenbrand in konstanz-allmannsdorf",
-    "status": "out",
-    "title": "Scheunenbrand in Konstanz-Allmannsdorf",
-    "link": "https://www.presseportal.de/blaulicht/pm/139089/6385688",
-    "first": "2026-11-06T13:00:13Z",
-    "last": "2026-11-06T13:00:13Z",
-    "veg": false,
-    "source": "Feuerwehr Konstanz",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Konstanz",
-        "lat": 47.659216,
-        "lon": 9.1750718,
         "approx": false
       }
     ]
