@@ -1,16 +1,68 @@
 [
   {
-    "base": "Polizeipräsidium Mannheim|hockenheim: brennender lkw auf rastanlage",
+    "base": "Feuerwehr Detmold|rauchentwicklung durch brennende kaminverkleidung",
+    "status": "out",
+    "title": "Rauchentwicklung durch brennende Kaminverkleidung",
+    "link": "https://www.presseportal.de/blaulicht/pm/116239/6404707",
+    "first": "2026-12-06T23:10:28Z",
+    "last": "2026-12-06T23:10:28Z",
+    "places": [
+      {
+        "name": "Detmold",
+        "lat": 51.936284,
+        "lon": 8.8791526,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Detmold",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Remscheid|kaminbrand in bliedinghausen/feuer greift auf dachkonstruktion über",
     "status": "active",
-    "title": "Hockenheim: brennender LKW auf Rastanlage",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6404677",
-    "first": "2026-12-06T17:38:26Z",
-    "last": "2026-12-06T17:38:26Z",
+    "title": "Kaminbrand in Bliedinghausen/Feuer greift auf Dachkonstruktion über",
+    "link": "https://www.presseportal.de/blaulicht/pm/115882/6404704",
+    "first": "2026-12-06T22:53:41Z",
+    "last": "2026-12-06T22:53:41Z",
+    "places": [
+      {
+        "name": "Remscheid",
+        "lat": 51.1798706,
+        "lon": 7.1943544,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Remscheid",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|hockenheim/rhein-neckar-kreis/bab 6: brennender lkw auf rastanlage - pm 2",
+    "status": "active",
+    "title": "Hockenheim/Rhein-Neckar-Kreis/BAB 6: Brennender LKW auf Rastanlage - PM 2",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6404701",
+    "first": "2026-12-06T22:04:54Z",
+    "last": "2026-12-06T22:04:54Z",
     "places": [
       {
         "name": "Hockenheim",
         "lat": 49.3188892,
         "lon": 8.5475467,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      },
+      {
+        "name": "BAB 6",
+        "lat": 49.4957903,
+        "lon": 8.5574228,
         "approx": false
       }
     ],
@@ -20,32 +72,32 @@
     "updates": 0
   },
   {
-    "base": "Feuerwehr Wuppertal|kleinbrand im hinterhof eines mehrfamilienhauses in wuppertal",
-    "status": "active",
-    "title": "Kleinbrand im Hinterhof eines Mehrfamilienhauses in Wuppertal",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6404676",
-    "first": "2026-12-06T17:18:27Z",
-    "last": "2026-12-06T17:18:27Z",
+    "base": "Feuerwehr Essen|brennender adventskranz - rauchwarnmelder und aufmerksame nachbarn verhindern schlimmeres",
+    "status": "out",
+    "title": "Brennender Adventskranz - Rauchwarnmelder und aufmerksame Nachbarn verhindern Schlimmeres",
+    "link": "https://www.presseportal.de/blaulicht/pm/56893/6404694",
+    "first": "2026-12-06T21:06:56Z",
+    "last": "2026-12-06T21:06:56Z",
     "places": [
       {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
+        "name": "Essen",
+        "lat": 51.4582235,
+        "lon": 7.0158171,
+        "approx": true
       }
     ],
     "veg": false,
-    "source": "Feuerwehr Wuppertal",
+    "source": "Feuerwehr Essen",
     "region": "NRW",
     "updates": 0
   },
   {
-    "base": "Feuerwehr Solingen|kellerbrand in mehrfamilienhaus auf der hauptstraße - sieben personen und eine katze über drehleitern gerettet",
+    "base": "Feuerwehr Solingen|dachstuhlbrand in der hossenhauser straße - feuerwehr im großeinsatz",
     "status": "active",
-    "title": "Kellerbrand in Mehrfamilienhaus auf der Hauptstraße - sieben Personen und eine Katze über Drehleitern gerettet",
-    "link": "https://www.presseportal.de/blaulicht/pm/115884/6404668",
-    "first": "2026-12-06T16:46:38Z",
-    "last": "2026-12-06T16:46:38Z",
+    "title": "Dachstuhlbrand in der Hossenhauser Straße - Feuerwehr im Großeinsatz",
+    "link": "https://www.presseportal.de/blaulicht/pm/115884/6404692",
+    "first": "2026-12-06T20:50:09Z",
+    "last": "2026-12-06T20:50:09Z",
     "places": [
       {
         "name": "Solingen",
@@ -60,12 +112,96 @@
     "updates": 0
   },
   {
+    "base": "Feuerwehr Dörentrup|erneuter hallenbrand bei einem entsorgungsbetrieb in humfeld - feuerwehr verhindert ausbreitung des feuers",
+    "status": "out",
+    "title": "Erneuter Hallenbrand bei einem Entsorgungsbetrieb in Humfeld - Feuerwehr verhindert Ausbreitung des Feuers",
+    "link": "https://www.presseportal.de/blaulicht/pm/179920/6404686",
+    "first": "2026-12-06T19:54:23Z",
+    "last": "2026-12-06T19:54:23Z",
+    "places": [
+      {
+        "name": "Dörentrup",
+        "lat": 52.0408142,
+        "lon": 9.0033681,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Dörentrup",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|hockenheim: brennender lkw auf rastanlage",
+    "status": "active",
+    "title": "Hockenheim: brennender LKW auf Rastanlage",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6404677",
+    "first": "2026-12-06T17:38:26Z",
+    "last": "2026-12-06T17:38:26Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
+    "places": [
+      {
+        "name": "Hockenheim",
+        "lat": 49.3188892,
+        "lon": 8.5475467,
+        "approx": false
+      }
+    ]
+  },
+  {
+    "base": "Feuerwehr Wuppertal|kleinbrand im hinterhof eines mehrfamilienhauses in wuppertal",
+    "status": "active",
+    "title": "Kleinbrand im Hinterhof eines Mehrfamilienhauses in Wuppertal",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6404676",
+    "first": "2026-12-06T17:18:27Z",
+    "last": "2026-12-06T17:18:27Z",
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "updates": 0,
+    "region": "NRW",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": false
+      }
+    ]
+  },
+  {
+    "base": "Feuerwehr Solingen|kellerbrand in mehrfamilienhaus auf der hauptstraße - sieben personen und eine katze über drehleitern gerettet",
+    "status": "active",
+    "title": "Kellerbrand in Mehrfamilienhaus auf der Hauptstraße - sieben Personen und eine Katze über Drehleitern gerettet",
+    "link": "https://www.presseportal.de/blaulicht/pm/115884/6404668",
+    "first": "2026-12-06T16:46:38Z",
+    "last": "2026-12-06T16:46:38Z",
+    "veg": false,
+    "source": "Feuerwehr Solingen",
+    "updates": 0,
+    "region": "NRW",
+    "places": [
+      {
+        "name": "Solingen",
+        "lat": 51.1721629,
+        "lon": 7.0845893,
+        "approx": false
+      }
+    ]
+  },
+  {
     "base": "Feuerwehr Wetter (Ruhr)|ausgelöste brandmeldeanlage am samstag",
     "status": "active",
     "title": "Ausgelöste Brandmeldeanlage am Samstag",
     "link": "https://www.presseportal.de/blaulicht/pm/69783/6404621",
     "first": "2026-12-06T12:35:00Z",
     "last": "2026-12-06T12:35:00Z",
+    "veg": false,
+    "source": "Feuerwehr Wetter (Ruhr)",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wetter (Ruhr)",
@@ -73,11 +209,7 @@
         "lon": 7.3951553,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wetter (Ruhr)",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Weinheim|kaminbrand in der rosenbrunnenstraße. freiwillige feuerwehr und drk ortsverein gemeinsam im einsatz",
@@ -86,6 +218,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/179375/6404619",
     "first": "2026-12-06T12:30:17Z",
     "last": "2026-12-06T12:30:17Z",
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -93,11 +229,7 @@
         "lon": 8.6717458,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Dortmund|kellerbrand in dortmund-kirchderne",
@@ -106,6 +238,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115869/6404599",
     "first": "2026-12-06T11:44:05Z",
     "last": "2026-12-06T11:44:05Z",
+    "veg": false,
+    "source": "Feuerwehr Dortmund",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Dortmund",
@@ -113,11 +249,7 @@
         "lon": 7.4652789,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Dortmund",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Breckerfeld|brandgeruch im gebäude - feuerwehr verhindert ausbreitung",
@@ -126,6 +258,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/69791/6404584",
     "first": "2026-12-06T11:10:29Z",
     "last": "2026-12-06T11:10:29Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Breckerfeld",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Breckerfeld",
@@ -133,11 +269,7 @@
         "lon": 7.4667789,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Breckerfeld",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bochum|brand in lagerhalle an der hanielstraße - feuerwehr verhindert brandausbreitung",
@@ -4277,46 +4409,6 @@
         "name": "Bochum",
         "lat": 51.4818111,
         "lon": 7.2196635,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Offenburg|zwei brandmeldungen in kurzer folge in offenburg - zwei personen ins freie geführt.",
-    "status": "active",
-    "title": "Zwei Brandmeldungen in kurzer Folge in Offenburg - Zwei Personen ins Freie geführt.",
-    "link": "https://www.presseportal.de/blaulicht/pm/128693/6385870",
-    "first": "2026-11-06T20:09:09Z",
-    "last": "2026-11-06T20:09:09Z",
-    "veg": false,
-    "source": "Feuerwehr Offenburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Offenburg",
-        "lat": 48.4695984,
-        "lon": 7.9429235,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|wohnungsbrand in wuppertal vohwinkel",
-    "status": "active",
-    "title": "Wohnungsbrand in Wuppertal Vohwinkel",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6385868",
-    "first": "2026-11-06T19:37:06Z",
-    "last": "2026-11-06T19:37:06Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
         "approx": false
       }
     ]
