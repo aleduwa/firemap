@@ -1,11 +1,55 @@
 [
   {
+    "base": "Kreispolizeibehörde Unna|fröndenberg - feuer zerstört viele heuballen",
+    "status": "out",
+    "title": "Fröndenberg - Feuer zerstört viele Heuballen",
+    "link": "https://www.presseportal.de/blaulicht/pm/65856/6405544",
+    "first": "2026-12-07T16:09:55Z",
+    "last": "2026-12-07T16:09:55Z",
+    "places": [
+      {
+        "name": "Fröndenberg",
+        "lat": 51.471343,
+        "lon": 7.7617558,
+        "approx": false
+      }
+    ],
+    "veg": true,
+    "source": "Kreispolizeibehörde Unna",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Kreispolizeibehörde Viersen|viersen-dülken: brand einer mülltonne",
+    "status": "out",
+    "title": "Viersen-Dülken: Brand einer Mülltonne",
+    "link": "https://www.presseportal.de/blaulicht/pm/65857/6405515",
+    "first": "2026-12-07T15:41:13Z",
+    "last": "2026-12-07T15:41:13Z",
+    "places": [
+      {
+        "name": "Viersen-Dülken",
+        "lat": 51.2545389,
+        "lon": 6.3617567,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreispolizeibehörde Viersen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizei Düsseldorf|flingern nord - brandgeschehen auf firmengelände - staatsanwaltschaft und polizei düsseldorf ermitteln",
     "status": "active",
     "title": "Flingern Nord - Brandgeschehen auf Firmengelände - Staatsanwaltschaft und Polizei Düsseldorf ermitteln",
     "link": "https://www.presseportal.de/blaulicht/pm/13248/6404919",
     "first": "2026-12-07T10:20:08Z",
     "last": "2026-12-07T10:20:08Z",
+    "veg": false,
+    "source": "Polizei Düsseldorf",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Flingern Nord",
@@ -13,11 +57,7 @@
         "lon": 6.8132378,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizei Düsseldorf",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Essen|küchenbrand in mehrfamilienhaus - feuerwehr rettet lebensgefährlich verletzte frau aus verrauchter wohnung",
@@ -26,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/56893/6404768",
     "first": "2026-12-07T08:23:59Z",
     "last": "2026-12-07T08:23:59Z",
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Essen",
@@ -33,11 +77,7 @@
         "lon": 7.0158171,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Detmold|rauchentwicklung durch brennende kaminverkleidung",
@@ -4290,126 +4330,6 @@
         "lat": 51.264018,
         "lon": 7.1780374,
         "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Erkelenz|kaminbrand erfordert einsatz der feuerwehr",
-    "status": "active",
-    "title": "Kaminbrand erfordert Einsatz der Feuerwehr",
-    "link": "https://www.presseportal.de/blaulicht/pm/182714/6386062",
-    "first": "2026-11-07T23:00:58Z",
-    "last": "2026-11-07T23:00:58Z",
-    "veg": false,
-    "source": "Feuerwehr Erkelenz",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Erkelenz",
-        "lat": 51.080992,
-        "lon": 6.3160684,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Freiwillige Feuerwehr Kamen|gebäudebrand an der konrad-zuse-straße - aufwändige nachlöscharbeiten am dach",
-    "status": "contained",
-    "title": "Gebäudebrand an der Konrad-Zuse-Straße - aufwändige Nachlöscharbeiten am Dach",
-    "link": "https://www.presseportal.de/blaulicht/pm/139081/6386060",
-    "first": "2026-11-07T22:19:02Z",
-    "last": "2026-11-07T22:19:02Z",
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Kamen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Kamen",
-        "lat": 51.5918019,
-        "lon": 7.6616804,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Pulheim|kellerbrand ging glimpflich aus",
-    "status": "active",
-    "title": "Kellerbrand ging glimpflich aus",
-    "link": "https://www.presseportal.de/blaulicht/pm/156611/6386054",
-    "first": "2026-11-07T21:52:49Z",
-    "last": "2026-11-07T21:52:49Z",
-    "veg": false,
-    "source": "Feuerwehr Pulheim",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Pulheim",
-        "lat": 50.9979888,
-        "lon": 6.8025409,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Freiwillige Feuerwehr Kalkar|feuerwehr kalkar: brandmeistersitzung in appeldorn: modernste drohnentechnik, 2.000 stunden ausbildung und ausblick auf 2027",
-    "status": "active",
-    "title": "Feuerwehr Kalkar: Brandmeistersitzung in Appeldorn: Modernste Drohnentechnik, 2.000 Stunden Ausbildung und Ausblick auf 2027",
-    "link": "https://www.presseportal.de/blaulicht/pm/126309/6386028",
-    "first": "2026-11-07T17:18:31Z",
-    "last": "2026-11-07T17:18:31Z",
-    "veg": true,
-    "source": "Freiwillige Feuerwehr Kalkar",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Kalkar",
-        "lat": 51.7388793,
-        "lon": 6.2927546,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Plettenberg|ortsteil stadtmitte - kaminverkleidung brennt in voller ausdehnung",
-    "status": "out",
-    "title": "Ortsteil Stadtmitte - Kaminverkleidung brennt in voller Ausdehnung",
-    "link": "https://www.presseportal.de/blaulicht/pm/116600/6386012",
-    "first": "2026-11-07T14:43:13Z",
-    "last": "2026-11-07T14:43:13Z",
-    "veg": false,
-    "source": "Feuerwehr Plettenberg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Plettenberg",
-        "lat": 51.2136798,
-        "lon": 7.8745627,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Kleve|pkw in vollbrand - feuerwehr verhindert übergreifen der flammen",
-    "status": "active",
-    "title": "Pkw in Vollbrand - Feuerwehr verhindert Übergreifen der Flammen",
-    "link": "https://www.presseportal.de/blaulicht/pm/126799/6386005",
-    "first": "2026-11-07T14:03:52Z",
-    "last": "2026-11-07T14:03:52Z",
-    "veg": false,
-    "source": "Feuerwehr Kleve",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Kleve",
-        "lat": 51.7895571,
-        "lon": 6.1376008,
-        "approx": true
       }
     ]
   }
