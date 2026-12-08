@@ -1,11 +1,115 @@
 [
   {
+    "base": "Polizeipräsidium Aalen|ostalbkreis: unfallflucht - brand - streit eskaliert - unfälle",
+    "status": "out",
+    "title": "Ostalbkreis: Unfallflucht - Brand - Streit eskaliert - Unfälle",
+    "link": "https://www.presseportal.de/blaulicht/pm/110969/6405704",
+    "first": "2026-12-08T08:39:39Z",
+    "last": "2026-12-08T08:39:39Z",
+    "places": [
+      {
+        "name": "Ostalbkreis",
+        "lat": 48.8777738,
+        "lon": 10.0337317,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Alpen|rauchentwicklung löst bma aus",
+    "status": "active",
+    "title": "Rauchentwicklung löst BMA aus",
+    "link": "https://www.presseportal.de/blaulicht/pm/131475/6405649",
+    "first": "2026-12-08T06:41:12Z",
+    "last": "2026-12-08T06:41:12Z",
+    "places": [
+      {
+        "name": "Alpen",
+        "lat": 51.5767474,
+        "lon": 6.5128805,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Alpen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Kreisfeuerwehrverband Calw e.V.|feuer zerstört wohnwagen / flammen greifen auf nachbarn über / annahme von explosion einer gasflasche",
+    "status": "active",
+    "title": "Feuer zerstört Wohnwagen / Flammen greifen auf Nachbarn über / Annahme von Explosion einer Gasflasche",
+    "link": "https://www.presseportal.de/blaulicht/pm/116896/6405648",
+    "first": "2026-12-08T06:38:23Z",
+    "last": "2026-12-08T06:38:23Z",
+    "places": [
+      {
+        "name": "Calw e.V",
+        "lat": 48.7041219,
+        "lon": 8.7557644,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr und Rettungsdienst Bonn|carportbrand in dransdorf greift auf wohnhausfassade über - eine person leicht verletzt",
+    "status": "active",
+    "title": "Carportbrand in Dransdorf greift auf Wohnhausfassade über - eine Person leicht verletzt",
+    "link": "https://www.presseportal.de/blaulicht/pm/115888/6405640",
+    "first": "2026-12-08T03:37:41Z",
+    "last": "2026-12-08T03:37:41Z",
+    "places": [
+      {
+        "name": "Bonn",
+        "lat": 50.7352621,
+        "lon": 7.1024635,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr und Rettungsdienst Bonn",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Plettenberg|ortsteil böddinghausen - motorroller in vollbrand",
+    "status": "active",
+    "title": "Ortsteil Böddinghausen - Motorroller in Vollbrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/116600/6405634",
+    "first": "2026-12-08T01:52:18Z",
+    "last": "2026-12-08T01:52:18Z",
+    "places": [
+      {
+        "name": "Plettenberg",
+        "lat": 51.2136798,
+        "lon": 7.8745627,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Plettenberg",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Kreispolizeibehörde Unna|fröndenberg - feuer zerstört viele heuballen",
     "status": "out",
     "title": "Fröndenberg - Feuer zerstört viele Heuballen",
     "link": "https://www.presseportal.de/blaulicht/pm/65856/6405544",
     "first": "2026-12-07T16:09:55Z",
     "last": "2026-12-07T16:09:55Z",
+    "veg": true,
+    "source": "Kreispolizeibehörde Unna",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Fröndenberg",
@@ -13,11 +117,7 @@
         "lon": 7.7617558,
         "approx": false
       }
-    ],
-    "veg": true,
-    "source": "Kreispolizeibehörde Unna",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Viersen|viersen-dülken: brand einer mülltonne",
@@ -26,6 +126,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/65857/6405515",
     "first": "2026-12-07T15:41:13Z",
     "last": "2026-12-07T15:41:13Z",
+    "veg": false,
+    "source": "Kreispolizeibehörde Viersen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Viersen-Dülken",
@@ -33,11 +137,7 @@
         "lon": 6.3617567,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreispolizeibehörde Viersen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizei Düsseldorf|flingern nord - brandgeschehen auf firmengelände - staatsanwaltschaft und polizei düsseldorf ermitteln",
@@ -4300,26 +4400,6 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115885/6386284",
     "first": "2026-11-08T14:38:59Z",
     "last": "2026-11-08T14:38:59Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|brand eines fahrrad akku führt zu feuerwehr einsatz",
-    "status": "active",
-    "title": "Brand eines Fahrrad Akku führt zu Feuerwehr Einsatz",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6386079",
-    "first": "2026-11-08T06:55:08Z",
-    "last": "2026-11-08T06:55:08Z",
     "veg": false,
     "source": "Feuerwehr Wuppertal",
     "updates": 0,
