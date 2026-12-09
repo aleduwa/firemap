@@ -1,11 +1,101 @@
 [
   {
+    "base": "Feuerwehr und Rettungsdienst Bonn|brand am bahnhofsgebäude führt zu einschränkungen im bus- und bahnverkehr",
+    "status": "active",
+    "title": "Brand am Bahnhofsgebäude führt zu Einschränkungen im Bus- und Bahnverkehr",
+    "link": "https://www.presseportal.de/blaulicht/pm/115888/6407134",
+    "first": "2026-12-09T18:06:01Z",
+    "last": "2026-12-09T18:06:01Z",
+    "places": [
+      {
+        "name": "Bonn",
+        "lat": 50.7352621,
+        "lon": 7.1024635,
+        "approx": false
+      },
+      {
+        "name": "zwischen Fassade und Dach",
+        "lat": 51.23836,
+        "lon": 7.20155,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr und Rettungsdienst Bonn",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Velbert|einsatzreicher tag mit brandbekämpfung, technischer hilfe und überörtlicher unterstützung",
+    "status": "active",
+    "title": "Einsatzreicher Tag mit Brandbekämpfung, Technischer Hilfe und überörtlicher Unterstützung",
+    "link": "https://www.presseportal.de/blaulicht/pm/118285/6407075",
+    "first": "2026-12-09T15:22:53Z",
+    "last": "2026-12-09T15:22:53Z",
+    "places": [
+      {
+        "name": "Velbert",
+        "lat": 51.3406713,
+        "lon": 7.0439912,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Velbert",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Freiburg|albbruck: rauchentwicklung in einem mehrfamilienhaus ruft feuerwehr auf den plan",
+    "status": "active",
+    "title": "Albbruck: Rauchentwicklung in einem Mehrfamilienhaus ruft Feuerwehr auf den Plan",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6407058",
+    "first": "2026-12-09T15:13:16Z",
+    "last": "2026-12-09T15:13:16Z",
+    "places": [
+      {
+        "name": "Albbruck",
+        "lat": 47.5943254,
+        "lon": 8.1336893,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Reutlingen|zimmerbrand in reutlingen - schnelle brandbekämpfung verhindert brandausbreitung",
+    "status": "out",
+    "title": "Zimmerbrand in Reutlingen - schnelle Brandbekämpfung verhindert Brandausbreitung",
+    "link": "https://www.presseportal.de/blaulicht/pm/183120/6407037",
+    "first": "2026-12-09T15:01:08Z",
+    "last": "2026-12-09T15:01:08Z",
+    "places": [
+      {
+        "name": "Reutlingen",
+        "lat": 48.4919508,
+        "lon": 9.2114144,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Reutlingen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Ratingen|schlussmeldung: brand in hochhaus am berliner platz gelöscht - gebäude vorerst nicht nutzbar",
     "status": "out",
     "title": "Schlussmeldung: Brand in Hochhaus am Berliner Platz gelöscht - Gebäude vorerst nicht nutzbar",
     "link": "https://www.presseportal.de/blaulicht/pm/70701/6406396",
     "first": "2026-12-09T01:15:11Z",
     "last": "2026-12-09T01:15:11Z",
+    "veg": false,
+    "source": "Feuerwehr Ratingen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Ratingen",
@@ -13,11 +103,7 @@
         "lon": 6.8493503,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Ratingen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bochum|wohnungsbrand in der bochumer innenstadt",
@@ -26,6 +112,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115868/6406394",
     "first": "2026-12-09T00:19:52Z",
     "last": "2026-12-09T00:19:52Z",
+    "veg": false,
+    "source": "Feuerwehr Bochum",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bochum",
@@ -33,11 +123,7 @@
         "lon": 7.2196635,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Bochum",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Hünxe|ausgelöste brandmeldeanlage in bucholtwelmen",
@@ -46,6 +132,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/133631/6406391",
     "first": "2026-12-08T23:53:10Z",
     "last": "2026-12-08T23:53:10Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Hünxe",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Hünxe",
@@ -53,11 +143,7 @@
         "lon": 6.7660319,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Hünxe",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Ratingen|folgemeldung: brandeinsatz berliner platz",
@@ -66,6 +152,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/70701/6406387",
     "first": "2026-12-08T22:43:01Z",
     "last": "2026-12-08T22:43:01Z",
+    "veg": false,
+    "source": "Feuerwehr Ratingen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Ratingen",
@@ -73,11 +163,7 @@
         "lon": 6.8493503,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Ratingen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr der Stadt Arnsberg|brennender wäschetrockner sorgt für starke rauchentwicklung in neheim",
@@ -86,6 +172,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116297/6406386",
     "first": "2026-12-08T22:35:24Z",
     "last": "2026-12-08T22:35:24Z",
+    "veg": false,
+    "source": "Feuerwehr der Stadt Arnsberg",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Arnsberg",
@@ -93,11 +183,7 @@
         "lon": 8.0448507,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr der Stadt Arnsberg",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wuppertal|kaminbrand in fachwerkhaus in der beyeröhde",
@@ -106,6 +192,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115885/6406382",
     "first": "2026-12-08T22:23:30Z",
     "last": "2026-12-08T22:23:30Z",
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wuppertal",
@@ -113,11 +203,7 @@
         "lon": 7.1780374,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Ratingen|brand in hochhaus am berliner platz - gebäude wird evakuiert",
@@ -126,6 +212,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/70701/6406380",
     "first": "2026-12-08T21:34:56Z",
     "last": "2026-12-08T21:34:56Z",
+    "veg": false,
+    "source": "Feuerwehr Ratingen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Ratingen",
@@ -133,11 +223,7 @@
         "lon": 6.8493503,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Ratingen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Gelsenkirchen|küchenbrand in der ruhrstraße",
@@ -4449,66 +4535,6 @@
         "name": "Düren",
         "lat": 50.8031684,
         "lon": 6.4820806,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|dogern: brand in kellerwohnung - tatverdächtiger in haft",
-    "status": "contained",
-    "title": "Dogern: Brand in Kellerwohnung - Tatverdächtiger in Haft",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6387177",
-    "first": "2026-11-09T16:02:01Z",
-    "last": "2026-11-09T16:02:01Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Dogern",
-        "lat": 47.60846,
-        "lon": 8.1691168,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizei Duisburg|hochfeld: brand in mehrfamilienhaus - brandursache ermittelt",
-    "status": "active",
-    "title": "Hochfeld: Brand in Mehrfamilienhaus - Brandursache ermittelt",
-    "link": "https://www.presseportal.de/blaulicht/pm/50510/6387130",
-    "first": "2026-11-09T15:25:37Z",
-    "last": "2026-11-09T15:25:37Z",
-    "veg": false,
-    "source": "Polizei Duisburg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Hochfeld",
-        "lat": 51.4191438,
-        "lon": 6.7550194,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(bc) riedlingen - alte möbel und holz verbrannt / am samstag kam es zu einem polizeieinsatz wegen einer illegalen müllverbrennung in riedlingen.",
-    "status": "active",
-    "title": "(BC) Riedlingen - Alte Möbel und Holz verbrannt / Am Samstag kam es zu einem Polizeieinsatz wegen einer illegalen Müllverbrennung in Riedlingen.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6386538",
-    "first": "2026-11-09T10:00:59Z",
-    "last": "2026-11-09T10:00:59Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Riedlingen",
-        "lat": 48.1534412,
-        "lon": 9.4748796,
         "approx": false
       }
     ]
