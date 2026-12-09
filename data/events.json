@@ -1,11 +1,155 @@
 [
   {
+    "base": "Feuerwehr Ratingen|schlussmeldung: brand in hochhaus am berliner platz gelöscht - gebäude vorerst nicht nutzbar",
+    "status": "out",
+    "title": "Schlussmeldung: Brand in Hochhaus am Berliner Platz gelöscht - Gebäude vorerst nicht nutzbar",
+    "link": "https://www.presseportal.de/blaulicht/pm/70701/6406396",
+    "first": "2026-12-09T01:15:11Z",
+    "last": "2026-12-09T01:15:11Z",
+    "places": [
+      {
+        "name": "Ratingen",
+        "lat": 51.2973261,
+        "lon": 6.8493503,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Ratingen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Bochum|wohnungsbrand in der bochumer innenstadt",
+    "status": "active",
+    "title": "Wohnungsbrand in der Bochumer Innenstadt",
+    "link": "https://www.presseportal.de/blaulicht/pm/115868/6406394",
+    "first": "2026-12-09T00:19:52Z",
+    "last": "2026-12-09T00:19:52Z",
+    "places": [
+      {
+        "name": "Bochum",
+        "lat": 51.4818111,
+        "lon": 7.2196635,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Bochum",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Hünxe|ausgelöste brandmeldeanlage in bucholtwelmen",
+    "status": "active",
+    "title": "Ausgelöste Brandmeldeanlage in Bucholtwelmen",
+    "link": "https://www.presseportal.de/blaulicht/pm/133631/6406391",
+    "first": "2026-12-08T23:53:10Z",
+    "last": "2026-12-08T23:53:10Z",
+    "places": [
+      {
+        "name": "Hünxe",
+        "lat": 51.6414581,
+        "lon": 6.7660319,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Hünxe",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Ratingen|folgemeldung: brandeinsatz berliner platz",
+    "status": "active",
+    "title": "Folgemeldung: Brandeinsatz Berliner Platz",
+    "link": "https://www.presseportal.de/blaulicht/pm/70701/6406387",
+    "first": "2026-12-08T22:43:01Z",
+    "last": "2026-12-08T22:43:01Z",
+    "places": [
+      {
+        "name": "Ratingen",
+        "lat": 51.2973261,
+        "lon": 6.8493503,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Ratingen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr der Stadt Arnsberg|brennender wäschetrockner sorgt für starke rauchentwicklung in neheim",
+    "status": "out",
+    "title": "Brennender Wäschetrockner sorgt für starke Rauchentwicklung in Neheim",
+    "link": "https://www.presseportal.de/blaulicht/pm/116297/6406386",
+    "first": "2026-12-08T22:35:24Z",
+    "last": "2026-12-08T22:35:24Z",
+    "places": [
+      {
+        "name": "Arnsberg",
+        "lat": 51.423047,
+        "lon": 8.0448507,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr der Stadt Arnsberg",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Wuppertal|kaminbrand in fachwerkhaus in der beyeröhde",
+    "status": "out",
+    "title": "Kaminbrand in Fachwerkhaus in der Beyeröhde",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6406382",
+    "first": "2026-12-08T22:23:30Z",
+    "last": "2026-12-08T22:23:30Z",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Ratingen|brand in hochhaus am berliner platz - gebäude wird evakuiert",
+    "status": "active",
+    "title": "Brand in Hochhaus am Berliner Platz - Gebäude wird evakuiert",
+    "link": "https://www.presseportal.de/blaulicht/pm/70701/6406380",
+    "first": "2026-12-08T21:34:56Z",
+    "last": "2026-12-08T21:34:56Z",
+    "places": [
+      {
+        "name": "Ratingen",
+        "lat": 51.2973261,
+        "lon": 6.8493503,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Ratingen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Gelsenkirchen|küchenbrand in der ruhrstraße",
     "status": "out",
     "title": "Küchenbrand in der Ruhrstraße",
     "link": "https://www.presseportal.de/blaulicht/pm/116260/6406377",
     "first": "2026-12-08T20:50:14Z",
     "last": "2026-12-08T20:50:14Z",
+    "veg": false,
+    "source": "Feuerwehr Gelsenkirchen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Gelsenkirchen",
@@ -13,11 +157,7 @@
         "lon": 7.0960124,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Gelsenkirchen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Aalen|ostalbkreis: unfallflucht - brand - streit eskaliert - unfälle",
