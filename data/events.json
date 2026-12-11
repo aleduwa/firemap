@@ -1,11 +1,75 @@
 [
   {
+    "base": "Feuerwehr Wuppertal|brand in einem altenpflegeheim",
+    "status": "out",
+    "title": "Brand in einem Altenpflegeheim",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6408088",
+    "first": "2026-12-11T01:31:44Z",
+    "last": "2026-12-11T01:31:44Z",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Wuppertal|rauchentwicklung im keller",
+    "status": "active",
+    "title": "Rauchentwicklung im Keller",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6408043",
+    "first": "2026-12-10T17:18:07Z",
+    "last": "2026-12-10T17:18:07Z",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Reutlingen|werkstattbrand in gönningen unter kontrolle - nachlöscharbeiten dauern an",
+    "status": "contained",
+    "title": "Werkstattbrand in Gönningen unter Kontrolle - Nachlöscharbeiten dauern an",
+    "link": "https://www.presseportal.de/blaulicht/pm/183120/6407963",
+    "first": "2026-12-10T15:40:45Z",
+    "last": "2026-12-10T15:40:45Z",
+    "places": [
+      {
+        "name": "Reutlingen",
+        "lat": 48.4919508,
+        "lon": 9.2114144,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Reutlingen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Oberhausen|kellerbrand in der bebelstraße - feuerwehr bringt feuer schnell unter kontrolle",
     "status": "out",
     "title": "Kellerbrand in der Bebelstraße - Feuerwehr bringt Feuer schnell unter Kontrolle",
     "link": "https://www.presseportal.de/blaulicht/pm/115881/6407149",
     "first": "2026-12-09T21:40:03Z",
     "last": "2026-12-09T21:40:03Z",
+    "veg": false,
+    "source": "Feuerwehr Oberhausen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Oberhausen",
@@ -13,11 +77,7 @@
         "lon": 6.8514435,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Oberhausen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr und Rettungsdienst Bonn|brand am bahnhofsgebäude führt zu einschränkungen im bus- und bahnverkehr",
@@ -4349,152 +4409,6 @@
         "name": "Weil am Rhein",
         "lat": 47.6056484,
         "lon": 7.6120793,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Heilbronn|--- update ---main-tauber-kreis/creglingen: nach vollbrand 400 schweine verendet",
-    "status": "out",
-    "title": "--- UPDATE ---Main-Tauber-Kreis/Creglingen: nach Vollbrand 400 Schweine verendet",
-    "link": "https://www.presseportal.de/blaulicht/pm/110971/6388037",
-    "first": "2026-11-10T21:26:25Z",
-    "last": "2026-11-10T21:26:25Z",
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Creglingen",
-        "lat": 49.4688744,
-        "lon": 10.0298459,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Heilbronn|main-tauber-kreis/creglingen: nach vollbrand 400 schweine verendet",
-    "status": "out",
-    "title": "Main-Tauber-Kreis/Creglingen: nach Vollbrand 400 Schweine verendet",
-    "link": "https://www.presseportal.de/blaulicht/pm/110971/6388036",
-    "first": "2026-11-10T20:54:32Z",
-    "last": "2026-11-10T20:54:32Z",
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Main-Tauber-Kreis",
-        "lat": 49.5713631,
-        "lon": 9.6999301,
-        "approx": false
-      },
-      {
-        "name": "Creglingen",
-        "lat": 49.4688744,
-        "lon": 10.0298459,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mönchengladbach|elektrofahrzeug an ladesäule in brand geraten - feuerwehr verhindert übergreifen der flammen auf gebäude",
-    "status": "contained",
-    "title": "Elektrofahrzeug an Ladesäule in Brand geraten - Feuerwehr verhindert Übergreifen der Flammen auf Gebäude",
-    "link": "https://www.presseportal.de/blaulicht/pm/115879/6388028",
-    "first": "2026-11-10T19:55:20Z",
-    "last": "2026-11-10T19:55:20Z",
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mönchengladbach",
-        "lat": 51.1947131,
-        "lon": 6.4353792,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Pforzheim|(pf) pforzheim - brand einer werkstatt",
-    "status": "out",
-    "title": "(PF) Pforzheim - Brand einer Werkstatt",
-    "link": "https://www.presseportal.de/blaulicht/pm/137462/6388019",
-    "first": "2026-11-10T17:11:30Z",
-    "last": "2026-11-10T17:11:30Z",
-    "veg": false,
-    "source": "Polizeipräsidium Pforzheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Pforzheim",
-        "lat": 48.890934,
-        "lon": 8.7025509,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Weil am Rhein|feuerwehr weil: brand in der tiefgarage einkauf insel weil am rhein",
-    "status": "active",
-    "title": "Feuerwehr Weil: Brand in der Tiefgarage Einkauf Insel Weil am Rhein",
-    "link": "https://www.presseportal.de/blaulicht/pm/182024/6387977",
-    "first": "2026-11-10T15:58:39Z",
-    "last": "2026-11-10T15:58:39Z",
-    "veg": false,
-    "source": "Feuerwehr Weil am Rhein",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Weil am Rhein",
-        "lat": 47.6056484,
-        "lon": 7.6120793,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizei Duisburg|hochheide: unbekannte legen feuer - hausfassade beschädigt",
-    "status": "active",
-    "title": "Hochheide: Unbekannte legen Feuer - Hausfassade beschädigt",
-    "link": "https://www.presseportal.de/blaulicht/pm/50510/6387708",
-    "first": "2026-11-10T11:57:51Z",
-    "last": "2026-11-10T11:57:51Z",
-    "veg": false,
-    "source": "Polizei Duisburg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Hochheide",
-        "lat": 51.4467927,
-        "lon": 6.6851883,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Kreispolizeibehörde Unna|unna - drei nächtliche pkw-brände in königsborn - polizei ermittelt in brandserie",
-    "status": "active",
-    "title": "Unna - Drei nächtliche Pkw-Brände in Königsborn - Polizei ermittelt in Brandserie",
-    "link": "https://www.presseportal.de/blaulicht/pm/65856/6387669",
-    "first": "2026-11-10T11:31:19Z",
-    "last": "2026-11-10T11:31:19Z",
-    "veg": false,
-    "source": "Kreispolizeibehörde Unna",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Unna",
-        "lat": 51.5348835,
-        "lon": 7.689014,
         "approx": false
       }
     ]
