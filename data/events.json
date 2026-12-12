@@ -1,11 +1,35 @@
 [
   {
+    "base": "Kreisfeuerwehrverband Calw e.V.|verteilerkasten in unbewohntem haus brennt/ rauch aktiviert rauchmelder",
+    "status": "active",
+    "title": "Verteilerkasten in unbewohntem Haus brennt/ Rauch aktiviert Rauchmelder",
+    "link": "https://www.presseportal.de/blaulicht/pm/116896/6408828",
+    "first": "2026-12-12T00:04:48Z",
+    "last": "2026-12-12T00:04:48Z",
+    "places": [
+      {
+        "name": "Calw e.V",
+        "lat": 48.7041219,
+        "lon": 8.7557644,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Freiburg|lottstetten: brand in discounter",
     "status": "active",
     "title": "Lottstetten: Brand in Discounter",
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6408714",
     "first": "2026-12-11T14:29:07Z",
     "last": "2026-12-11T14:29:07Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Lottstetten",
@@ -13,11 +37,7 @@
         "lon": 8.5736163,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wuppertal|brand in einem altenpflegeheim",
@@ -4152,144 +4172,6 @@
         "lat": 48.4656356,
         "lon": 9.9431286,
         "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|schwierige entrauchungsarbeiten nach brand",
-    "status": "out",
-    "title": "Schwierige Entrauchungsarbeiten nach Brand",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6388980",
-    "first": "2026-11-12T08:47:18Z",
-    "last": "2026-11-12T08:47:18Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Aalen|ostalbkreis: schockanruf - brand - diebstahl - unfallflucht - sachbeschädigung",
-    "status": "active",
-    "title": "Ostalbkreis: Schockanruf - Brand - Diebstahl - Unfallflucht - Sachbeschädigung",
-    "link": "https://www.presseportal.de/blaulicht/pm/110969/6388976",
-    "first": "2026-11-12T08:42:21Z",
-    "last": "2026-11-12T08:42:21Z",
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ostalbkreis",
-        "lat": 48.8777738,
-        "lon": 10.0337317,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(ul) schelklingen - brand in steinbruch / am mittwoch rückte ein großaufgebot an einsatzkräften zu einem brand in schelklingen aus.",
-    "status": "out",
-    "title": "(UL) Schelklingen - Brand in Steinbruch / Am Mittwoch rückte ein Großaufgebot an Einsatzkräften zu einem Brand in Schelklingen aus.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6388943",
-    "first": "2026-11-12T08:18:43Z",
-    "last": "2026-11-12T08:18:43Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Schelklingen",
-        "lat": 48.3755469,
-        "lon": 9.7341832,
-        "approx": false
-      },
-      {
-        "name": "zwischen Schelklingen und Ringingen",
-        "lat": 48.34956,
-        "lon": 9.41791,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|ladenburg/rhein-neckar-kreis: fahrzeugbrand auf firmengelände - pressemeldung nr. 2",
-    "status": "active",
-    "title": "Ladenburg/Rhein-Neckar-Kreis: Fahrzeugbrand auf Firmengelände - Pressemeldung Nr. 2",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6388857",
-    "first": "2026-11-12T02:15:53Z",
-    "last": "2026-11-12T02:15:53Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ladenburg",
-        "lat": 49.4724349,
-        "lon": 8.6106455,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|ladenburg/rhein-neckar-kreis: fahrzeugbrand auf firmengelände - feuerwehr im einsatz - pressemeldung nr. 1",
-    "status": "active",
-    "title": "Ladenburg/Rhein-Neckar-Kreis: Fahrzeugbrand auf Firmengelände - Feuerwehr im Einsatz - Pressemeldung Nr. 1",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6388836",
-    "first": "2026-11-11T20:40:51Z",
-    "last": "2026-11-11T20:40:51Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ladenburg",
-        "lat": 49.4724349,
-        "lon": 8.6106455,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wenden|jahresabschlussübung 2026: industriebrand und menschenrettung in ottfingen",
-    "status": "active",
-    "title": "Jahresabschlussübung 2026: Industriebrand und Menschenrettung in Ottfingen",
-    "link": "https://www.presseportal.de/blaulicht/pm/128090/6388820",
-    "first": "2026-11-11T18:00:00Z",
-    "last": "2026-11-11T18:00:00Z",
-    "veg": false,
-    "source": "Feuerwehr Wenden",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wenden",
-        "lat": 50.9691051,
-        "lon": 7.8733251,
-        "approx": true
       }
     ]
   }
