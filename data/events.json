@@ -1,11 +1,35 @@
 [
   {
+    "base": "Feuerwehr Detmold|feuer im wohn- essbereich einer doppelhaushälfte",
+    "status": "out",
+    "title": "Feuer im Wohn- Essbereich einer Doppelhaushälfte",
+    "link": "https://www.presseportal.de/blaulicht/pm/116239/6409258",
+    "first": "2026-12-13T12:39:41Z",
+    "last": "2026-12-13T12:39:41Z",
+    "places": [
+      {
+        "name": "Detmold",
+        "lat": 51.936284,
+        "lon": 8.8791526,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Detmold",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Mönchengladbach|brand in einem mehrfamilienhaus",
     "status": "out",
     "title": "Brand in einem Mehrfamilienhaus",
     "link": "https://www.presseportal.de/blaulicht/pm/115879/6409027",
     "first": "2026-12-12T21:32:20Z",
     "last": "2026-12-12T21:32:20Z",
+    "veg": false,
+    "source": "Feuerwehr Mönchengladbach",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mönchengladbach",
@@ -13,11 +37,7 @@
         "lon": 6.4353792,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Essen|wohnungsbrand in einem mehrfamilienhaus - eine person verstorben",
@@ -26,6 +46,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/56893/6409020",
     "first": "2026-12-12T20:41:05Z",
     "last": "2026-12-12T20:41:05Z",
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Essen",
@@ -33,11 +57,7 @@
         "lon": 7.0158171,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreisfeuerwehrverband Calw e.V.|spaziergänger retten menschenleben in altensteig - zwei verletzte und einen schaden von 350.000 euro bei großbrand",
@@ -46,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116896/6409001",
     "first": "2026-12-12T19:05:54Z",
     "last": "2026-12-12T19:05:54Z",
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Calw e.V",
@@ -53,11 +77,7 @@
         "lon": 8.7557644,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreisfeuerwehrverband Calw e.V.",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mönchengladbach|feuer in wohnhaus - zwei bewohner leicht verletzt",
@@ -66,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115879/6408990",
     "first": "2026-12-12T17:12:19Z",
     "last": "2026-12-12T17:12:19Z",
+    "veg": false,
+    "source": "Feuerwehr Mönchengladbach",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mönchengladbach",
@@ -73,11 +97,7 @@
         "lon": 6.4353792,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreisfeuerwehrverband Calw e.V.|verteilerkasten in unbewohntem haus brennt/ rauch aktiviert rauchmelder",
@@ -4091,66 +4111,6 @@
         "name": "Arnsberg",
         "lat": 51.423047,
         "lon": 8.0448507,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Freiwillige Feuerwehr der Stadt Goch|feuerwehr goch: technischer defekt: bmw völlig ausgebrannt",
-    "status": "out",
-    "title": "Feuerwehr Goch: Technischer Defekt: BMW völlig ausgebrannt",
-    "link": "https://www.presseportal.de/blaulicht/pm/126714/6390044",
-    "first": "2026-11-13T11:34:29Z",
-    "last": "2026-11-13T11:34:29Z",
-    "veg": false,
-    "source": "Freiwillige Feuerwehr der Stadt Goch",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Goch",
-        "lat": 51.6755765,
-        "lon": 6.1593045,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(ul) ulm - brand in kellerabteil / mit einem großaufgebot waren einsatzkräfte am donnerstag in ulm vor ort und konnten ein kleines feuer schnell löschen.",
-    "status": "contained",
-    "title": "(UL) Ulm - Brand in Kellerabteil / Mit einem Großaufgebot waren Einsatzkräfte am Donnerstag in Ulm vor Ort und konnten ein kleines Feuer schnell löschen.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6390030",
-    "first": "2026-11-13T11:17:28Z",
-    "last": "2026-11-13T11:17:28Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ulm",
-        "lat": 48.3984968,
-        "lon": 9.9912458,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizei Duisburg|rumeln-kaldenhausen: altkleidercontainer in brand gesetzt - zeugen gesucht",
-    "status": "active",
-    "title": "Rumeln-Kaldenhausen: Altkleidercontainer in Brand gesetzt - Zeugen gesucht",
-    "link": "https://www.presseportal.de/blaulicht/pm/50510/6389979",
-    "first": "2026-11-13T10:49:11Z",
-    "last": "2026-11-13T10:49:11Z",
-    "veg": false,
-    "source": "Polizei Duisburg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Rumeln-Kaldenhausen",
-        "lat": 51.3950527,
-        "lon": 6.6606934,
         "approx": false
       }
     ]
