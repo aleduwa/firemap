@@ -1,11 +1,107 @@
 [
   {
+    "base": "Polizeipräsidium Mannheim|heidelberg/ziegelhausen: pkw in brand geraten - pm 2",
+    "status": "active",
+    "title": "Heidelberg/Ziegelhausen: Pkw in Brand geraten - PM 2",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6410235",
+    "first": "2026-12-14T20:18:43Z",
+    "last": "2026-12-14T20:18:43Z",
+    "places": [
+      {
+        "name": "Heidelberg",
+        "lat": 49.4093582,
+        "lon": 8.694724,
+        "approx": false
+      },
+      {
+        "name": "Ziegelhausen",
+        "lat": 49.4216102,
+        "lon": 8.756893,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Burscheid|feuerwehr burscheid zu brand in straßerhof alarmiert",
+    "status": "out",
+    "title": "Feuerwehr Burscheid zu Brand in Straßerhof alarmiert",
+    "link": "https://www.presseportal.de/blaulicht/pm/171447/6410229",
+    "first": "2026-12-14T18:57:01Z",
+    "last": "2026-12-14T18:57:01Z",
+    "places": [
+      {
+        "name": "Burscheid",
+        "lat": 51.0824722,
+        "lon": 7.1212314,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Burscheid",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|heidelberg/ziegelhausen: pkw in brand geraten - pm 1",
+    "status": "active",
+    "title": "Heidelberg/Ziegelhausen: Pkw in Brand geraten - PM 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6410219",
+    "first": "2026-12-14T17:24:34Z",
+    "last": "2026-12-14T17:24:34Z",
+    "places": [
+      {
+        "name": "Heidelberg",
+        "lat": 49.4093582,
+        "lon": 8.694724,
+        "approx": false
+      },
+      {
+        "name": "Ziegelhausen",
+        "lat": 49.4216102,
+        "lon": 8.756893,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Freiburg|weil am rhein: feuerwehreinsatz wegen brennendem topf auf kochfeld",
+    "status": "out",
+    "title": "Weil am Rhein: Feuerwehreinsatz wegen brennendem Topf auf Kochfeld",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6410150",
+    "first": "2026-12-14T15:32:03Z",
+    "last": "2026-12-14T15:32:03Z",
+    "places": [
+      {
+        "name": "Weil am Rhein",
+        "lat": 47.6056484,
+        "lon": 7.6120793,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Mannheim|plankstadt / rhein-neckar-kreis: gebäudebrand - pm nr.1",
     "status": "active",
     "title": "Plankstadt / Rhein-Neckar-Kreis: Gebäudebrand - PM Nr.1",
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6409331",
     "first": "2026-12-14T02:03:12Z",
     "last": "2026-12-14T02:03:12Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Plankstadt",
@@ -19,11 +115,7 @@
         "lon": 8.7352403,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Detmold|feuer im wohn- essbereich einer doppelhaushälfte",
@@ -4025,78 +4117,6 @@
         "name": "Oberhausen",
         "lat": 51.4696137,
         "lon": 6.8514435,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Düsseldorf|samstag, 14. november 2026, 17:19 uhr, alt-heerdt, herdt feuer im alten- und pflegeheim - betreuer verhindert durch das schnelle eingreifen eine brandausbreitung, 2 verletzte",
-    "status": "active",
-    "title": "Samstag, 14. November 2026, 17:19 Uhr, Alt-Heerdt, Herdt Feuer im Alten- und Pflegeheim - Betreuer verhindert durch das schnelle Eingreifen eine Brandausbreitung, 2 Verletzte",
-    "link": "https://www.presseportal.de/blaulicht/pm/115876/6390548",
-    "first": "2026-11-14T18:51:18Z",
-    "last": "2026-11-14T18:51:18Z",
-    "veg": false,
-    "source": "Feuerwehr Düsseldorf",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Samstag",
-        "lat": 51.3355938,
-        "lon": 6.6431742,
-        "approx": false
-      },
-      {
-        "name": "14. November 2026",
-        "lat": 50.8746173,
-        "lon": 7.1586813,
-        "approx": false
-      },
-      {
-        "name": "17",
-        "lat": 51.4259831,
-        "lon": 8.0253344,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mönchengladbach|feuerwehr löscht balkonbrand und verhindert ausbreitung",
-    "status": "contained",
-    "title": "Feuerwehr löscht Balkonbrand und verhindert Ausbreitung",
-    "link": "https://www.presseportal.de/blaulicht/pm/115879/6390532",
-    "first": "2026-11-14T16:58:21Z",
-    "last": "2026-11-14T16:58:21Z",
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mönchengladbach",
-        "lat": 51.1947131,
-        "lon": 6.4353792,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|brand eines elektrokleingerätes in wuppertal-langenfeld",
-    "status": "active",
-    "title": "Brand eines Elektrokleingerätes in Wuppertal-Langenfeld",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6390523",
-    "first": "2026-11-14T14:47:51Z",
-    "last": "2026-11-14T14:47:51Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
         "approx": false
       }
     ]
