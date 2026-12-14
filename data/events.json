@@ -1,11 +1,41 @@
 [
   {
+    "base": "Polizeipräsidium Mannheim|plankstadt / rhein-neckar-kreis: gebäudebrand - pm nr.1",
+    "status": "active",
+    "title": "Plankstadt / Rhein-Neckar-Kreis: Gebäudebrand - PM Nr.1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6409331",
+    "first": "2026-12-14T02:03:12Z",
+    "last": "2026-12-14T02:03:12Z",
+    "places": [
+      {
+        "name": "Plankstadt",
+        "lat": 49.3927294,
+        "lon": 8.5930329,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Detmold|feuer im wohn- essbereich einer doppelhaushälfte",
     "status": "out",
     "title": "Feuer im Wohn- Essbereich einer Doppelhaushälfte",
     "link": "https://www.presseportal.de/blaulicht/pm/116239/6409258",
     "first": "2026-12-13T12:39:41Z",
     "last": "2026-12-13T12:39:41Z",
+    "veg": false,
+    "source": "Feuerwehr Detmold",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Detmold",
@@ -13,11 +43,7 @@
         "lon": 8.8791526,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Detmold",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mönchengladbach|brand in einem mehrfamilienhaus",
@@ -4071,46 +4097,6 @@
         "name": "Wuppertal",
         "lat": 51.264018,
         "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mönchengladbach|rauchentwicklung in einer küche - feuerwehr löscht schwelbrand",
-    "status": "out",
-    "title": "Rauchentwicklung in einer Küche - Feuerwehr löscht Schwelbrand",
-    "link": "https://www.presseportal.de/blaulicht/pm/115879/6390370",
-    "first": "2026-11-13T18:21:37Z",
-    "last": "2026-11-13T18:21:37Z",
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mönchengladbach",
-        "lat": 51.1947131,
-        "lon": 6.4353792,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr der Stadt Arnsberg|feuer in einer produktionsanlage führt zu verrauchung mehrerer produktionshallen",
-    "status": "contained",
-    "title": "Feuer in einer Produktionsanlage führt zu Verrauchung mehrerer Produktionshallen",
-    "link": "https://www.presseportal.de/blaulicht/pm/116297/6390368",
-    "first": "2026-11-13T18:08:35Z",
-    "last": "2026-11-13T18:08:35Z",
-    "veg": false,
-    "source": "Feuerwehr der Stadt Arnsberg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Arnsberg",
-        "lat": 51.423047,
-        "lon": 8.0448507,
         "approx": false
       }
     ]
