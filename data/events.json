@@ -1,11 +1,81 @@
 [
   {
+    "base": "Freiwillige Feuerwehr Menden|aufmerksamer passant löscht pkw-brand in der mendener innenstadt",
+    "status": "active",
+    "title": "Aufmerksamer Passant löscht Pkw-Brand in der Mendener Innenstadt",
+    "link": "https://www.presseportal.de/blaulicht/pm/119161/6411075",
+    "first": "2026-12-15T17:16:11Z",
+    "last": "2026-12-15T17:16:11Z",
+    "places": [
+      {
+        "name": "Menden",
+        "lat": 51.43779,
+        "lon": 7.7953822,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Menden",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Aalen|ostalbkreis: 19-jähriger in untersuchungshaft - brand - unfall",
+    "status": "active",
+    "title": "Ostalbkreis: 19-Jähriger in Untersuchungshaft - Brand - Unfall",
+    "link": "https://www.presseportal.de/blaulicht/pm/110969/6411039",
+    "first": "2026-12-15T15:34:11Z",
+    "last": "2026-12-15T15:34:11Z",
+    "places": [
+      {
+        "name": "Ostalbkreis",
+        "lat": 48.8777738,
+        "lon": 10.0337317,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Freiburg|weil am rhein: feuerwehreinsatz - brand an gewächshaus",
+    "status": "out",
+    "title": "Weil am Rhein: Feuerwehreinsatz - Brand an Gewächshaus",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6411005",
+    "first": "2026-12-15T15:02:53Z",
+    "last": "2026-12-15T15:02:53Z",
+    "places": [
+      {
+        "name": "Weil am Rhein",
+        "lat": 47.6056484,
+        "lon": 7.6120793,
+        "approx": false
+      },
+      {
+        "name": "zwischen Haltingen und Ötlingen",
+        "lat": 47.61901,
+        "lon": 7.62053,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Mannheim|heidelberg/ziegelhausen: pkw in brand geraten - pm 2",
     "status": "active",
     "title": "Heidelberg/Ziegelhausen: Pkw in Brand geraten - PM 2",
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6410235",
     "first": "2026-12-14T20:18:43Z",
     "last": "2026-12-14T20:18:43Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Heidelberg",
@@ -19,11 +89,7 @@
         "lon": 8.756893,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Burscheid|feuerwehr burscheid zu brand in straßerhof alarmiert",
@@ -32,6 +98,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/171447/6410229",
     "first": "2026-12-14T18:57:01Z",
     "last": "2026-12-14T18:57:01Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Burscheid",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Burscheid",
@@ -39,11 +109,7 @@
         "lon": 7.1212314,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Burscheid",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|heidelberg/ziegelhausen: pkw in brand geraten - pm 1",
@@ -52,6 +118,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6410219",
     "first": "2026-12-14T17:24:34Z",
     "last": "2026-12-14T17:24:34Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Heidelberg",
@@ -65,11 +135,7 @@
         "lon": 8.756893,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|weil am rhein: feuerwehreinsatz wegen brennendem topf auf kochfeld",
@@ -78,6 +144,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6410150",
     "first": "2026-12-14T15:32:03Z",
     "last": "2026-12-14T15:32:03Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weil am Rhein",
@@ -85,11 +155,7 @@
         "lon": 7.6120793,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|plankstadt / rhein-neckar-kreis: gebäudebrand - pm nr.1",
@@ -4071,52 +4137,6 @@
         "name": "Wuppertal",
         "lat": 51.264018,
         "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(ul) blaustein-herrlingen - fahrzeugbrand nach unfall/ bei einem verkehrsunfall zwischen lautern und herrlingen kam es zu zwei schwerverletzten.",
-    "status": "contained",
-    "title": "(UL) Blaustein-Herrlingen - Fahrzeugbrand nach Unfall/ Bei einem Verkehrsunfall zwischen Lautern und Herrlingen kam es zu zwei Schwerverletzten.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6390661",
-    "first": "2026-11-15T08:58:48Z",
-    "last": "2026-11-15T08:58:48Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Blaustein-Herrlingen",
-        "lat": 48.4141023,
-        "lon": 9.9201796,
-        "approx": false
-      },
-      {
-        "name": "zwischen Lautern und Herrlingen",
-        "lat": 48.61901,
-        "lon": 9.93169,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Oberhausen|küchenbrand schnell gelöscht",
-    "status": "out",
-    "title": "Küchenbrand schnell gelöscht",
-    "link": "https://www.presseportal.de/blaulicht/pm/115881/6390598",
-    "first": "2026-11-15T06:45:00Z",
-    "last": "2026-11-15T06:45:00Z",
-    "veg": false,
-    "source": "Feuerwehr Oberhausen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Oberhausen",
-        "lat": 51.4696137,
-        "lon": 6.8514435,
         "approx": false
       }
     ]
