@@ -1,11 +1,55 @@
 [
   {
+    "base": "Feuerwehr Oberhausen|brand in filteranlage eines industriebetriebes",
+    "status": "out",
+    "title": "Brand in Filteranlage eines Industriebetriebes",
+    "link": "https://www.presseportal.de/blaulicht/pm/115881/6411131",
+    "first": "2026-12-16T06:30:01Z",
+    "last": "2026-12-16T06:30:01Z",
+    "places": [
+      {
+        "name": "Oberhausen",
+        "lat": 51.4696137,
+        "lon": 6.8514435,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Oberhausen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Bad Salzuflen|ff bad salzuflen: einfamilienhaus nach kellerbrand nicht mehr bewohnbar / feuerwehr bad salzuflen ist am dienstagabend mit 70 einsatzkräften in werl-aspe im einsatz",
+    "status": "active",
+    "title": "FF Bad Salzuflen: Einfamilienhaus nach Kellerbrand nicht mehr bewohnbar / Feuerwehr Bad Salzuflen ist am Dienstagabend mit 70 Einsatzkräften in Werl-Aspe im Einsatz",
+    "link": "https://www.presseportal.de/blaulicht/pm/135948/6411103",
+    "first": "2026-12-15T21:07:00Z",
+    "last": "2026-12-15T21:07:00Z",
+    "places": [
+      {
+        "name": "FF Bad Salzuflen",
+        "lat": 52.08369,
+        "lon": 8.7461583,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Bad Salzuflen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Freiwillige Feuerwehr Menden|aufmerksamer passant löscht pkw-brand in der mendener innenstadt",
     "status": "active",
     "title": "Aufmerksamer Passant löscht Pkw-Brand in der Mendener Innenstadt",
     "link": "https://www.presseportal.de/blaulicht/pm/119161/6411075",
     "first": "2026-12-15T17:16:11Z",
     "last": "2026-12-15T17:16:11Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Menden",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Menden",
@@ -13,11 +57,7 @@
         "lon": 7.7953822,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Menden",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Aalen|ostalbkreis: 19-jähriger in untersuchungshaft - brand - unfall",
@@ -26,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110969/6411039",
     "first": "2026-12-15T15:34:11Z",
     "last": "2026-12-15T15:34:11Z",
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Ostalbkreis",
@@ -33,11 +77,7 @@
         "lon": 10.0337317,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|weil am rhein: feuerwehreinsatz - brand an gewächshaus",
@@ -46,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6411005",
     "first": "2026-12-15T15:02:53Z",
     "last": "2026-12-15T15:02:53Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weil am Rhein",
@@ -59,11 +103,7 @@
         "lon": 7.62053,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|heidelberg/ziegelhausen: pkw in brand geraten - pm 2",
@@ -4038,106 +4078,6 @@
         "lat": 51.2254018,
         "lon": 6.7763137,
         "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mönchengladbach|feuerwehr verhindert ausbreitung eines brandes auf veranstaltungsgebäude",
-    "status": "out",
-    "title": "Feuerwehr verhindert Ausbreitung eines Brandes auf Veranstaltungsgebäude",
-    "link": "https://www.presseportal.de/blaulicht/pm/115879/6390904",
-    "first": "2026-11-16T07:11:11Z",
-    "last": "2026-11-16T07:11:11Z",
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mönchengladbach",
-        "lat": 51.1947131,
-        "lon": 6.4353792,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Stuttgart|brand in einer trafostation",
-    "status": "out",
-    "title": "Brand in einer Trafostation",
-    "link": "https://www.presseportal.de/blaulicht/pm/161590/6390864",
-    "first": "2026-11-15T22:03:54Z",
-    "last": "2026-11-15T22:03:54Z",
-    "veg": false,
-    "source": "Feuerwehr Stuttgart",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Stuttgart",
-        "lat": 48.7784485,
-        "lon": 9.1800132,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Dortmund|wohnungsbrand in eving",
-    "status": "out",
-    "title": "Wohnungsbrand in Eving",
-    "link": "https://www.presseportal.de/blaulicht/pm/115869/6390859",
-    "first": "2026-11-15T20:01:14Z",
-    "last": "2026-11-15T20:01:14Z",
-    "veg": false,
-    "source": "Feuerwehr Dortmund",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Dortmund",
-        "lat": 51.5142273,
-        "lon": 7.4652789,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Altena|brand in der filteranlage eines metallverarbeitenden unternehmens",
-    "status": "out",
-    "title": "Brand in der Filteranlage eines metallverarbeitenden Unternehmens",
-    "link": "https://www.presseportal.de/blaulicht/pm/183084/6390853",
-    "first": "2026-11-15T18:31:17Z",
-    "last": "2026-11-15T18:31:17Z",
-    "veg": false,
-    "source": "Feuerwehr Altena",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Altena",
-        "lat": 51.2990263,
-        "lon": 7.6734841,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|brand in mehrfamilienhaus in der zwergstraße",
-    "status": "out",
-    "title": "Brand in Mehrfamilienhaus in der Zwergstraße",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6390850",
-    "first": "2026-11-15T17:48:59Z",
-    "last": "2026-11-15T17:48:59Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
       }
     ]
   }
