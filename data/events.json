@@ -1,11 +1,95 @@
 [
   {
+    "base": "Feuerwehr Dorsten|wechsel an der spitze der feuerwehr dorsten: florian brandt folgt auf andreas fischer",
+    "status": "active",
+    "title": "Wechsel an der Spitze der Feuerwehr Dorsten: Florian Brandt folgt auf Andreas Fischer",
+    "link": "https://www.presseportal.de/blaulicht/pm/116242/6411870",
+    "first": "2026-12-16T17:19:40Z",
+    "last": "2026-12-16T17:19:40Z",
+    "places": [
+      {
+        "name": "Dorsten",
+        "lat": 51.6604071,
+        "lon": 6.9647431,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Dorsten",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Weinheim|brand in spielothek an der bergstraße. weinheimer feuerwehr verhindert weitere brandausbreitung",
+    "status": "contained",
+    "title": "Brand in Spielothek an der Bergstraße. Weinheimer Feuerwehr verhindert weitere Brandausbreitung",
+    "link": "https://www.presseportal.de/blaulicht/pm/179375/6411859",
+    "first": "2026-12-16T17:01:01Z",
+    "last": "2026-12-16T17:01:01Z",
+    "places": [
+      {
+        "name": "Weinheim",
+        "lat": 49.5462349,
+        "lon": 8.6717458,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Weinheim|brand in der hans-freudenberg-schule: rund 800 schüler verlassen geordnet das gebäude",
+    "status": "active",
+    "title": "Brand in der Hans-Freudenberg-Schule: Rund 800 Schüler verlassen geordnet das Gebäude",
+    "link": "https://www.presseportal.de/blaulicht/pm/179375/6411857",
+    "first": "2026-12-16T16:50:36Z",
+    "last": "2026-12-16T16:50:36Z",
+    "places": [
+      {
+        "name": "Weinheim",
+        "lat": 49.5462349,
+        "lon": 8.6717458,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizei Duisburg|hochheide: brennendes zweirad - zeugensuche",
+    "status": "active",
+    "title": "Hochheide: Brennendes Zweirad - Zeugensuche",
+    "link": "https://www.presseportal.de/blaulicht/pm/50510/6411798",
+    "first": "2026-12-16T15:20:01Z",
+    "last": "2026-12-16T15:20:01Z",
+    "places": [
+      {
+        "name": "Hochheide",
+        "lat": 51.4467927,
+        "lon": 6.6851883,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizei Duisburg",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Oberhausen|brand in filteranlage eines industriebetriebes",
     "status": "out",
     "title": "Brand in Filteranlage eines Industriebetriebes",
     "link": "https://www.presseportal.de/blaulicht/pm/115881/6411131",
     "first": "2026-12-16T06:30:01Z",
     "last": "2026-12-16T06:30:01Z",
+    "veg": false,
+    "source": "Feuerwehr Oberhausen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Oberhausen",
@@ -13,11 +97,7 @@
         "lon": 6.8514435,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Oberhausen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Bad Salzuflen|ff bad salzuflen: einfamilienhaus nach kellerbrand nicht mehr bewohnbar / feuerwehr bad salzuflen ist am dienstagabend mit 70 einsatzkräften in werl-aspe im einsatz",
@@ -26,6 +106,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/135948/6411103",
     "first": "2026-12-15T21:07:00Z",
     "last": "2026-12-15T21:07:00Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Bad Salzuflen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "FF Bad Salzuflen",
@@ -33,11 +117,7 @@
         "lon": 8.7461583,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Bad Salzuflen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Menden|aufmerksamer passant löscht pkw-brand in der mendener innenstadt",
@@ -4058,26 +4138,6 @@
         "lat": 50.7352621,
         "lon": 7.1024635,
         "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Düsseldorf|brand in sicherungskasten - nächtlicher einsatz in derendorf, zwei bewohner leicht verletzt",
-    "status": "out",
-    "title": "Brand in Sicherungskasten - Nächtlicher Einsatz in Derendorf, zwei Bewohner leicht verletzt",
-    "link": "https://www.presseportal.de/blaulicht/pm/115876/6390949",
-    "first": "2026-11-16T08:18:50Z",
-    "last": "2026-11-16T08:18:50Z",
-    "veg": false,
-    "source": "Feuerwehr Düsseldorf",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Düsseldorf",
-        "lat": 51.2254018,
-        "lon": 6.7763137,
-        "approx": true
       }
     ]
   }
