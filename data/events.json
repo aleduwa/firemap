@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115891/6412668",
     "first": "2026-12-17T17:15:25Z",
     "last": "2026-12-17T17:15:25Z",
+    "veg": false,
+    "source": "Feuerwehr Bottrop",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bottrop",
@@ -13,11 +17,7 @@
         "lon": 6.929204,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Bottrop",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Aalen|ostalbkreis: fahrzeugbrand - unfälle - farbschmierereien",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110969/6412611",
     "first": "2026-12-17T15:24:42Z",
     "last": "2026-12-17T15:24:42Z",
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Ostalbkreis",
@@ -33,11 +37,7 @@
         "lon": 10.0337317,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Dorsten|wechsel an der spitze der feuerwehr dorsten: florian brandt folgt auf andreas fischer",
