@@ -1,5 +1,45 @@
 [
   {
+    "base": "Feuerwehr Bottrop|kellerbrand",
+    "status": "out",
+    "title": "Kellerbrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/115891/6412668",
+    "first": "2026-12-17T17:15:25Z",
+    "last": "2026-12-17T17:15:25Z",
+    "places": [
+      {
+        "name": "Bottrop",
+        "lat": 51.521581,
+        "lon": 6.929204,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Bottrop",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Aalen|ostalbkreis: fahrzeugbrand - unfälle - farbschmierereien",
+    "status": "out",
+    "title": "Ostalbkreis: Fahrzeugbrand - Unfälle - Farbschmierereien",
+    "link": "https://www.presseportal.de/blaulicht/pm/110969/6412611",
+    "first": "2026-12-17T15:24:42Z",
+    "last": "2026-12-17T15:24:42Z",
+    "places": [
+      {
+        "name": "Ostalbkreis",
+        "lat": 48.8777738,
+        "lon": 10.0337317,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Dorsten|wechsel an der spitze der feuerwehr dorsten: florian brandt folgt auf andreas fischer",
     "status": "active",
     "title": "Wechsel an der Spitze der Feuerwehr Dorsten: Florian Brandt folgt auf Andreas Fischer",
@@ -3979,104 +4019,6 @@
         "name": "Stockach",
         "lat": 47.8530941,
         "lon": 9.0134524,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Offenburg|haslach, mühlenbach - holzschopf in brand",
-    "status": "active",
-    "title": "Haslach, Mühlenbach - Holzschopf in Brand",
-    "link": "https://www.presseportal.de/blaulicht/pm/110975/6392577",
-    "first": "2026-11-17T15:59:05Z",
-    "last": "2026-11-17T15:59:05Z",
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Haslach",
-        "lat": 48.2769011,
-        "lon": 8.0871643,
-        "approx": false
-      },
-      {
-        "name": "Mühlenbach",
-        "lat": 48.2540384,
-        "lon": 8.1105827,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|neckarbischofsheim/rhein-neckar-kreis: mehrere brennende gegenstände - zeugenaufruf",
-    "status": "out",
-    "title": "Neckarbischofsheim/Rhein-Neckar-Kreis: Mehrere brennende Gegenstände - Zeugenaufruf",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6392574",
-    "first": "2026-11-17T15:54:40Z",
-    "last": "2026-11-17T15:54:40Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Neckarbischofsheim",
-        "lat": 49.2924547,
-        "lon": 8.9609366,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Stuttgart|fahrzeugbrand auf der wildparkstraße - eine person schwer verletzt",
-    "status": "out",
-    "title": "Fahrzeugbrand auf der Wildparkstraße - Eine Person schwer verletzt",
-    "link": "https://www.presseportal.de/blaulicht/pm/161590/6392564",
-    "first": "2026-11-17T15:37:26Z",
-    "last": "2026-11-17T15:37:26Z",
-    "veg": false,
-    "source": "Feuerwehr Stuttgart",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Stuttgart",
-        "lat": 48.7784485,
-        "lon": 9.1800132,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizei Coesfeld|dülmen, elsa-brandström-straße/jugendlicher e-scooter-fahrer lässt sich zum spaß mehrfach blitzen - und wird von der polizei ermittelt",
-    "status": "active",
-    "title": "Dülmen, Elsa-Brandström-Straße/Jugendlicher E-Scooter-Fahrer lässt sich zum Spaß mehrfach blitzen - und wird von der Polizei ermittelt",
-    "link": "https://www.presseportal.de/blaulicht/pm/6006/6392503",
-    "first": "2026-11-17T14:47:48Z",
-    "last": "2026-11-17T14:47:48Z",
-    "veg": false,
-    "source": "Polizei Coesfeld",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Dülmen",
-        "lat": 51.8283677,
-        "lon": 7.2791406,
-        "approx": false
-      },
-      {
-        "name": "Elsa-Brandström-Straße",
-        "lat": 51.497719,
-        "lon": 7.1260535,
         "approx": false
       }
     ]
