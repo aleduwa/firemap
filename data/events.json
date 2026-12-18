@@ -1,11 +1,41 @@
 [
   {
+    "base": "Freiwillige Feuerwehr Stadt Petershagen|ausgedehnter dachstuhlbrand",
+    "status": "active",
+    "title": "Ausgedehnter Dachstuhlbrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/181147/6412717",
+    "first": "2026-12-18T03:43:05Z",
+    "last": "2026-12-18T03:43:05Z",
+    "places": [
+      {
+        "name": "Petershagen",
+        "lat": 52.3756616,
+        "lon": 8.9668368,
+        "approx": false
+      },
+      {
+        "name": "zwischen REWE und EDEKA",
+        "lat": 50.98703,
+        "lon": 6.82899,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Stadt Petershagen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Freiwillige Feuerwehr Finnentrop|scheunenbrand fordert rund 110 einsatzkräfte",
     "status": "active",
     "title": "Scheunenbrand fordert rund 110 Einsatzkräfte",
     "link": "https://www.presseportal.de/blaulicht/pm/165856/6412711",
     "first": "2026-12-18T01:40:09Z",
     "last": "2026-12-18T01:40:09Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Finnentrop",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Finnentrop",
@@ -13,11 +43,7 @@
         "lon": 7.9724578,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Finnentrop",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bottrop|kellerbrand",
