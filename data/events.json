@@ -1,11 +1,107 @@
 [
   {
+    "base": "Polizeipräsidium Pforzheim|(cw) dobel - gemeinsame presseerklärung des polizeipräsidiums pforzheim und der staatsanwaltschaft tübingen - mann nach brandstiftungsdelikten in untersuchungshaft",
+    "status": "active",
+    "title": "(CW) Dobel - Gemeinsame Presseerklärung des Polizeipräsidiums Pforzheim und der Staatsanwaltschaft Tübingen - Mann nach Brandstiftungsdelikten in Untersuchungshaft",
+    "link": "https://www.presseportal.de/blaulicht/pm/137462/6413345",
+    "first": "2026-12-18T15:05:00Z",
+    "last": "2026-12-18T15:05:00Z",
+    "places": [
+      {
+        "name": "Dobel",
+        "lat": 48.7969905,
+        "lon": 8.4936307,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Pforzheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Freiburg|todtmoos/ hintertodtmoos: gebäudebrand",
+    "status": "active",
+    "title": "Todtmoos/ Hintertodtmoos: Gebäudebrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6413325",
+    "first": "2026-12-18T14:43:37Z",
+    "last": "2026-12-18T14:43:37Z",
+    "places": [
+      {
+        "name": "Todtmoos",
+        "lat": 47.7387447,
+        "lon": 8.0013624,
+        "approx": false
+      },
+      {
+        "name": "Hintertodtmoos",
+        "lat": 47.7520919,
+        "lon": 8.0063995,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|schönbrunn/rhein-neckar-kreis: brand in wohnhaus - keine verletzten - erheblicher sachschaden",
+    "status": "out",
+    "title": "Schönbrunn/Rhein-Neckar-Kreis: Brand in Wohnhaus - keine Verletzten - erheblicher Sachschaden",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6413297",
+    "first": "2026-12-18T14:23:59Z",
+    "last": "2026-12-18T14:23:59Z",
+    "places": [
+      {
+        "name": "Schönbrunn",
+        "lat": 49.4107627,
+        "lon": 8.9294302,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Wuppertal|brandeinsatz an der wuppertaler uni",
+    "status": "active",
+    "title": "Brandeinsatz an der Wuppertaler Uni",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6413294",
+    "first": "2026-12-18T14:21:54Z",
+    "last": "2026-12-18T14:21:54Z",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Freiwillige Feuerwehr Stadt Petershagen|ausgedehnter dachstuhlbrand",
     "status": "active",
     "title": "Ausgedehnter Dachstuhlbrand",
     "link": "https://www.presseportal.de/blaulicht/pm/181147/6412717",
     "first": "2026-12-18T03:43:05Z",
     "last": "2026-12-18T03:43:05Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Stadt Petershagen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Petershagen",
@@ -19,11 +115,7 @@
         "lon": 6.82899,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Stadt Petershagen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Finnentrop|scheunenbrand fordert rund 110 einsatzkräfte",
@@ -4005,46 +4097,6 @@
         "name": "Wuppertal",
         "lat": 51.264018,
         "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "FF Stockach|feuerwehr verhindert wohnhausbrand",
-    "status": "out",
-    "title": "Feuerwehr verhindert Wohnhausbrand",
-    "link": "https://www.presseportal.de/blaulicht/pm/134581/6393131",
-    "first": "2026-11-18T12:42:47Z",
-    "last": "2026-11-18T12:42:47Z",
-    "veg": false,
-    "source": "FF Stockach",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Stockach",
-        "lat": 47.8530941,
-        "lon": 9.0134524,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Kreispolizeibehörde Borken|bocholt - mülltonne in brand gesetzt - polizei sucht zeugen",
-    "status": "active",
-    "title": "Bocholt - Mülltonne in Brand gesetzt - Polizei sucht Zeugen",
-    "link": "https://www.presseportal.de/blaulicht/pm/24843/6392861",
-    "first": "2026-11-18T09:59:44Z",
-    "last": "2026-11-18T09:59:44Z",
-    "veg": false,
-    "source": "Kreispolizeibehörde Borken",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Bocholt",
-        "lat": 51.8382715,
-        "lon": 6.6148669,
         "approx": false
       }
     ]
