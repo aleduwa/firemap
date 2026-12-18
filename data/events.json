@@ -1,5 +1,25 @@
 [
   {
+    "base": "Freiwillige Feuerwehr Finnentrop|scheunenbrand fordert rund 110 einsatzkräfte",
+    "status": "active",
+    "title": "Scheunenbrand fordert rund 110 Einsatzkräfte",
+    "link": "https://www.presseportal.de/blaulicht/pm/165856/6412711",
+    "first": "2026-12-18T01:40:09Z",
+    "last": "2026-12-18T01:40:09Z",
+    "places": [
+      {
+        "name": "Finnentrop",
+        "lat": 51.1729173,
+        "lon": 7.9724578,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Finnentrop",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Bottrop|kellerbrand",
     "status": "out",
     "title": "Kellerbrand",
@@ -3999,26 +4019,6 @@
         "name": "Bocholt",
         "lat": 51.8382715,
         "lon": 6.6148669,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Konstanz|(stockach, lkr. konstanz) garagenbrand - feuerwehr verhindert ein übergreifen auf wohnhaus (17.11.2026)",
-    "status": "active",
-    "title": "(Stockach, Lkr. Konstanz) Garagenbrand - Feuerwehr verhindert ein Übergreifen auf Wohnhaus (17.11.2026)",
-    "link": "https://www.presseportal.de/blaulicht/pm/110973/6392650",
-    "first": "2026-11-18T01:48:05Z",
-    "last": "2026-11-18T01:48:05Z",
-    "veg": false,
-    "source": "Polizeipräsidium Konstanz",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Stockach",
-        "lat": 47.8530941,
-        "lon": 9.0134524,
         "approx": false
       }
     ]
