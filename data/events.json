@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/137462/6413345",
     "first": "2026-12-18T15:05:00Z",
     "last": "2026-12-18T15:05:00Z",
+    "veg": false,
+    "source": "Polizeipräsidium Pforzheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Dobel",
@@ -13,11 +17,7 @@
         "lon": 8.4936307,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Pforzheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|todtmoos/ hintertodtmoos: gebäudebrand",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6413325",
     "first": "2026-12-18T14:43:37Z",
     "last": "2026-12-18T14:43:37Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Todtmoos",
@@ -39,11 +43,7 @@
         "lon": 8.0063995,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|schönbrunn/rhein-neckar-kreis: brand in wohnhaus - keine verletzten - erheblicher sachschaden",
@@ -52,6 +52,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6413297",
     "first": "2026-12-18T14:23:59Z",
     "last": "2026-12-18T14:23:59Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Schönbrunn",
@@ -65,11 +69,7 @@
         "lon": 8.7352403,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wuppertal|brandeinsatz an der wuppertaler uni",
@@ -78,6 +78,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115885/6413294",
     "first": "2026-12-18T14:21:54Z",
     "last": "2026-12-18T14:21:54Z",
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wuppertal",
@@ -85,11 +89,7 @@
         "lon": 7.1780374,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Stadt Petershagen|ausgedehnter dachstuhlbrand",
