@@ -1,5 +1,45 @@
 [
   {
+    "base": "Kreispolizeibehörde Borken|velen: abschlussmeldung - pkw brand",
+    "status": "out",
+    "title": "Velen: Abschlussmeldung - Pkw Brand",
+    "link": "https://www.presseportal.de/blaulicht/pm/24843/6413607",
+    "first": "2026-12-19T22:00:19Z",
+    "last": "2026-12-19T22:00:19Z",
+    "places": [
+      {
+        "name": "Velen",
+        "lat": 51.8957136,
+        "lon": 6.9839073,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreispolizeibehörde Borken",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Bottrop|brennender adventskranz - passantin greift rechtzeitig ein",
+    "status": "active",
+    "title": "Brennender Adventskranz - Passantin greift rechtzeitig ein",
+    "link": "https://www.presseportal.de/blaulicht/pm/115891/6413605",
+    "first": "2026-12-19T21:53:33Z",
+    "last": "2026-12-19T21:53:33Z",
+    "places": [
+      {
+        "name": "Bottrop",
+        "lat": 51.521581,
+        "lon": 6.929204,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Bottrop",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Ulm|(ul) ehingen - feuerwerk am groggensee",
     "status": "active",
     "title": "(UL) Ehingen - Feuerwerk am Groggensee",
