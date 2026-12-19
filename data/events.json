@@ -1,5 +1,45 @@
 [
   {
+    "base": "Polizeipräsidium Ulm|(ul) ehingen - feuerwerk am groggensee",
+    "status": "active",
+    "title": "(UL) Ehingen - Feuerwerk am Groggensee",
+    "link": "https://www.presseportal.de/blaulicht/pm/110979/6413501",
+    "first": "2026-12-19T10:01:53Z",
+    "last": "2026-12-19T10:01:53Z",
+    "places": [
+      {
+        "name": "Ehingen",
+        "lat": 48.2828519,
+        "lon": 9.7262175,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Ulm",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Essen|kellerbrand in essen steele - eine person verstorben",
+    "status": "active",
+    "title": "Kellerbrand in Essen Steele - Eine Person verstorben",
+    "link": "https://www.presseportal.de/blaulicht/pm/56893/6413488",
+    "first": "2026-12-19T09:28:06Z",
+    "last": "2026-12-19T09:28:06Z",
+    "places": [
+      {
+        "name": "Essen",
+        "lat": 51.4582235,
+        "lon": 7.0158171,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Weinheim|brandgeruch an der südlichen bergstraße, feuerschale löst feuerwehreinsatz aus",
     "status": "active",
     "title": "Brandgeruch an der südlichen Bergstraße, Feuerschale löst Feuerwehreinsatz aus",
@@ -4058,26 +4098,6 @@
         "lat": 47.8530941,
         "lon": 9.0134524,
         "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Weinheim|brand früh entdeckt - feuerwehr verhindert schlimmeres",
-    "status": "out",
-    "title": "Brand früh entdeckt - Feuerwehr verhindert schlimmeres",
-    "link": "https://www.presseportal.de/blaulicht/pm/179375/6393784",
-    "first": "2026-11-19T09:30:09Z",
-    "last": "2026-11-19T09:30:09Z",
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Weinheim",
-        "lat": 49.5462349,
-        "lon": 8.6717458,
-        "approx": true
       }
     ]
   }
