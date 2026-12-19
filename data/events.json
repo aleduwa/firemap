@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110979/6413501",
     "first": "2026-12-19T10:01:53Z",
     "last": "2026-12-19T10:01:53Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ulm",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Ehingen",
@@ -13,11 +17,7 @@
         "lon": 9.7262175,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Essen|kellerbrand in essen steele - eine person verstorben",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/56893/6413488",
     "first": "2026-12-19T09:28:06Z",
     "last": "2026-12-19T09:28:06Z",
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Essen",
@@ -33,11 +37,7 @@
         "lon": 7.0158171,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Weinheim|brandgeruch an der südlichen bergstraße, feuerschale löst feuerwehreinsatz aus",
@@ -4037,66 +4037,6 @@
         "name": "Detmold",
         "lat": 51.936284,
         "lon": 8.8791526,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Freiwillige Feuerwehr Hünxe|ausgelöste brandmeldeanlage in schermbeck",
-    "status": "active",
-    "title": "Ausgelöste Brandmeldeanlage in Schermbeck",
-    "link": "https://www.presseportal.de/blaulicht/pm/133631/6394236",
-    "first": "2026-11-19T18:26:09Z",
-    "last": "2026-11-19T18:26:09Z",
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Hünxe",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Hünxe",
-        "lat": 51.6414581,
-        "lon": 6.7660319,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Weinheim|kleinbrand in wohnung sorgt für starke rauchentwicklung",
-    "status": "out",
-    "title": "Kleinbrand in Wohnung sorgt für starke Rauchentwicklung",
-    "link": "https://www.presseportal.de/blaulicht/pm/179375/6394170",
-    "first": "2026-11-19T15:14:16Z",
-    "last": "2026-11-19T15:14:16Z",
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Weinheim",
-        "lat": 49.5462349,
-        "lon": 8.6717458,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Konstanz|(stockach / lkr. konstanz) unbekannte werfen mutmaßlich feuerwerkskörper auf carport und lösen brand aus: polizei bittet um hinweise (14.11.2026)",
-    "status": "out",
-    "title": "(Stockach / Lkr. Konstanz) Unbekannte werfen mutmaßlich Feuerwerkskörper auf Carport und lösen Brand aus: Polizei bittet um Hinweise (14.11.2026)",
-    "link": "https://www.presseportal.de/blaulicht/pm/110973/6394124",
-    "first": "2026-11-19T14:33:22Z",
-    "last": "2026-11-19T14:33:22Z",
-    "veg": false,
-    "source": "Polizeipräsidium Konstanz",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Stockach",
-        "lat": 47.8530941,
-        "lon": 9.0134524,
         "approx": false
       }
     ]
