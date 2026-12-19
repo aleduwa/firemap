@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/179375/6413436",
     "first": "2026-12-19T01:34:19Z",
     "last": "2026-12-19T01:34:19Z",
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -13,11 +17,7 @@
         "lon": 8.6717458,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Pforzheim|(cw) dobel - gemeinsame presseerklärung des polizeipräsidiums pforzheim und der staatsanwaltschaft tübingen - mann nach brandstiftungsdelikten in untersuchungshaft",
@@ -4078,46 +4078,6 @@
         "lat": 49.5462349,
         "lon": 8.6717458,
         "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Kreispolizeibehörde Viersen|nettetal-breyell: wohnungsbrand durch technischen defekt - bewohnerin verletzt",
-    "status": "active",
-    "title": "Nettetal-Breyell: Wohnungsbrand durch technischen Defekt - Bewohnerin verletzt",
-    "link": "https://www.presseportal.de/blaulicht/pm/65857/6393552",
-    "first": "2026-11-19T07:54:10Z",
-    "last": "2026-11-19T07:54:10Z",
-    "veg": false,
-    "source": "Kreispolizeibehörde Viersen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Nettetal-Breyell",
-        "lat": 51.2857099,
-        "lon": 6.2707822,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|wohnungsbrand mit verletzter person",
-    "status": "active",
-    "title": "Wohnungsbrand mit verletzter Person",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6393505",
-    "first": "2026-11-19T03:29:43Z",
-    "last": "2026-11-19T03:29:43Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
       }
     ]
   }
