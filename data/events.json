@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/24843/6413607",
     "first": "2026-12-19T22:00:19Z",
     "last": "2026-12-19T22:00:19Z",
+    "veg": false,
+    "source": "Kreispolizeibehörde Borken",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Velen",
@@ -13,11 +17,7 @@
         "lon": 6.9839073,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreispolizeibehörde Borken",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bottrop|brennender adventskranz - passantin greift rechtzeitig ein",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115891/6413605",
     "first": "2026-12-19T21:53:33Z",
     "last": "2026-12-19T21:53:33Z",
+    "veg": false,
+    "source": "Feuerwehr Bottrop",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bottrop",
@@ -33,11 +37,7 @@
         "lon": 6.929204,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Bottrop",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Ulm|(ul) ehingen - feuerwerk am groggensee",
@@ -4057,26 +4057,6 @@
         "name": "Weil am Rhein",
         "lat": 47.6056484,
         "lon": 7.6120793,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Detmold|gemeldeter kellerbrand in der lilienthalstraße",
-    "status": "active",
-    "title": "Gemeldeter Kellerbrand in der Lilienthalstraße",
-    "link": "https://www.presseportal.de/blaulicht/pm/116239/6394256",
-    "first": "2026-11-19T22:43:47Z",
-    "last": "2026-11-19T22:43:47Z",
-    "veg": false,
-    "source": "Feuerwehr Detmold",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Detmold",
-        "lat": 51.936284,
-        "lon": 8.8791526,
         "approx": false
       }
     ]
