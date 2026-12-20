@@ -1,11 +1,35 @@
 [
   {
+    "base": "Feuerwehr Schermbeck|brand auf der alten raesfelder straße",
+    "status": "contained",
+    "title": "Brand auf der Alten Raesfelder Straße",
+    "link": "https://www.presseportal.de/blaulicht/pm/118232/6413787",
+    "first": "2026-12-20T11:16:24Z",
+    "last": "2026-12-20T11:16:24Z",
+    "places": [
+      {
+        "name": "Schermbeck",
+        "lat": 51.6898739,
+        "lon": 6.8391929,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Schermbeck",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Wuppertal|pkw auf der a1 in vollbrand - autobahn zeitweise gesperrt",
     "status": "active",
     "title": "Pkw auf der A1 in Vollbrand - Autobahn zeitweise gesperrt",
     "link": "https://www.presseportal.de/blaulicht/pm/115885/6413623",
     "first": "2026-12-20T01:24:47Z",
     "last": "2026-12-20T01:24:47Z",
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wuppertal",
@@ -13,11 +37,7 @@
         "lon": 7.1780374,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Borken|velen: abschlussmeldung - pkw brand",
