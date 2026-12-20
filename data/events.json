@@ -1,5 +1,25 @@
 [
   {
+    "base": "Feuerwehr Reutlingen|zimmerbrand - feuerwehr verhindert brandausbreitung",
+    "status": "active",
+    "title": "Zimmerbrand - Feuerwehr verhindert Brandausbreitung",
+    "link": "https://www.presseportal.de/blaulicht/pm/183120/6413904",
+    "first": "2026-12-20T22:56:25Z",
+    "last": "2026-12-20T22:56:25Z",
+    "places": [
+      {
+        "name": "Reutlingen",
+        "lat": 48.4919508,
+        "lon": 9.2114144,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Reutlingen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Wuppertal|brand in mehrfamilienhaus - zwei personen durch nachbarn gerettet",
     "status": "active",
     "title": "Brand in Mehrfamilienhaus - Zwei Personen durch Nachbarn gerettet",
