@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115885/6413843",
     "first": "2026-12-20T14:17:46Z",
     "last": "2026-12-20T14:17:46Z",
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wuppertal",
@@ -13,11 +17,7 @@
         "lon": 7.1780374,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Schermbeck|brand auf der alten raesfelder straße",
@@ -4037,46 +4037,6 @@
         "name": "Rhein-Neckar-Kreis",
         "lat": 49.3684797,
         "lon": 8.7352403,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Neuss|kellerbrand in einem einfamilienreihenhaus | keine verletzten",
-    "status": "active",
-    "title": "Kellerbrand in einem Einfamilienreihenhaus | Keine Verletzten",
-    "link": "https://www.presseportal.de/blaulicht/pm/122045/6395062",
-    "first": "2026-11-20T18:14:55Z",
-    "last": "2026-11-20T18:14:55Z",
-    "veg": false,
-    "source": "Feuerwehr Neuss",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Neuss",
-        "lat": 51.1981778,
-        "lon": 6.6916476,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mönchengladbach|brennender wäschetrockner sorgt für feuerwehreinsatz",
-    "status": "active",
-    "title": "Brennender Wäschetrockner sorgt für Feuerwehreinsatz",
-    "link": "https://www.presseportal.de/blaulicht/pm/115879/6395025",
-    "first": "2026-11-20T16:07:29Z",
-    "last": "2026-11-20T16:07:29Z",
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mönchengladbach",
-        "lat": 51.1947131,
-        "lon": 6.4353792,
         "approx": false
       }
     ]
