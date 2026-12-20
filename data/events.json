@@ -1,11 +1,35 @@
 [
   {
+    "base": "Feuerwehr Wuppertal|brand in mehrfamilienhaus - zwei personen durch nachbarn gerettet",
+    "status": "active",
+    "title": "Brand in Mehrfamilienhaus - Zwei Personen durch Nachbarn gerettet",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6413843",
+    "first": "2026-12-20T14:17:46Z",
+    "last": "2026-12-20T14:17:46Z",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Schermbeck|brand auf der alten raesfelder straße",
     "status": "contained",
     "title": "Brand auf der Alten Raesfelder Straße",
     "link": "https://www.presseportal.de/blaulicht/pm/118232/6413787",
     "first": "2026-12-20T11:16:24Z",
     "last": "2026-12-20T11:16:24Z",
+    "veg": false,
+    "source": "Feuerwehr Schermbeck",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Schermbeck",
@@ -13,11 +37,7 @@
         "lon": 6.8391929,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Schermbeck",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wuppertal|pkw auf der a1 in vollbrand - autobahn zeitweise gesperrt",
@@ -4057,46 +4077,6 @@
         "name": "Mönchengladbach",
         "lat": 51.1947131,
         "lon": 6.4353792,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Herdecke|zwei blinde alarme im krankenhaus und blockierte zufahrt an der feuerwache",
-    "status": "active",
-    "title": "Zwei blinde Alarme im Krankenhaus und blockierte Zufahrt an der Feuerwache",
-    "link": "https://www.presseportal.de/blaulicht/pm/69790/6394999",
-    "first": "2026-11-20T15:13:34Z",
-    "last": "2026-11-20T15:13:34Z",
-    "veg": false,
-    "source": "Feuerwehr Herdecke",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Herdecke",
-        "lat": 51.4001119,
-        "lon": 7.4330062,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|weil am rhein: feuerwehreinsatz - brand eines blumenkübels auf balkon",
-    "status": "active",
-    "title": "Weil am Rhein: Feuerwehreinsatz - Brand eines Blumenkübels auf Balkon",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6394983",
-    "first": "2026-11-20T14:51:04Z",
-    "last": "2026-11-20T14:51:04Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Weil am Rhein",
-        "lat": 47.6056484,
-        "lon": 7.6120793,
         "approx": false
       }
     ]
