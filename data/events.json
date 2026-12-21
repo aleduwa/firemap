@@ -1,11 +1,75 @@
 [
   {
+    "base": "Polizeipräsidium Aalen|ostalbkreis: widerstand - brand - unfallfluchten - sachbeschädigung - unfälle",
+    "status": "active",
+    "title": "Ostalbkreis: Widerstand - Brand - Unfallfluchten - Sachbeschädigung - Unfälle",
+    "link": "https://www.presseportal.de/blaulicht/pm/110969/6413998",
+    "first": "2026-12-21T08:40:43Z",
+    "last": "2026-12-21T08:40:43Z",
+    "places": [
+      {
+        "name": "Ostalbkreis",
+        "lat": 48.8777738,
+        "lon": 10.0337317,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Aalen|rems-murr-kreis: unfälle und unfallflucht, einbrüche, wohnungsbrand, sachbeschädigungen",
+    "status": "active",
+    "title": "Rems-Murr-Kreis: Unfälle und Unfallflucht, Einbrüche, Wohnungsbrand, Sachbeschädigungen",
+    "link": "https://www.presseportal.de/blaulicht/pm/110969/6413966",
+    "first": "2026-12-21T08:14:14Z",
+    "last": "2026-12-21T08:14:14Z",
+    "places": [
+      {
+        "name": "Rems-Murr-Kreis",
+        "lat": 48.8966799,
+        "lon": 9.5037124,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Mönchengladbach|brand in einer dachgeschosswohnung-feuerwehr verhindert ausbreitung",
+    "status": "active",
+    "title": "Brand in einer Dachgeschosswohnung-Feuerwehr verhindert Ausbreitung",
+    "link": "https://www.presseportal.de/blaulicht/pm/115879/6413937",
+    "first": "2026-12-21T07:21:59Z",
+    "last": "2026-12-21T07:21:59Z",
+    "places": [
+      {
+        "name": "Mönchengladbach",
+        "lat": 51.1947131,
+        "lon": 6.4353792,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Mönchengladbach",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Mannheim|mannheim/neuostheim: pkw in vollbrand geraten - pm 1",
     "status": "active",
     "title": "Mannheim/Neuostheim: Pkw in Vollbrand geraten - PM 1",
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6413910",
     "first": "2026-12-21T00:16:41Z",
     "last": "2026-12-21T00:16:41Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Mannheim",
@@ -19,11 +83,7 @@
         "lon": 8.5124299,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Reutlingen|zimmerbrand - feuerwehr verhindert brandausbreitung",
@@ -4057,32 +4117,6 @@
         "name": "Rems-Murr-Kreis",
         "lat": 48.8966799,
         "lon": 9.5037124,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|ketsch/rhein-neckar-kreis: scheunenbrand erfolgreich bekämpft",
-    "status": "active",
-    "title": "Ketsch/Rhein-Neckar-Kreis: Scheunenbrand erfolgreich bekämpft",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6395125",
-    "first": "2026-11-21T06:29:26Z",
-    "last": "2026-11-21T06:29:26Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ketsch",
-        "lat": 49.3675019,
-        "lon": 8.5237267,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
         "approx": false
       }
     ]
