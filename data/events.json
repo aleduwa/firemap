@@ -1,11 +1,87 @@
 [
   {
+    "base": "Polizeipräsidium Mannheim|sinsheim/rhein-neckar-kreis: brand in einem mehrfamilienhaus - pm nr. 1",
+    "status": "active",
+    "title": "Sinsheim/Rhein-Neckar-Kreis: Brand in einem Mehrfamilienhaus - PM Nr. 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6414746",
+    "first": "2026-12-21T16:50:27Z",
+    "last": "2026-12-21T16:50:27Z",
+    "places": [
+      {
+        "name": "Sinsheim",
+        "lat": 49.2344637,
+        "lon": 8.8989482,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Offenburg|friesenheim, oberweier - festnahme wegen des verdachts der schweren brandstiftung",
+    "status": "active",
+    "title": "Friesenheim, Oberweier - Festnahme wegen des Verdachts der schweren Brandstiftung / Nachtragsmeldung",
+    "link": "https://www.presseportal.de/blaulicht/pm/110975/6414740",
+    "first": "2026-12-21T16:36:24Z",
+    "last": "2026-12-21T16:36:24Z",
+    "places": [
+      {
+        "name": "Friesenheim",
+        "lat": 48.3734866,
+        "lon": 7.882329,
+        "approx": false
+      },
+      {
+        "name": "Oberweier",
+        "lat": 48.9137186,
+        "lon": 8.3816858,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Herdecke|brennender adventskranz: feuerwehr mit mehreren einsätzen am wochenende",
+    "status": "out",
+    "title": "Brennender Adventskranz: Feuerwehr mit mehreren Einsätzen am Wochenende",
+    "link": "https://www.presseportal.de/blaulicht/pm/69790/6414719",
+    "first": "2026-12-21T16:05:23Z",
+    "last": "2026-12-21T16:05:23Z",
+    "places": [
+      {
+        "name": "Herdecke",
+        "lat": 51.4001119,
+        "lon": 7.4330062,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Herdecke",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Aalen|ostalbkreis: widerstand - brand - unfallfluchten - sachbeschädigung - unfälle",
     "status": "active",
     "title": "Ostalbkreis: Widerstand - Brand - Unfallfluchten - Sachbeschädigung - Unfälle",
     "link": "https://www.presseportal.de/blaulicht/pm/110969/6413998",
     "first": "2026-12-21T08:40:43Z",
     "last": "2026-12-21T08:40:43Z",
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Ostalbkreis",
@@ -13,11 +89,7 @@
         "lon": 10.0337317,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Aalen|rems-murr-kreis: unfälle und unfallflucht, einbrüche, wohnungsbrand, sachbeschädigungen",
@@ -26,6 +98,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110969/6413966",
     "first": "2026-12-21T08:14:14Z",
     "last": "2026-12-21T08:14:14Z",
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Rems-Murr-Kreis",
@@ -33,11 +109,7 @@
         "lon": 9.5037124,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mönchengladbach|brand in einer dachgeschosswohnung-feuerwehr verhindert ausbreitung",
@@ -46,6 +118,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115879/6413937",
     "first": "2026-12-21T07:21:59Z",
     "last": "2026-12-21T07:21:59Z",
+    "veg": false,
+    "source": "Feuerwehr Mönchengladbach",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mönchengladbach",
@@ -53,11 +129,7 @@
         "lon": 6.4353792,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|mannheim/neuostheim: pkw in vollbrand geraten - pm 1",
@@ -4057,66 +4129,6 @@
         "name": "Eppelheim",
         "lat": 49.4018961,
         "lon": 8.6284171,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Detmold|kellerbrand in bentrup-loßbruch - fünf personen durch rettungsdienst untersucht",
-    "status": "active",
-    "title": "Kellerbrand in Bentrup-Loßbruch - Fünf Personen durch Rettungsdienst untersucht",
-    "link": "https://www.presseportal.de/blaulicht/pm/116239/6395245",
-    "first": "2026-11-21T16:45:47Z",
-    "last": "2026-11-21T16:45:47Z",
-    "veg": false,
-    "source": "Feuerwehr Detmold",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Detmold",
-        "lat": 51.936284,
-        "lon": 8.8791526,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Düsseldorf|vermuteter unglücksfall entpuppt sich als entstehungsbrand - feuerwehr rettet bewohner.",
-    "status": "out",
-    "title": "Vermuteter Unglücksfall entpuppt sich als Entstehungsbrand - Feuerwehr rettet Bewohner.",
-    "link": "https://www.presseportal.de/blaulicht/pm/115876/6395215",
-    "first": "2026-11-21T12:46:01Z",
-    "last": "2026-11-21T12:46:01Z",
-    "veg": false,
-    "source": "Feuerwehr Düsseldorf",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Düsseldorf",
-        "lat": 51.2254018,
-        "lon": 6.7763137,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Aalen|rems-murr-kreis: verkehrsunfälle, fahrzeugbrand, einbrüche",
-    "status": "contained",
-    "title": "Rems-Murr-Kreis: Verkehrsunfälle, Fahrzeugbrand, Einbrüche",
-    "link": "https://www.presseportal.de/blaulicht/pm/110969/6395213",
-    "first": "2026-11-21T12:39:43Z",
-    "last": "2026-11-21T12:39:43Z",
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Rems-Murr-Kreis",
-        "lat": 48.8966799,
-        "lon": 9.5037124,
         "approx": false
       }
     ]
