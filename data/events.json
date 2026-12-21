@@ -1,11 +1,41 @@
 [
   {
+    "base": "Polizeipräsidium Mannheim|mannheim/neuostheim: pkw in vollbrand geraten - pm 1",
+    "status": "active",
+    "title": "Mannheim/Neuostheim: Pkw in Vollbrand geraten - PM 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6413910",
+    "first": "2026-12-21T00:16:41Z",
+    "last": "2026-12-21T00:16:41Z",
+    "places": [
+      {
+        "name": "Mannheim",
+        "lat": 49.4892913,
+        "lon": 8.4673098,
+        "approx": false
+      },
+      {
+        "name": "Neuostheim",
+        "lat": 49.4782742,
+        "lon": 8.5124299,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Reutlingen|zimmerbrand - feuerwehr verhindert brandausbreitung",
     "status": "active",
     "title": "Zimmerbrand - Feuerwehr verhindert Brandausbreitung",
     "link": "https://www.presseportal.de/blaulicht/pm/183120/6413904",
     "first": "2026-12-20T22:56:25Z",
     "last": "2026-12-20T22:56:25Z",
+    "veg": false,
+    "source": "Feuerwehr Reutlingen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Reutlingen",
@@ -13,11 +43,7 @@
         "lon": 9.2114144,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Reutlingen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wuppertal|brand in mehrfamilienhaus - zwei personen durch nachbarn gerettet",
