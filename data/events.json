@@ -1,11 +1,31 @@
 [
   {
-    "base": "Polizeipräsidium Mannheim|sinsheim/rhein-neckar-kreis: brand in einem mehrfamilienhaus - pm nr. 1",
-    "status": "active",
-    "title": "Sinsheim/Rhein-Neckar-Kreis: Brand in einem Mehrfamilienhaus - PM Nr. 1",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6414746",
-    "first": "2026-12-21T16:50:27Z",
-    "last": "2026-12-21T16:50:27Z",
+    "base": "Freiwillige Feuerwehr Walldorf|unrat brannte in leerstehender lagerhalle / übergreifen verhindert",
+    "status": "out",
+    "title": "Unrat brannte in leerstehender Lagerhalle / Übergreifen verhindert",
+    "link": "https://www.presseportal.de/blaulicht/pm/134197/6414777",
+    "first": "2026-12-21T21:14:14Z",
+    "last": "2026-12-21T21:14:14Z",
+    "places": [
+      {
+        "name": "Walldorf",
+        "lat": 49.3032669,
+        "lon": 8.6432056,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Walldorf",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|sinsheim/rhein-neckar-kreis: gebäudebrand in sinsheim - pm nr.2",
+    "status": "out",
+    "title": "Sinsheim/Rhein-Neckar-Kreis: Gebäudebrand in Sinsheim - PM Nr.2",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6414772",
+    "first": "2026-12-21T20:09:26Z",
+    "last": "2026-12-21T20:09:26Z",
     "places": [
       {
         "name": "Sinsheim",
@@ -26,12 +46,42 @@
     "updates": 0
   },
   {
+    "base": "Polizeipräsidium Mannheim|sinsheim/rhein-neckar-kreis: brand in einem mehrfamilienhaus - pm nr. 1",
+    "status": "active",
+    "title": "Sinsheim/Rhein-Neckar-Kreis: Brand in einem Mehrfamilienhaus - PM Nr. 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6414746",
+    "first": "2026-12-21T16:50:27Z",
+    "last": "2026-12-21T16:50:27Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
+    "places": [
+      {
+        "name": "Sinsheim",
+        "lat": 49.2344637,
+        "lon": 8.8989482,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ]
+  },
+  {
     "base": "Polizeipräsidium Offenburg|friesenheim, oberweier - festnahme wegen des verdachts der schweren brandstiftung",
     "status": "active",
     "title": "Friesenheim, Oberweier - Festnahme wegen des Verdachts der schweren Brandstiftung / Nachtragsmeldung",
     "link": "https://www.presseportal.de/blaulicht/pm/110975/6414740",
     "first": "2026-12-21T16:36:24Z",
     "last": "2026-12-21T16:36:24Z",
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Friesenheim",
@@ -45,11 +95,7 @@
         "lon": 8.3816858,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Herdecke|brennender adventskranz: feuerwehr mit mehreren einsätzen am wochenende",
@@ -58,6 +104,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/69790/6414719",
     "first": "2026-12-21T16:05:23Z",
     "last": "2026-12-21T16:05:23Z",
+    "veg": false,
+    "source": "Feuerwehr Herdecke",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Herdecke",
@@ -65,11 +115,7 @@
         "lon": 7.4330062,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Herdecke",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Aalen|ostalbkreis: widerstand - brand - unfallfluchten - sachbeschädigung - unfälle",
