@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/173646/6415439",
     "first": "2026-12-22T18:19:34Z",
     "last": "2026-12-22T18:19:34Z",
+    "veg": false,
+    "source": "Feuerwehr Paderborn",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Paderborn",
@@ -13,11 +17,7 @@
         "lon": 8.752653,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Paderborn",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|albbruck: brand in kinderzimmer endet glimpflich",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6415404",
     "first": "2026-12-22T15:53:54Z",
     "last": "2026-12-22T15:53:54Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Albbruck",
@@ -33,11 +37,7 @@
         "lon": 8.1336893,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Walldorf|unrat brannte in leerstehender lagerhalle / übergreifen verhindert",
