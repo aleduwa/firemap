@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/50510/6415888",
     "first": "2026-12-23T13:48:39Z",
     "last": "2026-12-23T13:48:39Z",
+    "veg": false,
+    "source": "Polizei Duisburg",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Walsum",
@@ -13,11 +17,7 @@
         "lon": 6.7379952,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizei Duisburg",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Viersen|brüggen: zeugensuche nach dachstuhlbrand in leerstehendem hotel",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/65857/6415871",
     "first": "2026-12-23T13:31:16Z",
     "last": "2026-12-23T13:31:16Z",
+    "veg": false,
+    "source": "Kreispolizeibehörde Viersen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Brüggen",
@@ -33,11 +37,7 @@
         "lon": 6.1812296,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreispolizeibehörde Viersen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Ratingen|pkw-brand auf der bab 3",
@@ -3929,86 +3929,6 @@
         "name": "Remscheid",
         "lat": 51.1798706,
         "lon": 7.1943544,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Greven|feuerwehr zu einem brandereignis und zwei verkehrsunfällen gerufen.",
-    "status": "active",
-    "title": "Feuerwehr zu einem Brandereignis und zwei Verkehrsunfällen gerufen.",
-    "link": "https://www.presseportal.de/blaulicht/pm/178564/6396447",
-    "first": "2026-11-23T17:00:00Z",
-    "last": "2026-11-23T17:00:00Z",
-    "veg": false,
-    "source": "Feuerwehr Greven",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Greven",
-        "lat": 52.0929254,
-        "lon": 7.6120326,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|sechs brandherde in mehrfamilienhaus",
-    "status": "out",
-    "title": "Sechs Brandherde in Mehrfamilienhaus",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6396424",
-    "first": "2026-11-23T16:09:08Z",
-    "last": "2026-11-23T16:09:08Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|rheinfelden: brand in wohnung - zwei leichtverletzte",
-    "status": "active",
-    "title": "Rheinfelden: Brand in Wohnung - zwei Leichtverletzte",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6396394",
-    "first": "2026-11-23T15:41:27Z",
-    "last": "2026-11-23T15:41:27Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Rheinfelden",
-        "lat": 47.5605924,
-        "lon": 7.7861959,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|löffingen-reiselfingen: fahrzeughalle in brand, gesamtschaden rund 130.000 eur",
-    "status": "contained",
-    "title": "Löffingen-Reiselfingen: Fahrzeughalle in Brand, Gesamtschaden rund 130.000 EUR",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6396368",
-    "first": "2026-11-23T15:28:46Z",
-    "last": "2026-11-23T15:28:46Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Löffingen-Reiselfingen",
-        "lat": 47.8557214,
-        "lon": 8.3520741,
         "approx": false
       }
     ]
