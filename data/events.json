@@ -1,11 +1,55 @@
 [
   {
+    "base": "Polizei Duisburg|walsum: mülltonnen und e-scooter in brand gesetzt - zeugen gesucht",
+    "status": "active",
+    "title": "Walsum: Mülltonnen und E-Scooter in Brand gesetzt - Zeugen gesucht",
+    "link": "https://www.presseportal.de/blaulicht/pm/50510/6415888",
+    "first": "2026-12-23T13:48:39Z",
+    "last": "2026-12-23T13:48:39Z",
+    "places": [
+      {
+        "name": "Walsum",
+        "lat": 51.5306436,
+        "lon": 6.7379952,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizei Duisburg",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Kreispolizeibehörde Viersen|brüggen: zeugensuche nach dachstuhlbrand in leerstehendem hotel",
+    "status": "active",
+    "title": "Brüggen: Zeugensuche nach Dachstuhlbrand in leerstehendem Hotel",
+    "link": "https://www.presseportal.de/blaulicht/pm/65857/6415871",
+    "first": "2026-12-23T13:31:16Z",
+    "last": "2026-12-23T13:31:16Z",
+    "places": [
+      {
+        "name": "Brüggen",
+        "lat": 51.2430813,
+        "lon": 6.1812296,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreispolizeibehörde Viersen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Ratingen|pkw-brand auf der bab 3",
     "status": "active",
     "title": "PKW-Brand auf der BAB 3",
     "link": "https://www.presseportal.de/blaulicht/pm/70701/6415490",
     "first": "2026-12-23T07:43:58Z",
     "last": "2026-12-23T07:43:58Z",
+    "veg": false,
+    "source": "Feuerwehr Ratingen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Ratingen",
@@ -13,11 +57,7 @@
         "lon": 6.8493503,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Ratingen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bochum|dachstuhlbrand in bochum-weitmar",
@@ -26,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115868/6415482",
     "first": "2026-12-23T07:04:04Z",
     "last": "2026-12-23T07:04:04Z",
+    "veg": false,
+    "source": "Feuerwehr Bochum",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bochum",
@@ -33,11 +77,7 @@
         "lon": 7.2196635,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Bochum",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Paderborn|schwelbrand an wechselrichter einer pv-anlage - bewohner bleiben unverletzt",
@@ -3970,112 +4010,6 @@
         "lat": 47.8557214,
         "lon": 8.3520741,
         "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ludwigsburg|ditzingen-hirschlanden: holzverschlag in brand geraten - 40.000 euro sachschaden",
-    "status": "out",
-    "title": "Ditzingen-Hirschlanden: Holzverschlag in Brand geraten - 40.000 Euro Sachschaden",
-    "link": "https://www.presseportal.de/blaulicht/pm/110974/6396159",
-    "first": "2026-11-23T13:19:26Z",
-    "last": "2026-11-23T13:19:26Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ditzingen-Hirschlanden",
-        "lat": 48.8372219,
-        "lon": 9.038353,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|weinheim/rhein-neckar-kreis: auto in brand geraten",
-    "status": "active",
-    "title": "Weinheim/Rhein-Neckar-Kreis: Auto in Brand geraten",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6396137",
-    "first": "2026-11-23T13:11:26Z",
-    "last": "2026-11-23T13:11:26Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Weinheim",
-        "lat": 49.5462349,
-        "lon": 8.6717458,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|mannheim: rauchentwicklung im wohnhaus",
-    "status": "active",
-    "title": "Mannheim: Rauchentwicklung im Wohnhaus",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6395936",
-    "first": "2026-11-23T11:32:47Z",
-    "last": "2026-11-23T11:32:47Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Mannheim",
-        "lat": 49.4892913,
-        "lon": 8.4673098,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Aalen|rems-murr-kreis: unfälle, brand und feuerwehreinsatz, farbschmiererei",
-    "status": "active",
-    "title": "Rems-Murr-Kreis: Unfälle, Brand und Feuerwehreinsatz, Farbschmiererei",
-    "link": "https://www.presseportal.de/blaulicht/pm/110969/6395603",
-    "first": "2026-11-23T08:03:08Z",
-    "last": "2026-11-23T08:03:08Z",
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Rems-Murr-Kreis",
-        "lat": 48.8966799,
-        "lon": 9.5037124,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Essen|brand in pizzeria - feuerwehr räumt mehrfamilienhaus - zwei personen vom rettungsdienst untersucht",
-    "status": "out",
-    "title": "Brand in Pizzeria - Feuerwehr räumt Mehrfamilienhaus - zwei Personen vom Rettungsdienst untersucht",
-    "link": "https://www.presseportal.de/blaulicht/pm/56893/6395593",
-    "first": "2026-11-23T07:34:27Z",
-    "last": "2026-11-23T07:34:27Z",
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Essen",
-        "lat": 51.4582235,
-        "lon": 7.0158171,
-        "approx": true
       }
     ]
   }
