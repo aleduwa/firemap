@@ -1,5 +1,45 @@
 [
   {
+    "base": "Feuerwehr Ratingen|pkw-brand auf der bab 3",
+    "status": "active",
+    "title": "PKW-Brand auf der BAB 3",
+    "link": "https://www.presseportal.de/blaulicht/pm/70701/6415490",
+    "first": "2026-12-23T07:43:58Z",
+    "last": "2026-12-23T07:43:58Z",
+    "places": [
+      {
+        "name": "Ratingen",
+        "lat": 51.2973261,
+        "lon": 6.8493503,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Ratingen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Bochum|dachstuhlbrand in bochum-weitmar",
+    "status": "contained",
+    "title": "Dachstuhlbrand in Bochum-Weitmar",
+    "link": "https://www.presseportal.de/blaulicht/pm/115868/6415482",
+    "first": "2026-12-23T07:04:04Z",
+    "last": "2026-12-23T07:04:04Z",
+    "places": [
+      {
+        "name": "Bochum",
+        "lat": 51.4818111,
+        "lon": 7.2196635,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Bochum",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Paderborn|schwelbrand an wechselrichter einer pv-anlage - bewohner bleiben unverletzt",
     "status": "active",
     "title": "Schwelbrand an Wechselrichter einer Pv-Anlage - Bewohner bleiben unverletzt",
@@ -4036,26 +4076,6 @@
         "lat": 51.4582235,
         "lon": 7.0158171,
         "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Sprockhövel|brandgeruch in der steinklippe",
-    "status": "active",
-    "title": "Brandgeruch in der Steinklippe",
-    "link": "https://www.presseportal.de/blaulicht/pm/69788/6395583",
-    "first": "2026-11-23T06:43:16Z",
-    "last": "2026-11-23T06:43:16Z",
-    "veg": false,
-    "source": "Feuerwehr Sprockhövel",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Sprockhövel",
-        "lat": 51.3666572,
-        "lon": 7.2485905,
-        "approx": false
       }
     ]
   }
