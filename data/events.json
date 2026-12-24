@@ -1,11 +1,55 @@
 [
   {
+    "base": "Feuerwehr Essen|brand im bürotrakt einer werkstatt - aufwendige entrauchungsmaßnahmen an heiligabend",
+    "status": "out",
+    "title": "Brand im Bürotrakt einer Werkstatt - Aufwendige Entrauchungsmaßnahmen an Heiligabend",
+    "link": "https://www.presseportal.de/blaulicht/pm/56893/6416155",
+    "first": "2026-12-24T16:41:44Z",
+    "last": "2026-12-24T16:41:44Z",
+    "places": [
+      {
+        "name": "Essen",
+        "lat": 51.4582235,
+        "lon": 7.0158171,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Meerbusch|zimmerbrand am heiligabend in osterath: vier personen zur kontrolle im krankenhaus",
+    "status": "active",
+    "title": "Zimmerbrand am Heiligabend in Osterath: Vier Personen zur Kontrolle im Krankenhaus",
+    "link": "https://www.presseportal.de/blaulicht/pm/116674/6416144",
+    "first": "2026-12-24T15:38:07Z",
+    "last": "2026-12-24T15:38:07Z",
+    "places": [
+      {
+        "name": "Meerbusch",
+        "lat": 51.2652237,
+        "lon": 6.6760958,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Meerbusch",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Moers|dachstuhlbrand an heiligabend",
     "status": "active",
     "title": "Dachstuhlbrand an Heiligabend",
     "link": "https://www.presseportal.de/blaulicht/pm/156944/6416131",
     "first": "2026-12-24T14:06:19Z",
     "last": "2026-12-24T14:06:19Z",
+    "veg": false,
+    "source": "Feuerwehr Moers",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Moers",
@@ -13,11 +57,7 @@
         "lon": 6.62843,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Moers",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Stuttgart|brand in einer wohnung - vollbrand eines zimmers im erdgeschoss - keine personen im gebäude",
@@ -3889,26 +3929,6 @@
         "name": "Lennestadt",
         "lat": 51.1245718,
         "lon": 8.0568953,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr und Rettungsdienst Bonn|brand nach verpuffung in labor der universität bonn - drei leichtverletzte",
-    "status": "active",
-    "title": "Brand nach Verpuffung in Labor der Universität Bonn - drei Leichtverletzte",
-    "link": "https://www.presseportal.de/blaulicht/pm/115888/6397205",
-    "first": "2026-11-24T14:57:30Z",
-    "last": "2026-11-24T14:57:30Z",
-    "veg": false,
-    "source": "Feuerwehr und Rettungsdienst Bonn",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Bonn",
-        "lat": 50.7352621,
-        "lon": 7.1024635,
         "approx": false
       }
     ]
