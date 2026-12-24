@@ -1,11 +1,35 @@
 [
   {
+    "base": "Feuerwehr Stuttgart|brand in einer wohnung - vollbrand eines zimmers im erdgeschoss - keine personen im gebäude",
+    "status": "out",
+    "title": "Brand in einer Wohnung - Vollbrand eines Zimmers im Erdgeschoss - Keine Personen im Gebäude",
+    "link": "https://www.presseportal.de/blaulicht/pm/161590/6416041",
+    "first": "2026-12-24T06:24:39Z",
+    "last": "2026-12-24T06:24:39Z",
+    "places": [
+      {
+        "name": "Stuttgart",
+        "lat": 48.7784485,
+        "lon": 9.1800132,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Stuttgart",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Gelsenkirchen|brand im treppenhaus",
     "status": "contained",
     "title": "Brand im Treppenhaus",
     "link": "https://www.presseportal.de/blaulicht/pm/116260/6416022",
     "first": "2026-12-24T01:11:22Z",
     "last": "2026-12-24T01:11:22Z",
+    "veg": false,
+    "source": "Feuerwehr Gelsenkirchen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Gelsenkirchen",
@@ -13,11 +37,7 @@
         "lon": 7.0960124,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Gelsenkirchen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizei Duisburg|walsum: mülltonnen und e-scooter in brand gesetzt - zeugen gesucht",
