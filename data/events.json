@@ -1,5 +1,25 @@
 [
   {
+    "base": "Feuerwehr Gelsenkirchen|brand im treppenhaus",
+    "status": "contained",
+    "title": "Brand im Treppenhaus",
+    "link": "https://www.presseportal.de/blaulicht/pm/116260/6416022",
+    "first": "2026-12-24T01:11:22Z",
+    "last": "2026-12-24T01:11:22Z",
+    "places": [
+      {
+        "name": "Gelsenkirchen",
+        "lat": 51.5110321,
+        "lon": 7.0960124,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Gelsenkirchen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizei Duisburg|walsum: mülltonnen und e-scooter in brand gesetzt - zeugen gesucht",
     "status": "active",
     "title": "Walsum: Mülltonnen und E-Scooter in Brand gesetzt - Zeugen gesucht",
@@ -3909,26 +3929,6 @@
         "name": "Mannheim",
         "lat": 49.4892913,
         "lon": 8.4673098,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Remscheid|wohnungsbrand in wohn- und geschäftsgebäude bewohner verhindern größere brandausbreitung",
-    "status": "active",
-    "title": "Wohnungsbrand in Wohn- und Geschäftsgebäude Bewohner verhindern größere Brandausbreitung",
-    "link": "https://www.presseportal.de/blaulicht/pm/115882/6396489",
-    "first": "2026-11-24T00:48:11Z",
-    "last": "2026-11-24T00:48:11Z",
-    "veg": false,
-    "source": "Feuerwehr Remscheid",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Remscheid",
-        "lat": 51.1798706,
-        "lon": 7.1943544,
         "approx": false
       }
     ]
