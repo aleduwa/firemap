@@ -1,11 +1,75 @@
 [
   {
+    "base": "Feuerwehr Neuss|pkw-brand auf der a46 | keine verletzten",
+    "status": "out",
+    "title": "Pkw-Brand auf der A46 | Keine Verletzten",
+    "link": "https://www.presseportal.de/blaulicht/pm/122045/6416292",
+    "first": "2026-12-25T14:33:17Z",
+    "last": "2026-12-25T14:33:17Z",
+    "places": [
+      {
+        "name": "Neuss",
+        "lat": 51.1981778,
+        "lon": 6.6916476,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Neuss",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Paderborn|zimmerbrand mit menschenleben in gefahr in paderborn",
+    "status": "active",
+    "title": "Zimmerbrand mit Menschenleben in Gefahr in Paderborn",
+    "link": "https://www.presseportal.de/blaulicht/pm/173646/6416277",
+    "first": "2026-12-25T11:54:24Z",
+    "last": "2026-12-25T11:54:24Z",
+    "places": [
+      {
+        "name": "Paderborn",
+        "lat": 51.7177044,
+        "lon": 8.752653,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Paderborn",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Bornheim|brand am nebengebäude eines wohnhauses am 1.weihnachtstag",
+    "status": "out",
+    "title": "Brand am Nebengebäude eines Wohnhauses am 1.Weihnachtstag",
+    "link": "https://www.presseportal.de/blaulicht/pm/183214/6416268",
+    "first": "2026-12-25T11:14:46Z",
+    "last": "2026-12-25T11:14:46Z",
+    "places": [
+      {
+        "name": "Bornheim",
+        "lat": 50.7627913,
+        "lon": 6.9890508,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Bornheim",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Freiburg|landkreis lörrach - rheinfelden: zeugenaufruf nach pkw-brand",
     "status": "active",
     "title": "Landkreis Lörrach - Rheinfelden: Zeugenaufruf nach Pkw-Brand",
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6416180",
     "first": "2026-12-25T01:42:43Z",
     "last": "2026-12-25T01:42:43Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Rheinfelden",
@@ -13,11 +77,7 @@
         "lon": 7.7861959,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|freiburg-lehen: die polizei sucht nach gartenhüttenbrand zeugen !",
@@ -3857,98 +3917,6 @@
         "name": "Dortmund",
         "lat": 51.5142273,
         "lon": 7.4652789,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|wittnau: carportbrand verursacht hohen sachschaden",
-    "status": "active",
-    "title": "Wittnau: Carportbrand verursacht hohen Sachschaden",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6397928",
-    "first": "2026-11-25T14:29:31Z",
-    "last": "2026-11-25T14:29:31Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Wittnau",
-        "lat": 47.9462735,
-        "lon": 7.814375,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|klettgau/ riedern a.s.: fahrzeugbrand",
-    "status": "active",
-    "title": "Klettgau/ Riedern a.S.: Fahrzeugbrand",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6397621",
-    "first": "2026-11-25T10:33:34Z",
-    "last": "2026-11-25T10:33:34Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Klettgau",
-        "lat": 47.635682,
-        "lon": 8.4089759,
-        "approx": false
-      },
-      {
-        "name": "Riedern a.S",
-        "lat": 47.6251309,
-        "lon": 8.4456732,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(ul) dornstadt - brand in wohnhaus / am dienstag rettete ein zeuge eine bewohnerin in temmenhausen aus dem haus.",
-    "status": "out",
-    "title": "(UL) Dornstadt - Brand in Wohnhaus / Am Dienstag rettete ein Zeuge eine Bewohnerin in Temmenhausen aus dem Haus.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6397416",
-    "first": "2026-11-25T08:34:14Z",
-    "last": "2026-11-25T08:34:14Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Dornstadt",
-        "lat": 48.4656356,
-        "lon": 9.9431286,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|eberbach/rhein-neckar-kreis: warnung vor unfachmännischen überprüfungen von feuerlöschern - zeugenaufruf",
-    "status": "active",
-    "title": "Eberbach/Rhein-Neckar-Kreis: Warnung vor unfachmännischen Überprüfungen von Feuerlöschern - Zeugenaufruf",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6397399",
-    "first": "2026-11-25T08:20:51Z",
-    "last": "2026-11-25T08:20:51Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Eberbach",
-        "lat": 49.4635303,
-        "lon": 8.9855203,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
         "approx": false
       }
     ]
