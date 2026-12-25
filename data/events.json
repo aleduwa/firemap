@@ -1,16 +1,16 @@
 [
   {
-    "base": "Polizeipräsidium Freiburg|freiburg-lehen: die polizei sucht nach gartenhüttenbrand zeugen !",
+    "base": "Polizeipräsidium Freiburg|landkreis lörrach - rheinfelden: zeugenaufruf nach pkw-brand",
     "status": "active",
-    "title": "Freiburg-Lehen: Die Polizei sucht nach Gartenhüttenbrand Zeugen !",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6416175",
-    "first": "2026-12-24T23:10:16Z",
-    "last": "2026-12-24T23:10:16Z",
+    "title": "Landkreis Lörrach - Rheinfelden: Zeugenaufruf nach Pkw-Brand",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6416180",
+    "first": "2026-12-25T01:42:43Z",
+    "last": "2026-12-25T01:42:43Z",
     "places": [
       {
-        "name": "Freiburg-Lehen",
-        "lat": 48.0167113,
-        "lon": 7.7934125,
+        "name": "Rheinfelden",
+        "lat": 47.5605924,
+        "lon": 7.7861959,
         "approx": false
       }
     ],
@@ -20,12 +20,36 @@
     "updates": 0
   },
   {
+    "base": "Polizeipräsidium Freiburg|freiburg-lehen: die polizei sucht nach gartenhüttenbrand zeugen !",
+    "status": "active",
+    "title": "Freiburg-Lehen: Die Polizei sucht nach Gartenhüttenbrand Zeugen !",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6416175",
+    "first": "2026-12-24T23:10:16Z",
+    "last": "2026-12-24T23:10:16Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
+    "places": [
+      {
+        "name": "Freiburg-Lehen",
+        "lat": 48.0167113,
+        "lon": 7.7934125,
+        "approx": false
+      }
+    ]
+  },
+  {
     "base": "Feuerwehr Stuttgart|wohnungsbrand an heiligabend in einem mehrgeschossigen wohngebäude - drei personen im gefahrenbereich - treppenhaus verraucht - flammen schlagen aus balkonfenster",
     "status": "active",
     "title": "Wohnungsbrand an Heiligabend in einem mehrgeschossigen Wohngebäude - Drei Personen im Gefahrenbereich - Treppenhaus verraucht - Flammen schlagen aus Balkonfenster",
     "link": "https://www.presseportal.de/blaulicht/pm/161590/6416172",
     "first": "2026-12-24T22:04:31Z",
     "last": "2026-12-24T22:04:31Z",
+    "veg": false,
+    "source": "Feuerwehr Stuttgart",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Stuttgart",
@@ -33,11 +57,7 @@
         "lon": 9.1800132,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Stuttgart",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Essen|brand im bürotrakt einer werkstatt - aufwendige entrauchungsmaßnahmen an heiligabend",
