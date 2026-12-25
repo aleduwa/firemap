@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/122045/6416292",
     "first": "2026-12-25T14:33:17Z",
     "last": "2026-12-25T14:33:17Z",
+    "veg": false,
+    "source": "Feuerwehr Neuss",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Neuss",
@@ -13,11 +17,7 @@
         "lon": 6.6916476,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Neuss",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Paderborn|zimmerbrand mit menschenleben in gefahr in paderborn",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/173646/6416277",
     "first": "2026-12-25T11:54:24Z",
     "last": "2026-12-25T11:54:24Z",
+    "veg": false,
+    "source": "Feuerwehr Paderborn",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Paderborn",
@@ -33,11 +37,7 @@
         "lon": 8.752653,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Paderborn",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Bornheim|brand am nebengebäude eines wohnhauses am 1.weihnachtstag",
@@ -46,6 +46,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/183214/6416268",
     "first": "2026-12-25T11:14:46Z",
     "last": "2026-12-25T11:14:46Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Bornheim",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bornheim",
@@ -53,11 +57,7 @@
         "lon": 6.9890508,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Bornheim",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|landkreis lörrach - rheinfelden: zeugenaufruf nach pkw-brand",
@@ -3851,72 +3851,6 @@
         "name": "Allensbach",
         "lat": 47.7168668,
         "lon": 9.0687005,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Kreispolizeibehörde Viersen|viersen-dülken: mülltonnenbrand - hinweise bitte an die polizei",
-    "status": "active",
-    "title": "Viersen-Dülken: Mülltonnenbrand - Hinweise bitte an die Polizei",
-    "link": "https://www.presseportal.de/blaulicht/pm/65857/6397977",
-    "first": "2026-11-25T15:21:54Z",
-    "last": "2026-11-25T15:21:54Z",
-    "veg": false,
-    "source": "Kreispolizeibehörde Viersen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Viersen-Dülken",
-        "lat": 51.2545389,
-        "lon": 6.3617567,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|eppelheim/rhein-neckar-kreis: starke rauchentwicklung im hochhaus, pm nr. 3",
-    "status": "active",
-    "title": "Eppelheim/Rhein-Neckar-Kreis: Starke Rauchentwicklung im Hochhaus, PM Nr. 3",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6397966",
-    "first": "2026-11-25T15:05:53Z",
-    "last": "2026-11-25T15:05:53Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Eppelheim",
-        "lat": 49.4018961,
-        "lon": 8.6284171,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Dortmund|brand in einem parkhaus an der leopoldstraße",
-    "status": "contained",
-    "title": "Brand in einem Parkhaus an der Leopoldstraße",
-    "link": "https://www.presseportal.de/blaulicht/pm/115869/6397964",
-    "first": "2026-11-25T15:04:14Z",
-    "last": "2026-11-25T15:04:14Z",
-    "veg": false,
-    "source": "Feuerwehr Dortmund",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Dortmund",
-        "lat": 51.5142273,
-        "lon": 7.4652789,
         "approx": false
       }
     ]
