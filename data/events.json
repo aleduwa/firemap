@@ -1,5 +1,25 @@
 [
   {
+    "base": "Feuerwehr Bochum|zwei brandeinsätze am ersten weihnachtsfeiertag: feuerwehr bochum rettet fünf menschen aus verrauchten gebäuden",
+    "status": "out",
+    "title": "Zwei Brandeinsätze am ersten Weihnachtsfeiertag: Feuerwehr Bochum rettet fünf Menschen aus verrauchten Gebäuden",
+    "link": "https://www.presseportal.de/blaulicht/pm/115868/6416312",
+    "first": "2026-12-25T21:04:30Z",
+    "last": "2026-12-25T21:04:30Z",
+    "places": [
+      {
+        "name": "Bochum",
+        "lat": 51.4818111,
+        "lon": 7.2196635,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Bochum",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Neuss|pkw-brand auf der a46 | keine verletzten",
     "status": "out",
     "title": "Pkw-Brand auf der A46 | Keine Verletzten",
@@ -3791,46 +3811,6 @@
         "name": "Essen",
         "lat": 51.4582235,
         "lon": 7.0158171,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Radolfzell|schuppenbrand greift auf wohnhaus über",
-    "status": "out",
-    "title": "Schuppenbrand greift auf Wohnhaus über",
-    "link": "https://www.presseportal.de/blaulicht/pm/169982/6398071",
-    "first": "2026-11-25T23:08:12Z",
-    "last": "2026-11-25T23:08:12Z",
-    "veg": false,
-    "source": "Feuerwehr Radolfzell",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Radolfzell",
-        "lat": 47.7372802,
-        "lon": 8.9702755,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr der Stadt Arnsberg|brand in mehrfamilienhaus sorgt für feuerwehreinsatz in arnsberg",
-    "status": "contained",
-    "title": "Brand in Mehrfamilienhaus sorgt für Feuerwehreinsatz in Arnsberg",
-    "link": "https://www.presseportal.de/blaulicht/pm/116297/6398068",
-    "first": "2026-11-25T22:46:57Z",
-    "last": "2026-11-25T22:46:57Z",
-    "veg": false,
-    "source": "Feuerwehr der Stadt Arnsberg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Arnsberg",
-        "lat": 51.423047,
-        "lon": 8.0448507,
         "approx": false
       }
     ]
