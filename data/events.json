@@ -1,5 +1,105 @@
 [
   {
+    "base": "Polizeipräsidium Pforzheim|(enzkreis) engelsbrand - zigarettenautomat aufgeflext - zeugen gesucht",
+    "status": "active",
+    "title": "(Enzkreis) Engelsbrand - Zigarettenautomat aufgeflext - Zeugen gesucht",
+    "link": "https://www.presseportal.de/blaulicht/pm/137462/6416416",
+    "first": "2026-12-26T12:47:21Z",
+    "last": "2026-12-26T12:47:21Z",
+    "places": [
+      {
+        "name": "Engelsbrand",
+        "lat": 48.8310442,
+        "lon": 8.6444312,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Pforzheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Ulm|(ul) untermarchtal - gebäudebrand macht einfamilienhaus unbewohnbar - bahnverkehr zeitweise unterbrochen",
+    "status": "active",
+    "title": "(UL) Untermarchtal - Gebäudebrand macht Einfamilienhaus unbewohnbar - Bahnverkehr zeitweise unterbrochen",
+    "link": "https://www.presseportal.de/blaulicht/pm/110979/6416406",
+    "first": "2026-12-26T12:14:47Z",
+    "last": "2026-12-26T12:14:47Z",
+    "places": [
+      {
+        "name": "Untermarchtal",
+        "lat": 48.2411597,
+        "lon": 9.6112511,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Ulm",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Dortmund|zimmerbrand in mehrfamilienhaus",
+    "status": "contained",
+    "title": "Zimmerbrand in Mehrfamilienhaus",
+    "link": "https://www.presseportal.de/blaulicht/pm/115869/6416393",
+    "first": "2026-12-26T11:23:45Z",
+    "last": "2026-12-26T11:23:45Z",
+    "places": [
+      {
+        "name": "Dortmund",
+        "lat": 51.5142273,
+        "lon": 7.4652789,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Dortmund",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Offenburg|lahr - wohngebäudebrand - bewohnerin nahezu unverletzt gerettet.",
+    "status": "active",
+    "title": "Lahr - Wohngebäudebrand - Bewohnerin nahezu unverletzt gerettet.",
+    "link": "https://www.presseportal.de/blaulicht/pm/110975/6416391",
+    "first": "2026-12-26T11:19:51Z",
+    "last": "2026-12-26T11:19:51Z",
+    "places": [
+      {
+        "name": "Lahr",
+        "lat": 48.338896,
+        "lon": 7.8710825,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Offenburg|sasbach - brand eines unimog-fahrzeuges!",
+    "status": "active",
+    "title": "Sasbach - Brand eines Unimog-Fahrzeuges!",
+    "link": "https://www.presseportal.de/blaulicht/pm/110975/6416357",
+    "first": "2026-12-26T08:23:36Z",
+    "last": "2026-12-26T08:23:36Z",
+    "places": [
+      {
+        "name": "Sasbach",
+        "lat": 48.6477354,
+        "lon": 8.0911585,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Bochum|zwei brandeinsätze am ersten weihnachtsfeiertag: feuerwehr bochum rettet fünf menschen aus verrauchten gebäuden",
     "status": "out",
     "title": "Zwei Brandeinsätze am ersten Weihnachtsfeiertag: Feuerwehr Bochum rettet fünf Menschen aus verrauchten Gebäuden",
@@ -3771,46 +3871,6 @@
         "name": "Waldshut",
         "lat": 47.6246179,
         "lon": 8.2120605,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Heilbronn|neckar-odenwald-kreis: richtigstellung zu brand in walldürn",
-    "status": "active",
-    "title": "Neckar-Odenwald-Kreis: Richtigstellung zu Brand in Walldürn",
-    "link": "https://www.presseportal.de/blaulicht/pm/110971/6398574",
-    "first": "2026-11-26T12:42:01Z",
-    "last": "2026-11-26T12:42:01Z",
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Neckar-Odenwald-Kreis",
-        "lat": 49.4678557,
-        "lon": 9.2709386,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Essen|umgestürzte kerze verursacht wohnungsbrand - keine verletzten",
-    "status": "out",
-    "title": "Umgestürzte Kerze verursacht Wohnungsbrand - keine Verletzten",
-    "link": "https://www.presseportal.de/blaulicht/pm/56893/6398316",
-    "first": "2026-11-26T10:02:32Z",
-    "last": "2026-11-26T10:02:32Z",
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Essen",
-        "lat": 51.4582235,
-        "lon": 7.0158171,
         "approx": false
       }
     ]
