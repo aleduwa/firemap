@@ -1,11 +1,41 @@
 [
   {
+    "base": "Kreisfeuerwehrverband Calw e.V.|brand in lagerhalle / feuerwehr verhindert übergreifen auf wohnhaus/ öltank erschwert löscharbeiten",
+    "status": "active",
+    "title": "Brand in Lagerhalle / Feuerwehr verhindert Übergreifen auf Wohnhaus/ Öltank erschwert Löscharbeiten",
+    "link": "https://www.presseportal.de/blaulicht/pm/116896/6416446",
+    "first": "2026-12-26T22:27:04Z",
+    "last": "2026-12-26T22:27:04Z",
+    "places": [
+      {
+        "name": "Calw e.V",
+        "lat": 48.7041219,
+        "lon": 8.7557644,
+        "approx": false
+      },
+      {
+        "name": "zwischen Büro- und Wohnhaus",
+        "lat": 49.01638,
+        "lon": 8.90411,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Polizeipräsidium Pforzheim|(cw) calw - brand einer lagerhalle",
     "status": "out",
     "title": "(CW) Calw - Brand einer Lagerhalle",
     "link": "https://www.presseportal.de/blaulicht/pm/137462/6416437",
     "first": "2026-12-26T19:00:00Z",
     "last": "2026-12-26T19:00:00Z",
+    "veg": false,
+    "source": "Polizeipräsidium Pforzheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Calw",
@@ -13,11 +43,7 @@
         "lon": 8.7397624,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Pforzheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Pforzheim|(enzkreis) engelsbrand - zigarettenautomat aufgeflext - zeugen gesucht",
@@ -3745,86 +3771,6 @@
         "name": "Remscheid",
         "lat": 51.1798706,
         "lon": 7.1943544,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Gladbeck|wohnungsbrand in der goethestraße - eine person verletzt feuerwehr gladbeck im einsatz: bewohnerin mit rauchgasvergiftung ins krankenhaus gebracht",
-    "status": "out",
-    "title": "Wohnungsbrand in der Goethestraße - eine Person verletzt Feuerwehr Gladbeck im Einsatz: Bewohnerin mit Rauchgasvergiftung ins Krankenhaus gebracht",
-    "link": "https://www.presseportal.de/blaulicht/pm/117806/6398832",
-    "first": "2026-11-26T22:20:42Z",
-    "last": "2026-11-26T22:20:42Z",
-    "veg": false,
-    "source": "Feuerwehr Gladbeck",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Gladbeck",
-        "lat": 51.5718665,
-        "lon": 6.9877343,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Mülheim an der Ruhr|küchenbrand in mülheim-styrum",
-    "status": "active",
-    "title": "Küchenbrand in Mülheim-Styrum",
-    "link": "https://www.presseportal.de/blaulicht/pm/115880/6398823",
-    "first": "2026-11-26T20:02:45Z",
-    "last": "2026-11-26T20:02:45Z",
-    "veg": false,
-    "source": "Feuerwehr Mülheim an der Ruhr",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Mülheim an der Ruhr",
-        "lat": 51.4272925,
-        "lon": 6.8829192,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Iserlohn|pkw-brand in der letmather innenstadt",
-    "status": "contained",
-    "title": "PKW-Brand in der Letmather Innenstadt",
-    "link": "https://www.presseportal.de/blaulicht/pm/116234/6398821",
-    "first": "2026-11-26T19:27:58Z",
-    "last": "2026-11-26T19:27:58Z",
-    "veg": false,
-    "source": "Feuerwehr Iserlohn",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Iserlohn",
-        "lat": 51.3746778,
-        "lon": 7.6999713,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Iserlohn|kaminbrand auf der grürmannsheide",
-    "status": "active",
-    "title": "Kaminbrand auf der Grürmannsheide",
-    "link": "https://www.presseportal.de/blaulicht/pm/116234/6398817",
-    "first": "2026-11-26T19:10:12Z",
-    "last": "2026-11-26T19:10:12Z",
-    "veg": false,
-    "source": "Feuerwehr Iserlohn",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Iserlohn",
-        "lat": 51.3746778,
-        "lon": 7.6999713,
         "approx": false
       }
     ]
