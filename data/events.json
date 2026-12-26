@@ -1,16 +1,16 @@
 [
   {
-    "base": "Polizeipräsidium Pforzheim|(enzkreis) engelsbrand - zigarettenautomat aufgeflext - zeugen gesucht",
-    "status": "active",
-    "title": "(Enzkreis) Engelsbrand - Zigarettenautomat aufgeflext - Zeugen gesucht",
-    "link": "https://www.presseportal.de/blaulicht/pm/137462/6416416",
-    "first": "2026-12-26T12:47:21Z",
-    "last": "2026-12-26T12:47:21Z",
+    "base": "Polizeipräsidium Pforzheim|(cw) calw - brand einer lagerhalle",
+    "status": "out",
+    "title": "(CW) Calw - Brand einer Lagerhalle",
+    "link": "https://www.presseportal.de/blaulicht/pm/137462/6416437",
+    "first": "2026-12-26T19:00:00Z",
+    "last": "2026-12-26T19:00:00Z",
     "places": [
       {
-        "name": "Engelsbrand",
-        "lat": 48.8310442,
-        "lon": 8.6444312,
+        "name": "Calw",
+        "lat": 48.7142691,
+        "lon": 8.7397624,
         "approx": false
       }
     ],
@@ -20,12 +20,36 @@
     "updates": 0
   },
   {
+    "base": "Polizeipräsidium Pforzheim|(enzkreis) engelsbrand - zigarettenautomat aufgeflext - zeugen gesucht",
+    "status": "active",
+    "title": "(Enzkreis) Engelsbrand - Zigarettenautomat aufgeflext - Zeugen gesucht",
+    "link": "https://www.presseportal.de/blaulicht/pm/137462/6416416",
+    "first": "2026-12-26T12:47:21Z",
+    "last": "2026-12-26T12:47:21Z",
+    "veg": false,
+    "source": "Polizeipräsidium Pforzheim",
+    "updates": 0,
+    "region": "BW",
+    "places": [
+      {
+        "name": "Engelsbrand",
+        "lat": 48.8310442,
+        "lon": 8.6444312,
+        "approx": false
+      }
+    ]
+  },
+  {
     "base": "Polizeipräsidium Ulm|(ul) untermarchtal - gebäudebrand macht einfamilienhaus unbewohnbar - bahnverkehr zeitweise unterbrochen",
     "status": "active",
     "title": "(UL) Untermarchtal - Gebäudebrand macht Einfamilienhaus unbewohnbar - Bahnverkehr zeitweise unterbrochen",
     "link": "https://www.presseportal.de/blaulicht/pm/110979/6416406",
     "first": "2026-12-26T12:14:47Z",
     "last": "2026-12-26T12:14:47Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ulm",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Untermarchtal",
@@ -33,11 +57,7 @@
         "lon": 9.6112511,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Dortmund|zimmerbrand in mehrfamilienhaus",
@@ -46,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115869/6416393",
     "first": "2026-12-26T11:23:45Z",
     "last": "2026-12-26T11:23:45Z",
+    "veg": false,
+    "source": "Feuerwehr Dortmund",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Dortmund",
@@ -53,11 +77,7 @@
         "lon": 7.4652789,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Dortmund",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Offenburg|lahr - wohngebäudebrand - bewohnerin nahezu unverletzt gerettet.",
@@ -66,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110975/6416391",
     "first": "2026-12-26T11:19:51Z",
     "last": "2026-12-26T11:19:51Z",
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Lahr",
@@ -73,11 +97,7 @@
         "lon": 7.8710825,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Offenburg|sasbach - brand eines unimog-fahrzeuges!",
@@ -86,6 +106,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110975/6416357",
     "first": "2026-12-26T08:23:36Z",
     "last": "2026-12-26T08:23:36Z",
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Sasbach",
@@ -93,11 +117,7 @@
         "lon": 8.0911585,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bochum|zwei brandeinsätze am ersten weihnachtsfeiertag: feuerwehr bochum rettet fünf menschen aus verrauchten gebäuden",
@@ -3805,72 +3825,6 @@
         "name": "Iserlohn",
         "lat": 51.3746778,
         "lon": 7.6999713,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Konstanz|(markelfingen, lkr. konstanz)brand in der gnadenseestraße - feuer greift von schuppen auf garage und wohnhaus über (25.11.2026)",
-    "status": "active",
-    "title": "(Markelfingen, Lkr. Konstanz)Brand in der Gnadenseestraße - Feuer greift von Schuppen auf Garage und Wohnhaus über (25.11.2026)",
-    "link": "https://www.presseportal.de/blaulicht/pm/110973/6398775",
-    "first": "2026-11-26T15:45:00Z",
-    "last": "2026-11-26T15:45:00Z",
-    "veg": false,
-    "source": "Polizeipräsidium Konstanz",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Markelfingen",
-        "lat": 47.7392613,
-        "lon": 9.0029389,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|freiburg-weingarten: mutmaßliche brandstiftung an pkw - zeugen gesucht",
-    "status": "out",
-    "title": "Freiburg-Weingarten: Mutmaßliche Brandstiftung an Pkw - Zeugen gesucht",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6398773",
-    "first": "2026-11-26T15:41:53Z",
-    "last": "2026-11-26T15:41:53Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Freiburg-Weingarten",
-        "lat": 48.0027942,
-        "lon": 7.8082054,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|waldshut-tiengen/ waldshut: brand in gaststätte",
-    "status": "contained",
-    "title": "Waldshut-Tiengen/ Waldshut: Brand in Gaststätte",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6398756",
-    "first": "2026-11-26T15:25:09Z",
-    "last": "2026-11-26T15:25:09Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Waldshut-Tiengen",
-        "lat": 47.6281754,
-        "lon": 8.2408579,
-        "approx": false
-      },
-      {
-        "name": "Waldshut",
-        "lat": 47.6246179,
-        "lon": 8.2120605,
         "approx": false
       }
     ]
