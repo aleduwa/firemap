@@ -1,5 +1,25 @@
 [
   {
+    "base": "Polizei Lippe|augustdorf - küchenbrand",
+    "status": "active",
+    "title": "Augustdorf - Küchenbrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/12727/6416483",
+    "first": "2026-12-27T07:17:37Z",
+    "last": "2026-12-27T07:17:37Z",
+    "places": [
+      {
+        "name": "Augustdorf",
+        "lat": 51.9092199,
+        "lon": 8.7382015,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizei Lippe",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Kreisfeuerwehrverband Calw e.V.|brand in lagerhalle / feuerwehr verhindert übergreifen auf wohnhaus/ öltank erschwert löscharbeiten",
     "status": "active",
     "title": "Brand in Lagerhalle / Feuerwehr verhindert Übergreifen auf Wohnhaus/ Öltank erschwert Löscharbeiten",
