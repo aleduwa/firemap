@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116896/6416446",
     "first": "2026-12-26T22:27:04Z",
     "last": "2026-12-26T22:27:04Z",
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Calw e.V",
@@ -19,11 +23,7 @@
         "lon": 8.90411,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Kreisfeuerwehrverband Calw e.V.",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Pforzheim|(cw) calw - brand einer lagerhalle",
@@ -3751,26 +3751,6 @@
         "name": "Main-Tauber-Kreis",
         "lat": 49.5713631,
         "lon": 9.6999301,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Remscheid|kellerbrand in stadtteil kremenholl",
-    "status": "active",
-    "title": "Kellerbrand in Stadtteil Kremenholl",
-    "link": "https://www.presseportal.de/blaulicht/pm/115882/6398838",
-    "first": "2026-11-27T00:31:03Z",
-    "last": "2026-11-27T00:31:03Z",
-    "veg": false,
-    "source": "Feuerwehr Remscheid",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Remscheid",
-        "lat": 51.1798706,
-        "lon": 7.1943544,
         "approx": false
       }
     ]
