@@ -1,11 +1,95 @@
 [
   {
+    "base": "Feuerwehr Reutlingen|balkonbrand - brandausbreitung auf wohnung verhindert",
+    "status": "out",
+    "title": "Balkonbrand - Brandausbreitung auf Wohnung verhindert",
+    "link": "https://www.presseportal.de/blaulicht/pm/183120/6416705",
+    "first": "2026-12-27T15:30:34Z",
+    "last": "2026-12-27T15:30:34Z",
+    "places": [
+      {
+        "name": "Reutlingen",
+        "lat": 48.4919508,
+        "lon": 9.2114144,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Reutlingen",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Kreisfeuerwehrverband Calw e.V.|fahrzeuge im vollbrand / sportstudio evakuiert",
+    "status": "out",
+    "title": "Fahrzeuge im Vollbrand / Sportstudio evakuiert",
+    "link": "https://www.presseportal.de/blaulicht/pm/116896/6416660",
+    "first": "2026-12-27T13:28:16Z",
+    "last": "2026-12-27T13:28:16Z",
+    "places": [
+      {
+        "name": "Calw e.V",
+        "lat": 48.7041219,
+        "lon": 8.7557644,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Datteln|brandereignis in mehrfamilienhaus mit einer vermissten person",
+    "status": "active",
+    "title": "Brandereignis in Mehrfamilienhaus mit einer vermissten Person",
+    "link": "https://www.presseportal.de/blaulicht/pm/130639/6416653",
+    "first": "2026-12-27T12:30:37Z",
+    "last": "2026-12-27T12:30:37Z",
+    "places": [
+      {
+        "name": "Datteln",
+        "lat": 51.651468,
+        "lon": 7.3385906,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Datteln",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Bornheim|brand eines adventsgesteckes am 2. weihnachtstag",
+    "status": "active",
+    "title": "Brand eines Adventsgesteckes am 2. Weihnachtstag",
+    "link": "https://www.presseportal.de/blaulicht/pm/183214/6416648",
+    "first": "2026-12-27T12:23:06Z",
+    "last": "2026-12-27T12:23:06Z",
+    "places": [
+      {
+        "name": "Bornheim",
+        "lat": 50.7627913,
+        "lon": 6.9890508,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Bornheim",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Polizei Lippe|augustdorf - küchenbrand",
     "status": "active",
     "title": "Augustdorf - Küchenbrand",
     "link": "https://www.presseportal.de/blaulicht/pm/12727/6416483",
     "first": "2026-12-27T07:17:37Z",
     "last": "2026-12-27T07:17:37Z",
+    "veg": false,
+    "source": "Polizei Lippe",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Augustdorf",
@@ -13,11 +97,7 @@
         "lon": 8.7382015,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizei Lippe",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreisfeuerwehrverband Calw e.V.|brand in lagerhalle / feuerwehr verhindert übergreifen auf wohnhaus/ öltank erschwert löscharbeiten",
@@ -3612,166 +3692,6 @@
         "lat": 49.29876,
         "lon": 8.67096,
         "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(ul) ulm - unbekannter wirft brandsatz / von mittwoch auf donnerstag hatte es ein unbekannter auf ein vereinsheim im ulmer donautal abgesehen.",
-    "status": "out",
-    "title": "(UL) Ulm - Unbekannter wirft Brandsatz / Von Mittwoch auf Donnerstag hatte es ein Unbekannter auf ein Vereinsheim im Ulmer Donautal abgesehen.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6399520",
-    "first": "2026-11-27T15:25:00Z",
-    "last": "2026-11-27T15:25:00Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ulm",
-        "lat": 48.3984968,
-        "lon": 9.9912458,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Freiburg|zell im wiesental: brand in kellerabteil eines mehrfamilienhauses",
-    "status": "out",
-    "title": "Zell im Wiesental: Brand in Kellerabteil eines Mehrfamilienhauses",
-    "link": "https://www.presseportal.de/blaulicht/pm/110970/6399500",
-    "first": "2026-11-27T15:01:53Z",
-    "last": "2026-11-27T15:01:53Z",
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Zell im Wiesental",
-        "lat": 47.7080155,
-        "lon": 7.8522798,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|heidelberg: verlassene gartenhütte abgebrannt - zeugenaufruf",
-    "status": "out",
-    "title": "Heidelberg: Verlassene Gartenhütte abgebrannt - Zeugenaufruf",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6399485",
-    "first": "2026-11-27T14:43:03Z",
-    "last": "2026-11-27T14:43:03Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Heidelberg",
-        "lat": 49.4093582,
-        "lon": 8.694724,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Offenburg|offenburg - brand in mehrfamilienhaus, katze gerettet",
-    "status": "contained",
-    "title": "Offenburg - Brand in Mehrfamilienhaus, Katze gerettet",
-    "link": "https://www.presseportal.de/blaulicht/pm/110975/6399480",
-    "first": "2026-11-27T14:36:43Z",
-    "last": "2026-11-27T14:36:43Z",
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Offenburg",
-        "lat": 48.4695984,
-        "lon": 7.9429235,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ludwigsburg|herrenberg: brand in einer garage in der anton-bruckner-straße",
-    "status": "active",
-    "title": "Herrenberg: Brand in einer Garage in der Anton-Bruckner-Straße",
-    "link": "https://www.presseportal.de/blaulicht/pm/110974/6399474",
-    "first": "2026-11-27T14:29:45Z",
-    "last": "2026-11-27T14:29:45Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Herrenberg",
-        "lat": 48.5963819,
-        "lon": 8.8702368,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ludwigsburg|herrenberg: schulgebäude nach brand in einer toilette vorübergehend geräumt",
-    "status": "active",
-    "title": "Herrenberg: Schulgebäude nach Brand in einer Toilette vorübergehend geräumt",
-    "link": "https://www.presseportal.de/blaulicht/pm/110974/6399420",
-    "first": "2026-11-27T13:44:15Z",
-    "last": "2026-11-27T13:44:15Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Herrenberg",
-        "lat": 48.5963819,
-        "lon": 8.8702368,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Heilbronn|neckar-odenwald-kreis: feuerwehreinsatz wegen rauchentwicklung",
-    "status": "active",
-    "title": "Neckar-Odenwald-Kreis: Feuerwehreinsatz wegen Rauchentwicklung",
-    "link": "https://www.presseportal.de/blaulicht/pm/110971/6399186",
-    "first": "2026-11-27T11:14:13Z",
-    "last": "2026-11-27T11:14:13Z",
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Neckar-Odenwald-Kreis",
-        "lat": 49.4678557,
-        "lon": 9.2709386,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Heilbronn|main-tauber-kreis: container in brand, e bike aufgefunden, unter drogen gefahren, erpressung im internet",
-    "status": "out",
-    "title": "Main-Tauber-Kreis: Container in Brand, E Bike aufgefunden, unter Drogen gefahren, Erpressung im Internet",
-    "link": "https://www.presseportal.de/blaulicht/pm/110971/6398928",
-    "first": "2026-11-27T08:53:55Z",
-    "last": "2026-11-27T08:53:55Z",
-    "veg": false,
-    "source": "Polizeipräsidium Heilbronn",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Main-Tauber-Kreis",
-        "lat": 49.5713631,
-        "lon": 9.6999301,
-        "approx": false
       }
     ]
   },
