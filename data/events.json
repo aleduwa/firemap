@@ -1,11 +1,35 @@
 [
   {
+    "base": "Feuerwehr Mönchengladbach|brennender adventskranz in einer wohnung",
+    "status": "out",
+    "title": "Brennender Adventskranz in einer Wohnung",
+    "link": "https://www.presseportal.de/blaulicht/pm/115879/6416725",
+    "first": "2026-12-27T20:16:42Z",
+    "last": "2026-12-27T20:16:42Z",
+    "places": [
+      {
+        "name": "Mönchengladbach",
+        "lat": 51.1947131,
+        "lon": 6.4353792,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Mönchengladbach",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Reutlingen|balkonbrand - brandausbreitung auf wohnung verhindert",
     "status": "out",
     "title": "Balkonbrand - Brandausbreitung auf Wohnung verhindert",
     "link": "https://www.presseportal.de/blaulicht/pm/183120/6416705",
     "first": "2026-12-27T15:30:34Z",
     "last": "2026-12-27T15:30:34Z",
+    "veg": false,
+    "source": "Feuerwehr Reutlingen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Reutlingen",
@@ -13,11 +37,7 @@
         "lon": 9.2114144,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Reutlingen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreisfeuerwehrverband Calw e.V.|fahrzeuge im vollbrand / sportstudio evakuiert",
@@ -26,6 +46,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116896/6416660",
     "first": "2026-12-27T13:28:16Z",
     "last": "2026-12-27T13:28:16Z",
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Calw e.V",
@@ -33,11 +57,7 @@
         "lon": 8.7557644,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreisfeuerwehrverband Calw e.V.",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Datteln|brandereignis in mehrfamilienhaus mit einer vermissten person",
@@ -46,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/130639/6416653",
     "first": "2026-12-27T12:30:37Z",
     "last": "2026-12-27T12:30:37Z",
+    "veg": false,
+    "source": "Feuerwehr Datteln",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Datteln",
@@ -53,11 +77,7 @@
         "lon": 7.3385906,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Datteln",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Bornheim|brand eines adventsgesteckes am 2. weihnachtstag",
@@ -66,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/183214/6416648",
     "first": "2026-12-27T12:23:06Z",
     "last": "2026-12-27T12:23:06Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Bornheim",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bornheim",
@@ -73,11 +97,7 @@
         "lon": 6.9890508,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Bornheim",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizei Lippe|augustdorf - küchenbrand",
@@ -3575,122 +3595,6 @@
         "name": "Kempen",
         "lat": 51.3642126,
         "lon": 6.4195011,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Dortmund|ausgedehnter dachstuhlbrand in fachwerkhaus am asselner hellweg",
-    "status": "active",
-    "title": "Ausgedehnter Dachstuhlbrand in Fachwerkhaus am Asselner Hellweg",
-    "link": "https://www.presseportal.de/blaulicht/pm/115869/6399575",
-    "first": "2026-11-27T18:52:38Z",
-    "last": "2026-11-27T18:52:38Z",
-    "veg": false,
-    "source": "Feuerwehr Dortmund",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Dortmund",
-        "lat": 51.5142273,
-        "lon": 7.4652789,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|walldorf/bab 5/rhein-neckar-kreis: brennendes fahrzeug auf dem standstreifen - pm nr. 2",
-    "status": "out",
-    "title": "Walldorf/BAB 5/Rhein-Neckar-Kreis: Brennendes Fahrzeug auf dem Standstreifen - PM Nr. 2",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6399558",
-    "first": "2026-11-27T16:52:37Z",
-    "last": "2026-11-27T16:52:37Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Walldorf",
-        "lat": 49.3032669,
-        "lon": 8.6432056,
-        "approx": false
-      },
-      {
-        "name": "BAB 5",
-        "lat": 48.0640897,
-        "lon": 10.1396324,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
-        "approx": false
-      },
-      {
-        "name": "A 5 zwischen Waldorf und Wiesloch",
-        "lat": 48.72863,
-        "lon": 8.67931,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Offenburg|sechs einsätze in wenigen stunden - katze aus brandwohnung gerettet",
-    "status": "contained",
-    "title": "Sechs Einsätze in wenigen Stunden - Katze aus Brandwohnung gerettet",
-    "link": "https://www.presseportal.de/blaulicht/pm/128693/6399548",
-    "first": "2026-11-27T16:29:09Z",
-    "last": "2026-11-27T16:29:09Z",
-    "veg": false,
-    "source": "Feuerwehr Offenburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Offenburg",
-        "lat": 48.4695984,
-        "lon": 7.9429235,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|walldorf/bab 5/rhein-neckar-kreis: brennendes fahrzeug auf dem standstreifen - pm nr. 1",
-    "status": "active",
-    "title": "Walldorf/BAB 5/Rhein-Neckar-Kreis: Brennendes Fahrzeug auf dem Standstreifen - PM Nr. 1",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6399530",
-    "first": "2026-11-27T15:48:52Z",
-    "last": "2026-11-27T15:48:52Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Walldorf",
-        "lat": 49.3032669,
-        "lon": 8.6432056,
-        "approx": false
-      },
-      {
-        "name": "BAB 5",
-        "lat": 48.0640897,
-        "lon": 10.1396324,
-        "approx": false
-      },
-      {
-        "name": "Rhein-Neckar-Kreis",
-        "lat": 49.3684797,
-        "lon": 8.7352403,
-        "approx": false
-      },
-      {
-        "name": "A 5 zwischen Walldorf und Wiesloch",
-        "lat": 49.29876,
-        "lon": 8.67096,
         "approx": true
       }
     ]
