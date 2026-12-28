@@ -1,11 +1,55 @@
 [
   {
+    "base": "Polizeipräsidium Freiburg|schopfheim: brand in küche durch nachbarn gelöscht",
+    "status": "out",
+    "title": "Schopfheim: Brand in Küche durch Nachbarn gelöscht",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6417347",
+    "first": "2026-12-28T14:29:02Z",
+    "last": "2026-12-28T14:29:02Z",
+    "places": [
+      {
+        "name": "Schopfheim",
+        "lat": 47.6500525,
+        "lon": 7.8216997,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Freiburg|rheinfelden: brand in wohnung endet glimpflich",
+    "status": "active",
+    "title": "Rheinfelden: Brand in Wohnung endet glimpflich",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6417346",
+    "first": "2026-12-28T14:28:08Z",
+    "last": "2026-12-28T14:28:08Z",
+    "places": [
+      {
+        "name": "Rheinfelden",
+        "lat": 47.5605924,
+        "lon": 7.7861959,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Paderborn|wohnungsbrand mit menschenleben in gefahr in paderborn",
     "status": "out",
     "title": "Wohnungsbrand mit Menschenleben in Gefahr in Paderborn",
     "link": "https://www.presseportal.de/blaulicht/pm/173646/6416742",
     "first": "2026-12-28T05:50:47Z",
     "last": "2026-12-28T05:50:47Z",
+    "veg": false,
+    "source": "Feuerwehr Paderborn",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Paderborn",
@@ -13,11 +57,7 @@
         "lon": 8.752653,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Paderborn",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mönchengladbach|brennender adventskranz in einer wohnung",
@@ -3536,86 +3576,6 @@
         "lat": 49.4093582,
         "lon": 8.694724,
         "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Iserlohn|glück im unglück - ersthelfer löscht brennenden pkw (2 verkehrsunfälle an einem abend)",
-    "status": "active",
-    "title": "Glück im Unglück - Ersthelfer löscht brennenden PKW (2 Verkehrsunfälle an einem Abend)",
-    "link": "https://www.presseportal.de/blaulicht/pm/116234/6399696",
-    "first": "2026-11-28T11:46:39Z",
-    "last": "2026-11-28T11:46:39Z",
-    "veg": false,
-    "source": "Feuerwehr Iserlohn",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Iserlohn",
-        "lat": 51.3746778,
-        "lon": 7.6999713,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|mannheim-friedrichsfeld: kellerbrand in mehrparteienhaus",
-    "status": "contained",
-    "title": "Mannheim-Friedrichsfeld: Kellerbrand in Mehrparteienhaus",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6399638",
-    "first": "2026-11-28T08:21:30Z",
-    "last": "2026-11-28T08:21:30Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Mannheim-Friedrichsfeld",
-        "lat": 49.4405969,
-        "lon": 8.5760427,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Dortmund|wohnungsbrand mit todesfolge",
-    "status": "contained",
-    "title": "Wohnungsbrand mit Todesfolge",
-    "link": "https://www.presseportal.de/blaulicht/pm/115869/6399635",
-    "first": "2026-11-28T08:17:15Z",
-    "last": "2026-11-28T08:17:15Z",
-    "veg": false,
-    "source": "Feuerwehr Dortmund",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Dortmund",
-        "lat": 51.5142273,
-        "lon": 7.4652789,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Freiwillige Feuerwehr Stadt Kempen|brand eines gartenhauses - feuerwehr verhindert weitere brandausbreitung",
-    "status": "out",
-    "title": "Brand eines Gartenhauses - Feuerwehr verhindert weitere Brandausbreitung",
-    "link": "https://www.presseportal.de/blaulicht/pm/175781/6399634",
-    "first": "2026-11-28T08:13:46Z",
-    "last": "2026-11-28T08:13:46Z",
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Stadt Kempen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Kempen",
-        "lat": 51.3642126,
-        "lon": 6.4195011,
-        "approx": true
       }
     ]
   },
