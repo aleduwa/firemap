@@ -1,5 +1,45 @@
 [
   {
+    "base": "Feuerwehr Oberhausen|kleinbrand in imbiss in oberhausen-alsfeld",
+    "status": "contained",
+    "title": "Kleinbrand in Imbiss in Oberhausen-Alsfeld",
+    "link": "https://www.presseportal.de/blaulicht/pm/115881/6417985",
+    "first": "2026-12-29T15:34:37Z",
+    "last": "2026-12-29T15:34:37Z",
+    "places": [
+      {
+        "name": "Oberhausen",
+        "lat": 51.4696137,
+        "lon": 6.8514435,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Oberhausen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Freiburg|rheinfelden: brennende müllbehälter - zeugensuche",
+    "status": "out",
+    "title": "Rheinfelden: Brennende Müllbehälter - Zeugensuche",
+    "link": "https://www.presseportal.de/blaulicht/pm/110970/6417984",
+    "first": "2026-12-29T15:33:44Z",
+    "last": "2026-12-29T15:33:44Z",
+    "places": [
+      {
+        "name": "Rheinfelden",
+        "lat": 47.5605924,
+        "lon": 7.7861959,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Reutlingen|brand in entsorgungsbetrieb - schnelles eingreifen verhindert ausbreitung",
     "status": "out",
     "title": "Brand in Entsorgungsbetrieb - schnelles Eingreifen verhindert Ausbreitung",
@@ -3475,66 +3515,6 @@
         "name": "Werne",
         "lat": 51.66268,
         "lon": 7.6355052,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Ulm|(gp) salach - wohnungsbrand in mehrfamilienhaus / am sonntagvormittag wurden zwei bewohnerinnen eines mehrfamilienhauses in salach durch rauchgase verletzt.",
-    "status": "out",
-    "title": "(GP) Salach - Wohnungsbrand in Mehrfamilienhaus / Am Sonntagvormittag wurden zwei Bewohnerinnen eines Mehrfamilienhauses in Salach durch Rauchgase verletzt.",
-    "link": "https://www.presseportal.de/blaulicht/pm/110979/6400004",
-    "first": "2026-11-29T13:46:17Z",
-    "last": "2026-11-29T13:46:17Z",
-    "veg": false,
-    "source": "Polizeipräsidium Ulm",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Salach",
-        "lat": 48.6904085,
-        "lon": 9.7395144,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Offenburg|hügelsheim - mehrfamilienhaus nach küchenbrand unbewohnbar",
-    "status": "contained",
-    "title": "Hügelsheim - Mehrfamilienhaus nach Küchenbrand unbewohnbar",
-    "link": "https://www.presseportal.de/blaulicht/pm/110975/6399975",
-    "first": "2026-11-29T12:01:54Z",
-    "last": "2026-11-29T12:01:54Z",
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Hügelsheim",
-        "lat": 48.7972825,
-        "lon": 8.1118983,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Aalen|rems-murr-kreis: einbrüche und brand",
-    "status": "out",
-    "title": "Rems-Murr-Kreis: Einbrüche und Brand",
-    "link": "https://www.presseportal.de/blaulicht/pm/110969/6399869",
-    "first": "2026-11-29T08:30:12Z",
-    "last": "2026-11-29T08:30:12Z",
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Rems-Murr-Kreis",
-        "lat": 48.8966799,
-        "lon": 9.5037124,
         "approx": false
       }
     ]
