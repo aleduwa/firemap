@@ -1,11 +1,147 @@
 [
   {
+    "base": "Feuerwehr Gladbeck|feuer in leerstehender problemimmobilie",
+    "status": "active",
+    "title": "Feuer in leerstehender Problemimmobilie",
+    "link": "https://www.presseportal.de/blaulicht/pm/117806/6418034",
+    "first": "2026-12-29T21:15:55Z",
+    "last": "2026-12-29T21:15:55Z",
+    "places": [
+      {
+        "name": "Gladbeck",
+        "lat": 51.5718665,
+        "lon": 6.9877343,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Gladbeck",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Gangelt|brand eines pkw und eingangsbereich eines wohnhauses",
+    "status": "active",
+    "title": "Brand eines Pkw und Eingangsbereich eines Wohnhauses",
+    "link": "https://www.presseportal.de/blaulicht/pm/130424/6418033",
+    "first": "2026-12-29T21:02:51Z",
+    "last": "2026-12-29T21:02:51Z",
+    "places": [
+      {
+        "name": "Gangelt",
+        "lat": 50.9928407,
+        "lon": 5.997057,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Gangelt",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Essen|wohnungsbrand in essen-freisenbruch - sieben menschen verletzt, darunter ein feuerwehrmann",
+    "status": "active",
+    "title": "Wohnungsbrand in Essen-Freisenbruch - sieben Menschen verletzt, darunter ein Feuerwehrmann",
+    "link": "https://www.presseportal.de/blaulicht/pm/56893/6418032",
+    "first": "2026-12-29T20:57:29Z",
+    "last": "2026-12-29T20:57:29Z",
+    "places": [
+      {
+        "name": "Essen",
+        "lat": 51.4582235,
+        "lon": 7.0158171,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|st. leon-rot/rhein-neckar-kreis/bab5: fahrzeugbrand, pressemitteilung nr. 2",
+    "status": "active",
+    "title": "St. Leon-Rot/Rhein-Neckar-Kreis/BAB5: Fahrzeugbrand, Pressemitteilung Nr. 2",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6418031",
+    "first": "2026-12-29T20:31:43Z",
+    "last": "2026-12-29T20:31:43Z",
+    "places": [
+      {
+        "name": "St. Leon-Rot",
+        "lat": 49.2671326,
+        "lon": 8.6142616,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Wuppertal|brand auf balkon in wuppertal-vohwinkel",
+    "status": "active",
+    "title": "Brand auf Balkon in Wuppertal-Vohwinkel",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6418027",
+    "first": "2026-12-29T18:21:25Z",
+    "last": "2026-12-29T18:21:25Z",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|st. leon rot/rhein-neckar-kreis/bab5: fahrzeugbrand, pressemitteilung nr.1",
+    "status": "active",
+    "title": "St. Leon Rot/Rhein-Neckar-Kreis/BAB5: Fahrzeugbrand, Pressemitteilung Nr.1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6418017",
+    "first": "2026-12-29T17:01:45Z",
+    "last": "2026-12-29T17:01:45Z",
+    "places": [
+      {
+        "name": "St. Leon Rot",
+        "lat": 49.2671326,
+        "lon": 8.6142616,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Oberhausen|kleinbrand in imbiss in oberhausen-alsfeld",
     "status": "contained",
     "title": "Kleinbrand in Imbiss in Oberhausen-Alsfeld",
     "link": "https://www.presseportal.de/blaulicht/pm/115881/6417985",
     "first": "2026-12-29T15:34:37Z",
     "last": "2026-12-29T15:34:37Z",
+    "veg": false,
+    "source": "Feuerwehr Oberhausen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Oberhausen",
@@ -13,11 +149,7 @@
         "lon": 6.8514435,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Oberhausen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|rheinfelden: brennende müllbehälter - zeugensuche",
@@ -26,6 +158,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110970/6417984",
     "first": "2026-12-29T15:33:44Z",
     "last": "2026-12-29T15:33:44Z",
+    "veg": false,
+    "source": "Polizeipräsidium Freiburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Rheinfelden",
@@ -33,11 +169,7 @@
         "lon": 7.7861959,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Freiburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Reutlingen|brand in entsorgungsbetrieb - schnelles eingreifen verhindert ausbreitung",
@@ -3476,46 +3608,6 @@
         "lat": 51.4818111,
         "lon": 7.2196635,
         "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wuppertal|rauchentwicklung aus wohnung",
-    "status": "active",
-    "title": "Rauchentwicklung aus Wohnung",
-    "link": "https://www.presseportal.de/blaulicht/pm/115885/6400030",
-    "first": "2026-11-29T16:36:37Z",
-    "last": "2026-11-29T16:36:37Z",
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wuppertal",
-        "lat": 51.264018,
-        "lon": 7.1780374,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Freiwillige Feuerwehr Werne|feuerwehr werne löscht brand in fitnessstudio am südring",
-    "status": "out",
-    "title": "Feuerwehr Werne löscht Brand in Fitnessstudio am Südring",
-    "link": "https://www.presseportal.de/blaulicht/pm/116730/6400021",
-    "first": "2026-11-29T15:55:39Z",
-    "last": "2026-11-29T15:55:39Z",
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Werne",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Werne",
-        "lat": 51.66268,
-        "lon": 7.6355052,
-        "approx": false
       }
     ]
   },
