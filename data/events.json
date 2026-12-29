@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/183120/6417470",
     "first": "2026-12-28T20:38:35Z",
     "last": "2026-12-28T20:38:35Z",
+    "veg": false,
+    "source": "Feuerwehr Reutlingen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Reutlingen",
@@ -13,11 +17,7 @@
         "lon": 9.2114144,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Reutlingen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wetter (Ruhr)|brennende sägespäne lösen brandmeldeanlage am sonntag aus - person hinter verschlossener tür am montag",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/69783/6417435",
     "first": "2026-12-28T15:57:15Z",
     "last": "2026-12-28T15:57:15Z",
+    "veg": false,
+    "source": "Feuerwehr Wetter (Ruhr)",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wetter (Ruhr)",
@@ -33,11 +37,7 @@
         "lon": 7.3951553,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wetter (Ruhr)",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Weinheim|sicher ins neue jahr 2027 - hinweise zum verantwortungsvollen umgang mit feuerwerkskörpern",
@@ -46,6 +46,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/179375/6417434",
     "first": "2026-12-28T15:55:17Z",
     "last": "2026-12-28T15:55:17Z",
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -53,11 +57,7 @@
         "lon": 8.6717458,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Freiburg|schopfheim: brand in küche durch nachbarn gelöscht",
