@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/146407/6418565",
     "first": "2026-12-30T17:39:44Z",
     "last": "2026-12-30T17:39:44Z",
+    "veg": false,
+    "source": "Feuerwehr Bocholt",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bocholt",
@@ -13,11 +17,7 @@
         "lon": 6.6148669,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Bocholt",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mülheim an der Ruhr|erstmeldung - brand in einer lagerhalle in heißen",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115880/6418553",
     "first": "2026-12-30T16:40:01Z",
     "last": "2026-12-30T16:40:01Z",
+    "veg": false,
+    "source": "Feuerwehr Mülheim an der Ruhr",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mülheim an der Ruhr",
@@ -33,11 +37,7 @@
         "lon": 6.8829192,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mülheim an der Ruhr",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Ludwigsburg|weil im schönbuch: kriminalpolizei beschlagnahmt rund zwölf tonnen feuerwerkskörper",
@@ -46,6 +46,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110974/6418547",
     "first": "2026-12-30T16:17:49Z",
     "last": "2026-12-30T16:17:49Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weil im Schönbuch",
@@ -53,11 +57,7 @@
         "lon": 9.061283,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Viersen|nettetal-lobberich: brennende altkleidercontainer auf dem gelände eines geschäfts",
@@ -66,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/65857/6418541",
     "first": "2026-12-30T16:07:50Z",
     "last": "2026-12-30T16:07:50Z",
+    "veg": false,
+    "source": "Kreispolizeibehörde Viersen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Nettetal-Lobberich",
@@ -73,11 +77,7 @@
         "lon": 6.2707822,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreispolizeibehörde Viersen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Viersen|kempen: gartenlaube bei brand schwer beschädigt",
@@ -86,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/65857/6418540",
     "first": "2026-12-30T16:07:03Z",
     "last": "2026-12-30T16:07:03Z",
+    "veg": false,
+    "source": "Kreispolizeibehörde Viersen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Kempen",
@@ -93,11 +97,7 @@
         "lon": 6.4195011,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreispolizeibehörde Viersen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Viersen|brüggen: brand in der lokomotive vor dem ehemaligen hotel",
@@ -106,6 +106,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/65857/6418539",
     "first": "2026-12-30T16:06:15Z",
     "last": "2026-12-30T16:06:15Z",
+    "veg": false,
+    "source": "Kreispolizeibehörde Viersen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Brüggen",
@@ -113,11 +117,7 @@
         "lon": 6.1812296,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreispolizeibehörde Viersen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Paderborn|brand einer kirchen-krippe",
@@ -126,6 +126,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/173646/6418463",
     "first": "2026-12-30T13:55:11Z",
     "last": "2026-12-30T13:55:11Z",
+    "veg": false,
+    "source": "Feuerwehr Paderborn",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Paderborn",
@@ -133,11 +137,7 @@
         "lon": 8.752653,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Paderborn",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizei Duisburg|wanheimerort: altcontainer brennt - zeugen gesucht",
@@ -3475,106 +3475,6 @@
         "name": "Stuttgart",
         "lat": 48.7784485,
         "lon": 9.1800132,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Düren|brand auf hochhausdach erfordert einsatz der feuerwehr",
-    "status": "active",
-    "title": "Brand auf Hochhausdach erfordert Einsatz der Feuerwehr",
-    "link": "https://www.presseportal.de/blaulicht/pm/134173/6400984",
-    "first": "2026-11-30T22:07:48Z",
-    "last": "2026-11-30T22:07:48Z",
-    "veg": false,
-    "source": "Feuerwehr Düren",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Düren",
-        "lat": 50.8031684,
-        "lon": 6.4820806,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Essen|erneuter brand auf ehemaligem molkereigelände - löschangriff über zwei drehleitern",
-    "status": "contained",
-    "title": "Erneuter Brand auf ehemaligem Molkereigelände - Löschangriff über zwei Drehleitern",
-    "link": "https://www.presseportal.de/blaulicht/pm/56893/6400978",
-    "first": "2026-11-30T20:42:02Z",
-    "last": "2026-11-30T20:42:02Z",
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Essen",
-        "lat": 51.4582235,
-        "lon": 7.0158171,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Dinslaken|feuer in mehrgeschossiges wohnhaus.",
-    "status": "active",
-    "title": "Feuer in mehrgeschossiges Wohnhaus.",
-    "link": "https://www.presseportal.de/blaulicht/pm/116534/6400965",
-    "first": "2026-11-30T18:40:26Z",
-    "last": "2026-11-30T18:40:26Z",
-    "veg": false,
-    "source": "Feuerwehr Dinslaken",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Dinslaken",
-        "lat": 51.5623618,
-        "lon": 6.7345106,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Witten|folgemeldung - brand auf garagenhof",
-    "status": "active",
-    "title": "Folgemeldung - Brand auf Garagenhof",
-    "link": "https://www.presseportal.de/blaulicht/pm/120429/6400962",
-    "first": "2026-11-30T18:22:04Z",
-    "last": "2026-11-30T18:22:04Z",
-    "veg": false,
-    "source": "Feuerwehr Witten",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Witten",
-        "lat": 51.4370171,
-        "lon": 7.335124,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Witten|brand auf garagenhof",
-    "status": "out",
-    "title": "Brand auf Garagenhof",
-    "link": "https://www.presseportal.de/blaulicht/pm/120429/6400952",
-    "first": "2026-11-30T17:35:46Z",
-    "last": "2026-11-30T17:35:46Z",
-    "veg": false,
-    "source": "Feuerwehr Witten",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Witten",
-        "lat": 51.4370171,
-        "lon": 7.335124,
         "approx": false
       }
     ]
