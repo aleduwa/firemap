@@ -1,11 +1,35 @@
 [
   {
+    "base": "Freiwillige Feuerwehr Stadt Kempen|gartenhütte in vollbrand",
+    "status": "active",
+    "title": "Gartenhütte in Vollbrand",
+    "link": "https://www.presseportal.de/blaulicht/pm/175781/6418044",
+    "first": "2026-12-29T23:47:29Z",
+    "last": "2026-12-29T23:47:29Z",
+    "places": [
+      {
+        "name": "Kempen",
+        "lat": 51.3642126,
+        "lon": 6.4195011,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Stadt Kempen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Gladbeck|feuer in leerstehender problemimmobilie",
     "status": "active",
     "title": "Feuer in leerstehender Problemimmobilie",
     "link": "https://www.presseportal.de/blaulicht/pm/117806/6418034",
     "first": "2026-12-29T21:15:55Z",
     "last": "2026-12-29T21:15:55Z",
+    "veg": false,
+    "source": "Feuerwehr Gladbeck",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Gladbeck",
@@ -13,11 +37,7 @@
         "lon": 6.9877343,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Gladbeck",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Gangelt|brand eines pkw und eingangsbereich eines wohnhauses",
@@ -26,6 +46,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/130424/6418033",
     "first": "2026-12-29T21:02:51Z",
     "last": "2026-12-29T21:02:51Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Gangelt",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Gangelt",
@@ -33,11 +57,7 @@
         "lon": 5.997057,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Gangelt",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Essen|wohnungsbrand in essen-freisenbruch - sieben menschen verletzt, darunter ein feuerwehrmann",
@@ -46,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/56893/6418032",
     "first": "2026-12-29T20:57:29Z",
     "last": "2026-12-29T20:57:29Z",
+    "veg": false,
+    "source": "Feuerwehr Essen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Essen",
@@ -53,11 +77,7 @@
         "lon": 7.0158171,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Essen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|st. leon-rot/rhein-neckar-kreis/bab5: fahrzeugbrand, pressemitteilung nr. 2",
@@ -66,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6418031",
     "first": "2026-12-29T20:31:43Z",
     "last": "2026-12-29T20:31:43Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "St. Leon-Rot",
@@ -79,11 +103,7 @@
         "lon": 8.7352403,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wuppertal|brand auf balkon in wuppertal-vohwinkel",
@@ -92,6 +112,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115885/6418027",
     "first": "2026-12-29T18:21:25Z",
     "last": "2026-12-29T18:21:25Z",
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wuppertal",
@@ -99,11 +123,7 @@
         "lon": 7.1780374,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|st. leon rot/rhein-neckar-kreis/bab5: fahrzeugbrand, pressemitteilung nr.1",
@@ -112,6 +132,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6418017",
     "first": "2026-12-29T17:01:45Z",
     "last": "2026-12-29T17:01:45Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "St. Leon Rot",
@@ -125,11 +149,7 @@
         "lon": 8.7352403,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Oberhausen|kleinbrand in imbiss in oberhausen-alsfeld",
@@ -3588,26 +3608,6 @@
         "lat": 48.8777738,
         "lon": 10.0337317,
         "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Bochum|wohnungsbrand in bochum-werne: eine person durch die feuerwehr gerettet",
-    "status": "active",
-    "title": "Wohnungsbrand in Bochum-Werne: Eine Person durch die Feuerwehr gerettet",
-    "link": "https://www.presseportal.de/blaulicht/pm/115868/6400063",
-    "first": "2026-11-29T23:37:43Z",
-    "last": "2026-11-29T23:37:43Z",
-    "veg": false,
-    "source": "Feuerwehr Bochum",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Bochum",
-        "lat": 51.4818111,
-        "lon": 7.2196635,
-        "approx": true
       }
     ]
   },
