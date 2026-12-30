@@ -1,11 +1,35 @@
 [
   {
+    "base": "Polizei Duisburg|wanheimerort: altcontainer brennt - zeugen gesucht",
+    "status": "active",
+    "title": "Wanheimerort: Altcontainer brennt - Zeugen gesucht",
+    "link": "https://www.presseportal.de/blaulicht/pm/50510/6418166",
+    "first": "2026-12-30T09:25:01Z",
+    "last": "2026-12-30T09:25:01Z",
+    "places": [
+      {
+        "name": "Wanheimerort",
+        "lat": 51.4022807,
+        "lon": 6.7595258,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizei Duisburg",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Freiwillige Feuerwehr Stadt Kempen|gartenhütte in vollbrand",
     "status": "active",
     "title": "Gartenhütte in Vollbrand",
     "link": "https://www.presseportal.de/blaulicht/pm/175781/6418044",
     "first": "2026-12-29T23:47:29Z",
     "last": "2026-12-29T23:47:29Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Stadt Kempen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Kempen",
@@ -13,11 +37,7 @@
         "lon": 6.4195011,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Stadt Kempen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Gladbeck|feuer in leerstehender problemimmobilie",
@@ -3567,46 +3587,6 @@
         "name": "Rhein-Neckar-Kreis",
         "lat": 49.3684797,
         "lon": 8.7352403,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Offenburg|offenburg - ermittlungen nach brandstiftung, zeugen gesucht",
-    "status": "active",
-    "title": "Offenburg - Ermittlungen nach Brandstiftung, Zeugen gesucht",
-    "link": "https://www.presseportal.de/blaulicht/pm/110975/6400186",
-    "first": "2026-11-30T09:18:07Z",
-    "last": "2026-11-30T09:18:07Z",
-    "veg": false,
-    "source": "Polizeipräsidium Offenburg",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Offenburg",
-        "lat": 48.4695984,
-        "lon": 7.9429235,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Aalen|ostalbkreis: brandstiftung - diebstahl - einbruch - körperverletzung - flucht vor kontrolle - sonstiges",
-    "status": "out",
-    "title": "Ostalbkreis: Brandstiftung - Diebstahl - Einbruch - Körperverletzung - Flucht vor Kontrolle - Sonstiges",
-    "link": "https://www.presseportal.de/blaulicht/pm/110969/6400159",
-    "first": "2026-11-30T07:53:32Z",
-    "last": "2026-11-30T07:53:32Z",
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Ostalbkreis",
-        "lat": 48.8777738,
-        "lon": 10.0337317,
         "approx": false
       }
     ]
