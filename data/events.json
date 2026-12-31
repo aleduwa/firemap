@@ -1,11 +1,115 @@
 [
   {
+    "base": "Freiwillige Feuerwehr Bornheim|wohnungsbrand in bornheim-brenig - person und katze aus gebäude gerettet",
+    "status": "out",
+    "title": "Wohnungsbrand in Bornheim-Brenig - Person und Katze aus Gebäude gerettet",
+    "link": "https://www.presseportal.de/blaulicht/pm/183214/6418708",
+    "first": "2026-12-31T15:55:49Z",
+    "last": "2026-12-31T15:55:49Z",
+    "places": [
+      {
+        "name": "Bornheim",
+        "lat": 50.7627913,
+        "lon": 6.9890508,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Bornheim",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Lennestadt|gartenhüttenbrand greift auf wohnhaus über - feuerwehr verhindert größere brandausbreitung",
+    "status": "active",
+    "title": "Gartenhüttenbrand greift auf Wohnhaus über - Feuerwehr verhindert größere Brandausbreitung",
+    "link": "https://www.presseportal.de/blaulicht/pm/118009/6418691",
+    "first": "2026-12-31T13:20:35Z",
+    "last": "2026-12-31T13:20:35Z",
+    "places": [
+      {
+        "name": "Lennestadt",
+        "lat": 51.1245718,
+        "lon": 8.0568953,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Lennestadt",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Gelsenkirchen|brennt transportanlage bei der avangard malz ag",
+    "status": "out",
+    "title": "Brennt Transportanlage bei der Avangard Malz AG",
+    "link": "https://www.presseportal.de/blaulicht/pm/116260/6418690",
+    "first": "2026-12-31T13:00:21Z",
+    "last": "2026-12-31T13:00:21Z",
+    "places": [
+      {
+        "name": "Gelsenkirchen",
+        "lat": 51.5110321,
+        "lon": 7.0960124,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Gelsenkirchen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Erkelenz|schwelbrand im sicherungskasten",
+    "status": "out",
+    "title": "Schwelbrand im Sicherungskasten",
+    "link": "https://www.presseportal.de/blaulicht/pm/182714/6418688",
+    "first": "2026-12-31T12:55:20Z",
+    "last": "2026-12-31T12:55:20Z",
+    "places": [
+      {
+        "name": "Erkelenz",
+        "lat": 51.080992,
+        "lon": 6.3160684,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Erkelenz",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Offenburg|hornberg - brand",
+    "status": "active",
+    "title": "Hornberg - Brand",
+    "link": "https://www.presseportal.de/blaulicht/pm/110975/6418681",
+    "first": "2026-12-31T12:18:51Z",
+    "last": "2026-12-31T12:18:51Z",
+    "places": [
+      {
+        "name": "Hornberg",
+        "lat": 48.2128411,
+        "lon": 8.2316356,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Offenburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Mülheim an der Ruhr|mehrere brandeinsätze in mülheim an der ruhr",
     "status": "contained",
     "title": "Mehrere Brandeinsätze in Mülheim an der Ruhr",
     "link": "https://www.presseportal.de/blaulicht/pm/115880/6418675",
     "first": "2026-12-31T11:52:32Z",
     "last": "2026-12-31T11:52:32Z",
+    "veg": false,
+    "source": "Feuerwehr Mülheim an der Ruhr",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mülheim an der Ruhr",
@@ -13,11 +117,7 @@
         "lon": 6.8829192,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mülheim an der Ruhr",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreisfeuerwehrverband Calw e.V.|großbrand vernichtet scheune in altensteig - feuerwehr verhindert übergreifen der flammen auf nachbargebäude",
@@ -26,6 +126,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116896/6418665",
     "first": "2026-12-31T10:51:55Z",
     "last": "2026-12-31T10:51:55Z",
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Calw e.V",
@@ -33,11 +137,7 @@
         "lon": 8.7557644,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreisfeuerwehrverband Calw e.V.",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mülheim an der Ruhr|folgemeldung - brand in einer lagerhalle",
@@ -46,6 +146,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115880/6418651",
     "first": "2026-12-31T10:11:14Z",
     "last": "2026-12-31T10:11:14Z",
+    "veg": false,
+    "source": "Feuerwehr Mülheim an der Ruhr",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mülheim an der Ruhr",
@@ -53,11 +157,7 @@
         "lon": 6.8829192,
         "approx": true
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mülheim an der Ruhr",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bocholt|rauchentwicklung in wohngebäude - bewohner ins krankenhaus gebracht",
@@ -3455,66 +3555,6 @@
         "name": "Sprockhövel",
         "lat": 51.3666572,
         "lon": 7.2485905,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Schermbeck|wasserschaden, kellerbrand und verkehrsunfall",
-    "status": "active",
-    "title": "Wasserschaden, Kellerbrand und Verkehrsunfall",
-    "link": "https://www.presseportal.de/blaulicht/pm/118232/6401759",
-    "first": "2026-12-01T17:59:59Z",
-    "last": "2026-12-01T17:59:59Z",
-    "veg": false,
-    "source": "Feuerwehr Schermbeck",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Schermbeck",
-        "lat": 51.6898739,
-        "lon": 6.8391929,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Wetter (Ruhr)|wetter - brand in absauganlage",
-    "status": "active",
-    "title": "Wetter - Brand in Absauganlage",
-    "link": "https://www.presseportal.de/blaulicht/pm/69783/6401740",
-    "first": "2026-12-01T16:26:14Z",
-    "last": "2026-12-01T16:26:14Z",
-    "veg": false,
-    "source": "Feuerwehr Wetter (Ruhr)",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Wetter",
-        "lat": 51.3879463,
-        "lon": 7.3951553,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Hagen|brandeinsatz zentrum für seelische gesundheit hohenlimburg - elsey, zwei verletzte personen",
-    "status": "active",
-    "title": "Brandeinsatz Zentrum für seelische Gesundheit Hohenlimburg - Elsey, zwei Verletzte Personen",
-    "link": "https://www.presseportal.de/blaulicht/pm/129251/6401726",
-    "first": "2026-12-01T15:56:51Z",
-    "last": "2026-12-01T15:56:51Z",
-    "veg": false,
-    "source": "Feuerwehr Hagen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Hagen",
-        "lat": 51.3582945,
-        "lon": 7.473296,
         "approx": false
       }
     ]
