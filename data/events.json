@@ -1,5 +1,65 @@
 [
   {
+    "base": "Feuerwehr Mülheim an der Ruhr|mehrere brandeinsätze in mülheim an der ruhr",
+    "status": "contained",
+    "title": "Mehrere Brandeinsätze in Mülheim an der Ruhr",
+    "link": "https://www.presseportal.de/blaulicht/pm/115880/6418675",
+    "first": "2026-12-31T11:52:32Z",
+    "last": "2026-12-31T11:52:32Z",
+    "places": [
+      {
+        "name": "Mülheim an der Ruhr",
+        "lat": 51.4272925,
+        "lon": 6.8829192,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Mülheim an der Ruhr",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Kreisfeuerwehrverband Calw e.V.|großbrand vernichtet scheune in altensteig - feuerwehr verhindert übergreifen der flammen auf nachbargebäude",
+    "status": "out",
+    "title": "Großbrand vernichtet Scheune in Altensteig - Feuerwehr verhindert Übergreifen der Flammen auf Nachbargebäude",
+    "link": "https://www.presseportal.de/blaulicht/pm/116896/6418665",
+    "first": "2026-12-31T10:51:55Z",
+    "last": "2026-12-31T10:51:55Z",
+    "places": [
+      {
+        "name": "Calw e.V",
+        "lat": 48.7041219,
+        "lon": 8.7557644,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreisfeuerwehrverband Calw e.V.",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Mülheim an der Ruhr|folgemeldung - brand in einer lagerhalle",
+    "status": "active",
+    "title": "Folgemeldung - Brand in einer Lagerhalle",
+    "link": "https://www.presseportal.de/blaulicht/pm/115880/6418651",
+    "first": "2026-12-31T10:11:14Z",
+    "last": "2026-12-31T10:11:14Z",
+    "places": [
+      {
+        "name": "Mülheim an der Ruhr",
+        "lat": 51.4272925,
+        "lon": 6.8829192,
+        "approx": true
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Mülheim an der Ruhr",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Bocholt|rauchentwicklung in wohngebäude - bewohner ins krankenhaus gebracht",
     "status": "active",
     "title": "Rauchentwicklung in Wohngebäude - Bewohner ins Krankenhaus gebracht",
