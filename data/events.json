@@ -3460,26 +3460,6 @@
     ]
   },
   {
-    "base": "Feuerwehr Stuttgart|gebäudebrand direkt neben feuerwehrhaus",
-    "status": "active",
-    "title": "Gebäudebrand direkt neben Feuerwehrhaus",
-    "link": "https://www.presseportal.de/blaulicht/pm/161590/6400996",
-    "first": "2026-12-01T01:12:26Z",
-    "last": "2026-12-01T01:12:26Z",
-    "veg": false,
-    "source": "Feuerwehr Stuttgart",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Stuttgart",
-        "lat": 48.7784485,
-        "lon": 9.1800132,
-        "approx": false
-      }
-    ]
-  },
-  {
     "base": "Feuerwehr Allensbach|b3i feuer am gebäude",
     "status": "out",
     "title": "B3i Feuer am Gebäude",
