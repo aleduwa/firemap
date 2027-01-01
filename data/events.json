@@ -1,51 +1,71 @@
 [
   {
-    "base": "Polizeipräsidium Ludwigsburg|sindelfingen: brand auf einem hochhausbalkon und ein mutwillig beschädigter streifenwagen",
+    "base": "Feuerwehr Mönchengladbach|kellerbrand ohne verletzte",
     "status": "active",
-    "title": "Sindelfingen: Brand auf einem Hochhausbalkon und ein mutwillig beschädigter Streifenwagen",
-    "link": "https://www.presseportal.de/blaulicht/pm/110974/6418791",
-    "first": "2027-01-01T07:25:57Z",
-    "last": "2027-01-01T07:25:57Z",
+    "title": "Kellerbrand ohne Verletzte",
+    "link": "https://www.presseportal.de/blaulicht/pm/115879/6419103",
+    "first": "2027-01-01T16:09:38Z",
+    "last": "2027-01-01T16:09:38Z",
     "places": [
       {
-        "name": "Sindelfingen",
-        "lat": 48.7084162,
-        "lon": 9.0035455,
+        "name": "Mönchengladbach",
+        "lat": 51.1947131,
+        "lon": 6.4353792,
         "approx": false
       }
     ],
     "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "region": "BW",
+    "source": "Feuerwehr Mönchengladbach",
+    "region": "NRW",
     "updates": 0
   },
   {
-    "base": "Polizeipräsidium Ludwigsburg|sindelfingen: böllerwurf verursacht feuer in einer wohnung und verletzt zwei personen",
-    "status": "active",
-    "title": "Sindelfingen: Böllerwurf verursacht Feuer in einer Wohnung und verletzt zwei Personen",
-    "link": "https://www.presseportal.de/blaulicht/pm/110974/6418788",
-    "first": "2027-01-01T07:21:50Z",
-    "last": "2027-01-01T07:21:50Z",
+    "base": "Feuerwehr Bocholt|küchenbrand am neujahrstag",
+    "status": "contained",
+    "title": "Küchenbrand am Neujahrstag",
+    "link": "https://www.presseportal.de/blaulicht/pm/146407/6419088",
+    "first": "2027-01-01T15:19:57Z",
+    "last": "2027-01-01T15:19:57Z",
     "places": [
       {
-        "name": "Sindelfingen",
-        "lat": 48.7084162,
-        "lon": 9.0035455,
+        "name": "Bocholt",
+        "lat": 51.8382715,
+        "lon": 6.6148669,
         "approx": false
       }
     ],
     "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
+    "source": "Feuerwehr Bocholt",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Aalen|backnang: versuchte brandstiftung in gemeinschaftsunterkunft",
+    "status": "active",
+    "title": "Backnang: versuchte Brandstiftung in Gemeinschaftsunterkunft",
+    "link": "https://www.presseportal.de/blaulicht/pm/110969/6419073",
+    "first": "2027-01-01T14:37:13Z",
+    "last": "2027-01-01T14:37:13Z",
+    "places": [
+      {
+        "name": "Backnang",
+        "lat": 48.9468454,
+        "lon": 9.4303638,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
     "region": "BW",
     "updates": 0
   },
   {
-    "base": "Polizeipräsidium Mannheim|ketsch/rhein-neckar-kreis: gebäudebrand im hohwiesenweg - pm nr. 1",
-    "status": "active",
-    "title": "Ketsch/Rhein-Neckar-Kreis: Gebäudebrand im Hohwiesenweg - PM Nr. 1",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6418784",
-    "first": "2027-01-01T07:16:17Z",
-    "last": "2027-01-01T07:16:17Z",
+    "base": "Polizeipräsidium Mannheim|ketsch/rhein-neckar-kreis: gebäudebrand im hohwiesenweg, pm nr. 2",
+    "status": "contained",
+    "title": "Ketsch/Rhein-Neckar-Kreis: Gebäudebrand im Hohwiesenweg, PM Nr. 2",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6419035",
+    "first": "2027-01-01T13:03:33Z",
+    "last": "2027-01-01T13:03:33Z",
     "places": [
       {
         "name": "Ketsch",
@@ -66,12 +86,202 @@
     "updates": 0
   },
   {
+    "base": "Kreispolizeibehörde Kleve|kevelaer - wartehäuschen einer bushaltestelle beschädigt: zeugen nach vorsätzlicher brandstiftung gesucht",
+    "status": "out",
+    "title": "Kevelaer - Wartehäuschen einer Bushaltestelle beschädigt: Zeugen nach vorsätzlicher Brandstiftung gesucht",
+    "link": "https://www.presseportal.de/blaulicht/pm/65849/6419032",
+    "first": "2027-01-01T12:57:07Z",
+    "last": "2027-01-01T12:57:07Z",
+    "places": [
+      {
+        "name": "Kevelaer",
+        "lat": 51.5802996,
+        "lon": 6.2456273,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreispolizeibehörde Kleve",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Kreispolizeibehörde Kleve|kranenburg - brand eines abgestellten pkws: kripo nimmt ermittlungen wegen vorsätzlicher brandstiftung auf",
+    "status": "out",
+    "title": "Kranenburg - Brand eines abgestellten Pkws: Kripo nimmt Ermittlungen wegen vorsätzlicher Brandstiftung auf",
+    "link": "https://www.presseportal.de/blaulicht/pm/65849/6419031",
+    "first": "2027-01-01T12:55:25Z",
+    "last": "2027-01-01T12:55:25Z",
+    "places": [
+      {
+        "name": "Kranenburg",
+        "lat": 51.7895581,
+        "lon": 6.0074359,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Kreispolizeibehörde Kleve",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Weinheim|heckenbrand im hammerweg / ergänzende pm zur jahresbilanz der feuerwehr weinheim",
+    "status": "out",
+    "title": "Heckenbrand im Hammerweg / Ergänzende PM zur Jahresbilanz der Feuerwehr Weinheim",
+    "link": "https://www.presseportal.de/blaulicht/pm/179375/6419018",
+    "first": "2027-01-01T12:40:13Z",
+    "last": "2027-01-01T12:40:13Z",
+    "places": [
+      {
+        "name": "Weinheim",
+        "lat": 49.5462349,
+        "lon": 8.6717458,
+        "approx": false
+      }
+    ],
+    "veg": true,
+    "source": "Feuerwehr Weinheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Bergisch Gladbach|jahreswechsel 2026/27 - brennender weihnachtsbaum sorgt für großeinsatz der feuerwehr in bergisch gladbach-hand",
+    "status": "out",
+    "title": "Jahreswechsel 2026/27 - Brennender Weihnachtsbaum sorgt für Großeinsatz der Feuerwehr in Bergisch Gladbach-Hand",
+    "link": "https://www.presseportal.de/blaulicht/pm/116240/6419014",
+    "first": "2027-01-01T12:27:20Z",
+    "last": "2027-01-01T12:27:20Z",
+    "places": [
+      {
+        "name": "27",
+        "lat": 50.8763541,
+        "lon": 7.0095149,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Bergisch Gladbach",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Freiwillige Feuerwehr Werne|ruhige silvesternacht für die freiwillige feuerwehr werne - vier kleinere brandeinsätze zum jahreswechsel",
+    "status": "active",
+    "title": "Ruhige Silvesternacht für die Freiwillige Feuerwehr Werne - vier kleinere Brandeinsätze zum Jahreswechsel",
+    "link": "https://www.presseportal.de/blaulicht/pm/116730/6419013",
+    "first": "2027-01-01T12:26:20Z",
+    "last": "2027-01-01T12:26:20Z",
+    "places": [
+      {
+        "name": "Werne",
+        "lat": 51.66268,
+        "lon": 7.6355052,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Werne",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Weinheim|großbrand in der neujahrsnacht, lebensmittelmarkt in weinheim durch feuer zerstört",
+    "status": "contained",
+    "title": "Großbrand in der Neujahrsnacht, Lebensmittelmarkt in Weinheim durch Feuer zerstört",
+    "link": "https://www.presseportal.de/blaulicht/pm/179375/6419010",
+    "first": "2027-01-01T12:16:18Z",
+    "last": "2027-01-01T12:16:18Z",
+    "places": [
+      {
+        "name": "Weinheim",
+        "lat": 49.5462349,
+        "lon": 8.6717458,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Ludwigsburg|sindelfingen: brand auf einem hochhausbalkon und ein mutwillig beschädigter streifenwagen",
+    "status": "active",
+    "title": "Sindelfingen: Brand auf einem Hochhausbalkon und ein mutwillig beschädigter Streifenwagen",
+    "link": "https://www.presseportal.de/blaulicht/pm/110974/6418791",
+    "first": "2027-01-01T07:25:57Z",
+    "last": "2027-01-01T07:25:57Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "updates": 0,
+    "region": "BW",
+    "places": [
+      {
+        "name": "Sindelfingen",
+        "lat": 48.7084162,
+        "lon": 9.0035455,
+        "approx": false
+      }
+    ]
+  },
+  {
+    "base": "Polizeipräsidium Ludwigsburg|sindelfingen: böllerwurf verursacht feuer in einer wohnung und verletzt zwei personen",
+    "status": "active",
+    "title": "Sindelfingen: Böllerwurf verursacht Feuer in einer Wohnung und verletzt zwei Personen",
+    "link": "https://www.presseportal.de/blaulicht/pm/110974/6418788",
+    "first": "2027-01-01T07:21:50Z",
+    "last": "2027-01-01T07:21:50Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "updates": 0,
+    "region": "BW",
+    "places": [
+      {
+        "name": "Sindelfingen",
+        "lat": 48.7084162,
+        "lon": 9.0035455,
+        "approx": false
+      }
+    ]
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|ketsch/rhein-neckar-kreis: gebäudebrand im hohwiesenweg - pm nr. 1",
+    "status": "active",
+    "title": "Ketsch/Rhein-Neckar-Kreis: Gebäudebrand im Hohwiesenweg - PM Nr. 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6418784",
+    "first": "2027-01-01T07:16:17Z",
+    "last": "2027-01-01T07:16:17Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
+    "places": [
+      {
+        "name": "Ketsch",
+        "lat": 49.3675019,
+        "lon": 8.5237267,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ]
+  },
+  {
     "base": "Polizeipräsidium Ludwigsburg|weil der stadt - merklingen: feuerwerksbatterie setzt zwei fahrzeuge in brand",
     "status": "active",
     "title": "Weil der Stadt - Merklingen: Feuerwerksbatterie setzt zwei Fahrzeuge in Brand",
     "link": "https://www.presseportal.de/blaulicht/pm/110974/6418781",
     "first": "2027-01-01T07:09:26Z",
     "last": "2027-01-01T07:09:26Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weil der Stadt",
@@ -79,11 +289,7 @@
         "lon": 8.8707147,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Ludwigsburg|rutesheim - fahrzeugbrand durch feuerwerk",
@@ -92,6 +298,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110974/6418779",
     "first": "2027-01-01T07:00:10Z",
     "last": "2027-01-01T07:00:10Z",
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Rutesheim",
@@ -99,11 +309,7 @@
         "lon": 8.9453257,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Ludwigsburg",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mülheim an der Ruhr|dachstuhlbrand in der silvesternacht - mehrere personen zunächst vermisst",
@@ -112,6 +318,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115880/6418752",
     "first": "2027-01-01T03:53:34Z",
     "last": "2027-01-01T03:53:34Z",
+    "veg": false,
+    "source": "Feuerwehr Mülheim an der Ruhr",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mülheim an der Ruhr",
@@ -119,11 +329,7 @@
         "lon": 6.8829192,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mülheim an der Ruhr",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|weinheim/rhein-neckar-kreis: brand eines discounters - pm nr. 1",
@@ -132,6 +338,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6418742",
     "first": "2027-01-01T02:26:29Z",
     "last": "2027-01-01T02:26:29Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -145,11 +355,7 @@
         "lon": 8.7352403,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Recklinghausen|wohnungsbrand mit vier leicht verletzten personen in recklinghausen-ost",
@@ -158,6 +364,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/119285/6418741",
     "first": "2027-01-01T02:22:25Z",
     "last": "2027-01-01T02:22:25Z",
+    "veg": false,
+    "source": "Feuerwehr Recklinghausen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Recklinghausen",
@@ -165,11 +375,7 @@
         "lon": 7.1978546,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Recklinghausen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Wuppertal|wohnung bei brand verwüstet",
@@ -178,6 +384,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/115885/6418740",
     "first": "2027-01-01T02:14:56Z",
     "last": "2027-01-01T02:14:56Z",
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Wuppertal",
@@ -185,11 +395,7 @@
         "lon": 7.1780374,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Wuppertal",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Bornheim|wohnungsbrand in bornheim-brenig - person und katze aus gebäude gerettet",
@@ -3667,66 +3873,6 @@
         "name": "Sprockhövel",
         "lat": 51.3666572,
         "lon": 7.2485905,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr der Stadt Arnsberg|25 absolventen beim sprechfunkerlehrgang verstärken ehrenamtliche feuer-wehr-einheiten",
-    "status": "active",
-    "title": "25 Absolventen beim Sprechfunkerlehrgang verstärken ehrenamtliche Feuer-wehr-Einheiten",
-    "link": "https://www.presseportal.de/blaulicht/pm/116297/6402526",
-    "first": "2026-12-02T16:01:05Z",
-    "last": "2026-12-02T16:01:05Z",
-    "veg": false,
-    "source": "Feuerwehr der Stadt Arnsberg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Arnsberg",
-        "lat": 51.423047,
-        "lon": 8.0448507,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Minden|eine person bei wohnungsbrand in minden rodenbeck verstorben",
-    "status": "contained",
-    "title": "Eine Person bei Wohnungsbrand in Minden Rodenbeck verstorben",
-    "link": "https://www.presseportal.de/blaulicht/pm/152228/6402521",
-    "first": "2026-12-02T15:56:44Z",
-    "last": "2026-12-02T15:56:44Z",
-    "veg": false,
-    "source": "Feuerwehr Minden",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Minden",
-        "lat": 52.2881045,
-        "lon": 8.9168852,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Polizeipräsidium Mannheim|heidelberg: brand auf mehrstöckigem gebäude",
-    "status": "contained",
-    "title": "Heidelberg: Brand auf mehrstöckigem Gebäude",
-    "link": "https://www.presseportal.de/blaulicht/pm/14915/6402515",
-    "first": "2026-12-02T15:46:48Z",
-    "last": "2026-12-02T15:46:48Z",
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "updates": 0,
-    "region": "BW",
-    "places": [
-      {
-        "name": "Heidelberg",
-        "lat": 49.4093582,
-        "lon": 8.694724,
         "approx": false
       }
     ]
