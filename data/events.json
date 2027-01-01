@@ -1,5 +1,197 @@
 [
   {
+    "base": "Polizeipräsidium Ludwigsburg|sindelfingen: brand auf einem hochhausbalkon und ein mutwillig beschädigter streifenwagen",
+    "status": "active",
+    "title": "Sindelfingen: Brand auf einem Hochhausbalkon und ein mutwillig beschädigter Streifenwagen",
+    "link": "https://www.presseportal.de/blaulicht/pm/110974/6418791",
+    "first": "2027-01-01T07:25:57Z",
+    "last": "2027-01-01T07:25:57Z",
+    "places": [
+      {
+        "name": "Sindelfingen",
+        "lat": 48.7084162,
+        "lon": 9.0035455,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Ludwigsburg|sindelfingen: böllerwurf verursacht feuer in einer wohnung und verletzt zwei personen",
+    "status": "active",
+    "title": "Sindelfingen: Böllerwurf verursacht Feuer in einer Wohnung und verletzt zwei Personen",
+    "link": "https://www.presseportal.de/blaulicht/pm/110974/6418788",
+    "first": "2027-01-01T07:21:50Z",
+    "last": "2027-01-01T07:21:50Z",
+    "places": [
+      {
+        "name": "Sindelfingen",
+        "lat": 48.7084162,
+        "lon": 9.0035455,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|ketsch/rhein-neckar-kreis: gebäudebrand im hohwiesenweg - pm nr. 1",
+    "status": "active",
+    "title": "Ketsch/Rhein-Neckar-Kreis: Gebäudebrand im Hohwiesenweg - PM Nr. 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6418784",
+    "first": "2027-01-01T07:16:17Z",
+    "last": "2027-01-01T07:16:17Z",
+    "places": [
+      {
+        "name": "Ketsch",
+        "lat": 49.3675019,
+        "lon": 8.5237267,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Ludwigsburg|weil der stadt - merklingen: feuerwerksbatterie setzt zwei fahrzeuge in brand",
+    "status": "active",
+    "title": "Weil der Stadt - Merklingen: Feuerwerksbatterie setzt zwei Fahrzeuge in Brand",
+    "link": "https://www.presseportal.de/blaulicht/pm/110974/6418781",
+    "first": "2027-01-01T07:09:26Z",
+    "last": "2027-01-01T07:09:26Z",
+    "places": [
+      {
+        "name": "Weil der Stadt",
+        "lat": 48.7501041,
+        "lon": 8.8707147,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Ludwigsburg|rutesheim - fahrzeugbrand durch feuerwerk",
+    "status": "active",
+    "title": "Rutesheim - Fahrzeugbrand durch Feuerwerk",
+    "link": "https://www.presseportal.de/blaulicht/pm/110974/6418779",
+    "first": "2027-01-01T07:00:10Z",
+    "last": "2027-01-01T07:00:10Z",
+    "places": [
+      {
+        "name": "Rutesheim",
+        "lat": 48.8081226,
+        "lon": 8.9453257,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Ludwigsburg",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Mülheim an der Ruhr|dachstuhlbrand in der silvesternacht - mehrere personen zunächst vermisst",
+    "status": "active",
+    "title": "Dachstuhlbrand in der Silvesternacht - mehrere Personen zunächst vermisst",
+    "link": "https://www.presseportal.de/blaulicht/pm/115880/6418752",
+    "first": "2027-01-01T03:53:34Z",
+    "last": "2027-01-01T03:53:34Z",
+    "places": [
+      {
+        "name": "Mülheim an der Ruhr",
+        "lat": 51.4272925,
+        "lon": 6.8829192,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Mülheim an der Ruhr",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Polizeipräsidium Mannheim|weinheim/rhein-neckar-kreis: brand eines discounters - pm nr. 1",
+    "status": "active",
+    "title": "Weinheim/Rhein-Neckar-Kreis: Brand eines Discounters - PM Nr. 1",
+    "link": "https://www.presseportal.de/blaulicht/pm/14915/6418742",
+    "first": "2027-01-01T02:26:29Z",
+    "last": "2027-01-01T02:26:29Z",
+    "places": [
+      {
+        "name": "Weinheim",
+        "lat": 49.5462349,
+        "lon": 8.6717458,
+        "approx": false
+      },
+      {
+        "name": "Rhein-Neckar-Kreis",
+        "lat": 49.3684797,
+        "lon": 8.7352403,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Recklinghausen|wohnungsbrand mit vier leicht verletzten personen in recklinghausen-ost",
+    "status": "out",
+    "title": "Wohnungsbrand mit vier leicht verletzten Personen in Recklinghausen-Ost",
+    "link": "https://www.presseportal.de/blaulicht/pm/119285/6418741",
+    "first": "2027-01-01T02:22:25Z",
+    "last": "2027-01-01T02:22:25Z",
+    "places": [
+      {
+        "name": "Recklinghausen",
+        "lat": 51.6143815,
+        "lon": 7.1978546,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Recklinghausen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Wuppertal|wohnung bei brand verwüstet",
+    "status": "contained",
+    "title": "Wohnung bei Brand verwüstet",
+    "link": "https://www.presseportal.de/blaulicht/pm/115885/6418740",
+    "first": "2027-01-01T02:14:56Z",
+    "last": "2027-01-01T02:14:56Z",
+    "places": [
+      {
+        "name": "Wuppertal",
+        "lat": 51.264018,
+        "lon": 7.1780374,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Wuppertal",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Freiwillige Feuerwehr Bornheim|wohnungsbrand in bornheim-brenig - person und katze aus gebäude gerettet",
     "status": "out",
     "title": "Wohnungsbrand in Bornheim-Brenig - Person und Katze aus Gebäude gerettet",
