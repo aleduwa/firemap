@@ -1,11 +1,55 @@
 [
   {
+    "base": "Feuerwehr Weinheim|brandnachschau nach großbrand in der freiburger straße",
+    "status": "out",
+    "title": "Brandnachschau nach Großbrand in der Freiburger Straße",
+    "link": "https://www.presseportal.de/blaulicht/pm/179375/6419124",
+    "first": "2027-01-01T20:07:16Z",
+    "last": "2027-01-01T20:07:16Z",
+    "places": [
+      {
+        "name": "Weinheim",
+        "lat": 49.5462349,
+        "lon": 8.6717458,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "region": "BW",
+    "updates": 0
+  },
+  {
+    "base": "Feuerwehr Hattingen|feuerwehr hattingen mit zahlreichen einsätzen zum jahreswechsel - wohnungsbrand kurz nach mitternacht",
+    "status": "out",
+    "title": "Feuerwehr Hattingen mit zahlreichen Einsätzen zum Jahreswechsel - Wohnungsbrand kurz nach Mitternacht",
+    "link": "https://www.presseportal.de/blaulicht/pm/69779/6419111",
+    "first": "2027-01-01T16:48:49Z",
+    "last": "2027-01-01T16:48:49Z",
+    "places": [
+      {
+        "name": "Hattingen",
+        "lat": 51.4007175,
+        "lon": 7.1862486,
+        "approx": false
+      }
+    ],
+    "veg": false,
+    "source": "Feuerwehr Hattingen",
+    "region": "NRW",
+    "updates": 0
+  },
+  {
     "base": "Feuerwehr Mönchengladbach|kellerbrand ohne verletzte",
     "status": "active",
     "title": "Kellerbrand ohne Verletzte",
     "link": "https://www.presseportal.de/blaulicht/pm/115879/6419103",
     "first": "2027-01-01T16:09:38Z",
     "last": "2027-01-01T16:09:38Z",
+    "veg": false,
+    "source": "Feuerwehr Mönchengladbach",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Mönchengladbach",
@@ -13,11 +57,7 @@
         "lon": 6.4353792,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Mönchengladbach",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bocholt|küchenbrand am neujahrstag",
@@ -26,6 +66,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/146407/6419088",
     "first": "2027-01-01T15:19:57Z",
     "last": "2027-01-01T15:19:57Z",
+    "veg": false,
+    "source": "Feuerwehr Bocholt",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Bocholt",
@@ -33,11 +77,7 @@
         "lon": 6.6148669,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Bocholt",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Aalen|backnang: versuchte brandstiftung in gemeinschaftsunterkunft",
@@ -46,6 +86,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/110969/6419073",
     "first": "2027-01-01T14:37:13Z",
     "last": "2027-01-01T14:37:13Z",
+    "veg": false,
+    "source": "Polizeipräsidium Aalen",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Backnang",
@@ -53,11 +97,7 @@
         "lon": 9.4303638,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Aalen",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Mannheim|ketsch/rhein-neckar-kreis: gebäudebrand im hohwiesenweg, pm nr. 2",
@@ -66,6 +106,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/14915/6419035",
     "first": "2027-01-01T13:03:33Z",
     "last": "2027-01-01T13:03:33Z",
+    "veg": false,
+    "source": "Polizeipräsidium Mannheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Ketsch",
@@ -79,11 +123,7 @@
         "lon": 8.7352403,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Polizeipräsidium Mannheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Kleve|kevelaer - wartehäuschen einer bushaltestelle beschädigt: zeugen nach vorsätzlicher brandstiftung gesucht",
@@ -92,6 +132,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/65849/6419032",
     "first": "2027-01-01T12:57:07Z",
     "last": "2027-01-01T12:57:07Z",
+    "veg": false,
+    "source": "Kreispolizeibehörde Kleve",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Kevelaer",
@@ -99,11 +143,7 @@
         "lon": 6.2456273,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreispolizeibehörde Kleve",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Kreispolizeibehörde Kleve|kranenburg - brand eines abgestellten pkws: kripo nimmt ermittlungen wegen vorsätzlicher brandstiftung auf",
@@ -112,6 +152,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/65849/6419031",
     "first": "2027-01-01T12:55:25Z",
     "last": "2027-01-01T12:55:25Z",
+    "veg": false,
+    "source": "Kreispolizeibehörde Kleve",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Kranenburg",
@@ -119,11 +163,7 @@
         "lon": 6.0074359,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Kreispolizeibehörde Kleve",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Weinheim|heckenbrand im hammerweg / ergänzende pm zur jahresbilanz der feuerwehr weinheim",
@@ -132,6 +172,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/179375/6419018",
     "first": "2027-01-01T12:40:13Z",
     "last": "2027-01-01T12:40:13Z",
+    "veg": true,
+    "source": "Feuerwehr Weinheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -139,11 +183,7 @@
         "lon": 8.6717458,
         "approx": false
       }
-    ],
-    "veg": true,
-    "source": "Feuerwehr Weinheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Bergisch Gladbach|jahreswechsel 2026/27 - brennender weihnachtsbaum sorgt für großeinsatz der feuerwehr in bergisch gladbach-hand",
@@ -152,6 +192,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116240/6419014",
     "first": "2027-01-01T12:27:20Z",
     "last": "2027-01-01T12:27:20Z",
+    "veg": false,
+    "source": "Feuerwehr Bergisch Gladbach",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "27",
@@ -159,11 +203,7 @@
         "lon": 7.0095149,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Bergisch Gladbach",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Freiwillige Feuerwehr Werne|ruhige silvesternacht für die freiwillige feuerwehr werne - vier kleinere brandeinsätze zum jahreswechsel",
@@ -172,6 +212,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/116730/6419013",
     "first": "2027-01-01T12:26:20Z",
     "last": "2027-01-01T12:26:20Z",
+    "veg": false,
+    "source": "Freiwillige Feuerwehr Werne",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Werne",
@@ -179,11 +223,7 @@
         "lon": 7.6355052,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Freiwillige Feuerwehr Werne",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Weinheim|großbrand in der neujahrsnacht, lebensmittelmarkt in weinheim durch feuer zerstört",
@@ -192,6 +232,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/179375/6419010",
     "first": "2027-01-01T12:16:18Z",
     "last": "2027-01-01T12:16:18Z",
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -199,11 +243,7 @@
         "lon": 8.6717458,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Polizeipräsidium Ludwigsburg|sindelfingen: brand auf einem hochhausbalkon und ein mutwillig beschädigter streifenwagen",
@@ -3833,46 +3873,6 @@
         "name": "Oberhausen",
         "lat": 51.4696137,
         "lon": 6.8514435,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Plettenberg|ortsteil ohle - angebranntes essen sorgt für feuerwehreinsatz",
-    "status": "out",
-    "title": "Ortsteil Ohle - Angebranntes Essen sorgt für Feuerwehreinsatz",
-    "link": "https://www.presseportal.de/blaulicht/pm/116600/6402603",
-    "first": "2026-12-02T20:08:36Z",
-    "last": "2026-12-02T20:08:36Z",
-    "veg": false,
-    "source": "Feuerwehr Plettenberg",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Plettenberg",
-        "lat": 51.2136798,
-        "lon": 7.8745627,
-        "approx": true
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Sprockhövel|brand in gartenhütte",
-    "status": "active",
-    "title": "Brand in Gartenhütte",
-    "link": "https://www.presseportal.de/blaulicht/pm/69788/6402600",
-    "first": "2026-12-02T19:44:28Z",
-    "last": "2026-12-02T19:44:28Z",
-    "veg": false,
-    "source": "Feuerwehr Sprockhövel",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Sprockhövel",
-        "lat": 51.3666572,
-        "lon": 7.2485905,
         "approx": false
       }
     ]
