@@ -6,6 +6,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/179375/6419124",
     "first": "2027-01-01T20:07:16Z",
     "last": "2027-01-01T20:07:16Z",
+    "veg": false,
+    "source": "Feuerwehr Weinheim",
+    "updates": 0,
+    "region": "BW",
     "places": [
       {
         "name": "Weinheim",
@@ -13,11 +17,7 @@
         "lon": 8.6717458,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Weinheim",
-    "region": "BW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Hattingen|feuerwehr hattingen mit zahlreichen einsätzen zum jahreswechsel - wohnungsbrand kurz nach mitternacht",
@@ -26,6 +26,10 @@
     "link": "https://www.presseportal.de/blaulicht/pm/69779/6419111",
     "first": "2027-01-01T16:48:49Z",
     "last": "2027-01-01T16:48:49Z",
+    "veg": false,
+    "source": "Feuerwehr Hattingen",
+    "updates": 0,
+    "region": "NRW",
     "places": [
       {
         "name": "Hattingen",
@@ -33,11 +37,7 @@
         "lon": 7.1862486,
         "approx": false
       }
-    ],
-    "veg": false,
-    "source": "Feuerwehr Hattingen",
-    "region": "NRW",
-    "updates": 0
+    ]
   },
   {
     "base": "Feuerwehr Mönchengladbach|kellerbrand ohne verletzte",
@@ -3853,26 +3853,6 @@
         "name": "Ludwigsburg-Eglosheim",
         "lat": 48.909746,
         "lon": 9.1711704,
-        "approx": false
-      }
-    ]
-  },
-  {
-    "base": "Feuerwehr Oberhausen|großbrand im keller eines mehrfamilienhauses - 23 personen betroffen, vier schwerverletzte",
-    "status": "active",
-    "title": "Großbrand im Keller eines Mehrfamilienhauses - 23 Personen betroffen, vier Schwerverletzte",
-    "link": "https://www.presseportal.de/blaulicht/pm/115881/6402615",
-    "first": "2026-12-02T23:27:38Z",
-    "last": "2026-12-02T23:27:38Z",
-    "veg": false,
-    "source": "Feuerwehr Oberhausen",
-    "updates": 0,
-    "region": "NRW",
-    "places": [
-      {
-        "name": "Oberhausen",
-        "lat": 51.4696137,
-        "lon": 6.8514435,
         "approx": false
       }
     ]
